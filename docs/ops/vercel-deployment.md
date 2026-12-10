@@ -22,16 +22,44 @@ outside the repository (see [Authentication](#authentication)).
 
 ## Launch status
 
-_Pending — this section is completed after the production verification and must
-record the deployment id, commit SHA and the measured checks._
+**Launched 2026-12-11 (Europe/Minsk).** The repository is pushed to `main`,
+imported into Vercel in team `kuzminklk-projects` and connected through the Git
+integration: every push to `main` builds production. The verified application
+deployment is `dpl_Fav4p7v7wwHXKteKicXwH6T73XJy` (**READY**, target
+`production`, commit `612d42c`, branch `main`). A later docs-only commit (this
+runbook together with the QA report) triggers one more production build of the
+**same application code**, so the verified deployment above remains the
+application baseline.
 
-| Item                | Status                                                                          |
-| ------------------- | ------------------------------------------------------------------------------- |
-| GitHub repository   | <https://github.com/kuzminklk/tavkor-plus> (public, default `main`)             |
-| Vercel project      | `tavkor-plus`, team `kuzminklk-projects`, id `prj_99VXxisqHL2avgRZDLi53DGay6wB` |
-| Git integration     | pending — connect the repository to the project                                 |
-| Verified deployment | pending                                                                         |
-| Production URL      | pending                                                                         |
+| Item                | Status                                                                                       |
+| ------------------- | -------------------------------------------------------------------------------------------- |
+| GitHub repository   | <https://github.com/kuzminklk/tavkor-plus> (public, default branch `main`) — created         |
+| Vercel project      | `tavkor-plus`, team `kuzminklk-projects`, id `prj_99VXxisqHL2avgRZDLi53DGay6wB` — created    |
+| Node.js version     | 24.x configured on the project                                                               |
+| Git integration     | connected to `kuzminklk/tavkor-plus`; production branch `main`; every push builds production |
+| Verified deployment | `dpl_Fav4p7v7wwHXKteKicXwH6T73XJy` — `READY`, target `production`, commit `612d42c` (`main`) |
+| Deploy hook         | none configured — Git integration is the only deployment path                                |
+| Production URL      | **<https://tavkor-plus.vercel.app>** — canonical production domain (project alias)           |
+
+## Launch verification (2026-12-11)
+
+Measured against the production domain, Europe/Minsk:
+
+| Check             | Result                                                                                                                                   |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Root redirect     | `/` → `307 https://tavkor-plus.vercel.app/ru`                                                                                            |
+| Route matrix      | **42/42 sampled URLs return `200`** (`ru`, `be`, `en` × 8 static routes + 3 project detail + 3 service detail)                           |
+| Unknown route     | returns HTTP `404` (raw-HTML caveat recorded in the QA report)                                                                           |
+| Locale shell      | correct `<html lang>` per locale; exactly one `<h1>` per page                                                                            |
+| Metadata          | localized `<title>` and description; canonical and `hreflang` alternates on the production host                                          |
+| Sitemap           | `sitemap.xml` lists **108 URLs** with language alternates                                                                                |
+| robots.txt        | allows all crawling and references the sitemap                                                                                           |
+| Open Graph images | `/og/{ru,be,en}.png` return `200 image/png`                                                                                              |
+| Security headers  | `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy` set |
+| Structured data   | `GeneralContractor` JSON-LD with both offices, UNP, phone and geo                                                                        |
+
+Full browser-level QA evidence (screenshots, keyboard, overflow, accessibility
+checks) lives in [docs/qa/2026-12-11-launch.md](../qa/2026-12-11-launch.md).
 
 ## Project settings
 

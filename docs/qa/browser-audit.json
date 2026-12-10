@@ -1,0 +1,1656 @@
+{
+	"generatedAt": "2026-12-10T21:37:03.715Z",
+	"base": "https://tavkor-plus.vercel.app",
+	"site": "https://tavkor-plus.vercel.app",
+	"routes": 14,
+	"locales": ["ru", "be", "en"],
+	"requestsChecked": 42,
+	"results": [
+		{
+			"route": "/ru",
+			"url": "https://tavkor-plus.vercel.app/ru",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Тавкор Плюс — генеральный подрядчик полного цикла, Волковыск",
+			"description": "Строительство и реконструкция автозаправочных станций, промышленных и гражданских объектов с 2010 года. Генеральный подряд, собственное производство, парк техники и аккредитованная лаборатория.",
+			"canonical": "https://tavkor-plus.vercel.app/ru",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 8,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 7,
+			"landmarks": {
+				"header": 1,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/projects",
+			"url": "https://tavkor-plus.vercel.app/ru/projects",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Проекты — каталог построенных объектов — Тавкор Плюс",
+			"description": "22 объекта, опубликованные компанией: автозаправочные станции, зерновой комплекс, общежитие, промышленные фундаменты и электрозарядная инфраструктура с 2017 по 2026 год.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/projects",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 22,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/services",
+			"url": "https://tavkor-plus.vercel.app/ru/services",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Услуги — полный цикл строительства — Тавкор Плюс",
+			"description": "Генеральный подряд, строительство и реконструкция АЗС, промышленные и гражданские объекты, инженерные системы, электрозарядная инфраструктура.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/services",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/about",
+			"url": "https://tavkor-plus.vercel.app/ru/about",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Компания — Тавкор Плюс",
+			"description": "ООО «Тавкор Плюс» с 2010 года: генеральный подряд, строительство и реконструкция АЗС и промышленных объектов, собственная производственная база и аккредитованная лаборатория.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/about",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/about"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/about"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/about"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/documents",
+			"url": "https://tavkor-plus.vercel.app/ru/documents",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Документы и сертификаты — Тавкор Плюс",
+			"description": "Аттестат генподрядчика 3-й категории, аттестаты соответствия, сертификаты ISO 9001 и ISO 45001, аккредитация лаборатории по ГОСТ ISO/IEC 17025-2019.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/documents",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/documents"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/documents"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/documents"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/careers",
+			"url": "https://tavkor-plus.vercel.app/ru/careers",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Карьера и вакансии — Тавкор Плюс",
+			"description": "Средний стаж — 8 лет, 97% сотрудников остаются на постоянной основе. Открытые вакансии строительных специальностей с зарплатой от 1500 до 3500 BYN.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/careers",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/careers"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/careers"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/careers"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 7,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/contacts",
+			"url": "https://tavkor-plus.vercel.app/ru/contacts",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Контакты — Тавкор Плюс",
+			"description": "Волковысский офис: ул. Октябрьская, 151А. Минский офис: ул. Бирюзова, 10А, БЦ «Green Plaza». Телефоны, электронная почта и реквизиты компании.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/contacts",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/contacts"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/contacts"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/contacts"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 15,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/privacy",
+			"url": "https://tavkor-plus.vercel.app/ru/privacy",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Политика конфиденциальности — Тавкор Плюс",
+			"description": "Сайт не собирает персональные данные, не использует cookies и системы аналитики.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/privacy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/privacy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/privacy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/privacy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/projects/azs-32-slonim",
+			"url": "https://tavkor-plus.vercel.app/ru/projects/azs-32-slonim",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Реконструкция АЗС № 32, Слоним — Тавкор Плюс",
+			"description": "Реконструкция станции № 32 в Слониме — один из объектов компании в Гродненской области.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/projects/azs-32-slonim",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects/azs-32-slonim"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects/azs-32-slonim"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects/azs-32-slonim"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/projects/grain-complex-penchitsy",
+			"url": "https://tavkor-plus.vercel.app/ru/projects/grain-complex-penchitsy",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Зерновой комплекс 60 т/час возле Пенчиц — Тавкор Плюс",
+			"description": "Зерносушильный комплекс с шестью силосами на 12 000 тонн зерна в Дятловском районе.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/projects/grain-complex-penchitsy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects/grain-complex-penchitsy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects/grain-complex-penchitsy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects/grain-complex-penchitsy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/projects/azs-77-senitsy",
+			"url": "https://tavkor-plus.vercel.app/ru/projects/azs-77-senitsy",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Реконструкция АЗС № 77, Сеницкий сельсовет — Тавкор Плюс",
+			"description": "АЗС № 77 в Минском районе — реконструкция действующей станции в составе генерального подряда.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/projects/azs-77-senitsy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects/azs-77-senitsy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects/azs-77-senitsy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects/azs-77-senitsy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/services/azs",
+			"url": "https://tavkor-plus.vercel.app/ru/services/azs",
+			"lang": "ru",
+			"h1": 1,
+			"title": "АЗС и топливная инфраструктура — Тавкор Плюс",
+			"description": "Строительство и реконструкция автозаправочных станций и МАЗС: от площадки и навеса до пусконаладки и ввода в эксплуатацию.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/services/azs",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services/azs"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services/azs"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services/azs"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 4,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/services/genpodryad",
+			"url": "https://tavkor-plus.vercel.app/ru/services/genpodryad",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Генеральный подряд полного цикла — Тавкор Плюс",
+			"description": "Один договор на весь объект: документация, разрешения, СМР, оборудование, пусконаладка и гарантийное сопровождение.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/services/genpodryad",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services/genpodryad"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services/genpodryad"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services/genpodryad"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 4,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/ru/services/energy",
+			"url": "https://tavkor-plus.vercel.app/ru/services/energy",
+			"lang": "ru",
+			"h1": 1,
+			"title": "Электрозарядная инфраструктура — Тавкор Плюс",
+			"description": "Супербыстрые электрозарядные комплексы и станции для электромобилей — от площадки до подключения.",
+			"canonical": "https://tavkor-plus.vercel.app/ru/services/energy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services/energy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services/energy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services/energy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 3,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be",
+			"url": "https://tavkor-plus.vercel.app/be",
+			"lang": "be",
+			"h1": 1,
+			"title": "Таўкар Плюс — генеральны падрадчык поўнага цыкла, Ваўкавыск",
+			"description": "Будаўніцтва і рэканструкцыя аўтазаправачных станцый, прамысловых і грамадзянскіх абʼектаў з 2010 года. Генеральны падрад, уласная вытворчасць, парк тэхнікі і акрэдытаваная лабараторыя.",
+			"canonical": "https://tavkor-plus.vercel.app/be",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 8,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 7,
+			"landmarks": {
+				"header": 1,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/projects",
+			"url": "https://tavkor-plus.vercel.app/be/projects",
+			"lang": "be",
+			"h1": 1,
+			"title": "Праекты — каталог пабудаваных абʼектаў — Таўкар Плюс",
+			"description": "22 абʼекты, апублікаваныя кампаніяй: аўтазаправачныя станцыі, збожжавы комплекс, інтэрнат, прамысловыя фундаменты і электразарадная інфраструктура з 2017 па 2026 год.",
+			"canonical": "https://tavkor-plus.vercel.app/be/projects",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 22,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/services",
+			"url": "https://tavkor-plus.vercel.app/be/services",
+			"lang": "be",
+			"h1": 1,
+			"title": "Паслугі — поўны цыкл будаўніцтва — Таўкар Плюс",
+			"description": "Генеральны падрад, будаўніцтва і рэканструкцыя АЗС, прамысловыя і грамадзянскія абʼекты, інжынерныя сістэмы, электразарадная інфраструктура.",
+			"canonical": "https://tavkor-plus.vercel.app/be/services",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/about",
+			"url": "https://tavkor-plus.vercel.app/be/about",
+			"lang": "be",
+			"h1": 1,
+			"title": "Кампанія — Таўкар Плюс",
+			"description": "ТАА «Таўкар Плюс» з 2010 года: генеральны падрад, будаўніцтва і рэканструкцыя АЗС і прамысловых абʼектаў, уласная вытворчая база і акрэдытаваная лабараторыя.",
+			"canonical": "https://tavkor-plus.vercel.app/be/about",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/about"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/about"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/about"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/documents",
+			"url": "https://tavkor-plus.vercel.app/be/documents",
+			"lang": "be",
+			"h1": 1,
+			"title": "Дакументы і сертыфікаты — Таўкар Плюс",
+			"description": "Атэстат генпадрадчыка 3-й катэгорыі, атэстаты адпаведнасці, сертыфікаты ISO 9001 і ISO 45001, акрэдытацыя лабараторыі па ГОСТ ISO/IEC 17025-2019.",
+			"canonical": "https://tavkor-plus.vercel.app/be/documents",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/documents"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/documents"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/documents"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/careers",
+			"url": "https://tavkor-plus.vercel.app/be/careers",
+			"lang": "be",
+			"h1": 1,
+			"title": "Карʼера і вакансіі — Таўкар Плюс",
+			"description": "Сярэдні стаж — 8 гадоў, 97% супрацоўнікаў застаюцца на пастаяннай аснове. Адкрытыя вакансіі будаўнічых спецыяльнасцей з заробкам ад 1500 да 3500 BYN.",
+			"canonical": "https://tavkor-plus.vercel.app/be/careers",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/careers"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/careers"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/careers"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 7,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/contacts",
+			"url": "https://tavkor-plus.vercel.app/be/contacts",
+			"lang": "be",
+			"h1": 1,
+			"title": "Кантакты — Таўкар Плюс",
+			"description": "Ваўкавыскі офіс: вул. Кастрычніцкая, 151А. Мінскі офіс: вул. Бірузова, 10А, БЦ «Green Plaza». Тэлефоны, электронная пошта і рэквізіты кампаніі.",
+			"canonical": "https://tavkor-plus.vercel.app/be/contacts",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/contacts"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/contacts"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/contacts"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 15,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/privacy",
+			"url": "https://tavkor-plus.vercel.app/be/privacy",
+			"lang": "be",
+			"h1": 1,
+			"title": "Палітыка канфідэнцыйнасці — Таўкар Плюс",
+			"description": "Сайт не збірае персанальныя даныя, не выкарыстоўвае cookies і сістэмы аналітыкі.",
+			"canonical": "https://tavkor-plus.vercel.app/be/privacy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/privacy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/privacy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/privacy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/projects/azs-32-slonim",
+			"url": "https://tavkor-plus.vercel.app/be/projects/azs-32-slonim",
+			"lang": "be",
+			"h1": 1,
+			"title": "Рэканструкцыя АЗС № 32, Слонім — Таўкар Плюс",
+			"description": "Рэканструкцыя станцыі № 32 у Слоніме — адзін з абʼектаў кампаніі ў Гродзенскай вобласці.",
+			"canonical": "https://tavkor-plus.vercel.app/be/projects/azs-32-slonim",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects/azs-32-slonim"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects/azs-32-slonim"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects/azs-32-slonim"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/projects/grain-complex-penchitsy",
+			"url": "https://tavkor-plus.vercel.app/be/projects/grain-complex-penchitsy",
+			"lang": "be",
+			"h1": 1,
+			"title": "Збожжавы комплекс 60 т/гадзіну каля Пенчыцаў — Таўкар Плюс",
+			"description": "Зернесушыльны комплекс з шасцю сіласамі на 12 000 тон збожжа ў Дзятлаўскім раёне.",
+			"canonical": "https://tavkor-plus.vercel.app/be/projects/grain-complex-penchitsy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects/grain-complex-penchitsy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects/grain-complex-penchitsy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects/grain-complex-penchitsy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/projects/azs-77-senitsy",
+			"url": "https://tavkor-plus.vercel.app/be/projects/azs-77-senitsy",
+			"lang": "be",
+			"h1": 1,
+			"title": "Рэканструкцыя АЗС № 77, Сяніцкі сельсавет — Таўкар Плюс",
+			"description": "АЗС № 77 у Мінскім раёне — рэканструкцыя дзеючай станцыі ў складзе генеральнага падраду.",
+			"canonical": "https://tavkor-plus.vercel.app/be/projects/azs-77-senitsy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects/azs-77-senitsy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects/azs-77-senitsy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects/azs-77-senitsy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/services/azs",
+			"url": "https://tavkor-plus.vercel.app/be/services/azs",
+			"lang": "be",
+			"h1": 1,
+			"title": "АЗС і паліўная інфраструктура — Таўкар Плюс",
+			"description": "Будаўніцтва і рэканструкцыя аўтазаправачных станцый і МАЗС: ад пляцоўкі і навеса да пусканаладкі і ўводу ў эксплуатацыю.",
+			"canonical": "https://tavkor-plus.vercel.app/be/services/azs",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services/azs"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services/azs"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services/azs"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 4,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/services/genpodryad",
+			"url": "https://tavkor-plus.vercel.app/be/services/genpodryad",
+			"lang": "be",
+			"h1": 1,
+			"title": "Генеральны падрад поўнага цыкла — Таўкар Плюс",
+			"description": "Адзін дагавор на ўвесь абʼект: дакументацыя, дазволы, БМР, абсталяванне, пусканаладка і гарантыйнае суправаджэнне.",
+			"canonical": "https://tavkor-plus.vercel.app/be/services/genpodryad",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services/genpodryad"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services/genpodryad"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services/genpodryad"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 4,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/be/services/energy",
+			"url": "https://tavkor-plus.vercel.app/be/services/energy",
+			"lang": "be",
+			"h1": 1,
+			"title": "Электразарадная інфраструктура — Таўкар Плюс",
+			"description": "Суперхуткія электразарадныя комплексы і станцыі для электрамабіляў — ад пляцоўкі да падключэння.",
+			"canonical": "https://tavkor-plus.vercel.app/be/services/energy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services/energy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services/energy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services/energy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 3,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en",
+			"url": "https://tavkor-plus.vercel.app/en",
+			"lang": "en",
+			"h1": 1,
+			"title": "Tavkor Plus — full-cycle general contractor, Volkovysk",
+			"description": "Construction and reconstruction of fuel stations, industrial and civil buildings since 2010. General contracting, in-house production, a vehicle fleet and an accredited laboratory.",
+			"canonical": "https://tavkor-plus.vercel.app/en",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 8,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 7,
+			"landmarks": {
+				"header": 1,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/projects",
+			"url": "https://tavkor-plus.vercel.app/en/projects",
+			"lang": "en",
+			"h1": 1,
+			"title": "Projects — a catalogue of completed work — Tavkor Plus",
+			"description": "22 projects published by the company: fuel stations, a grain complex, a dormitory, industrial foundations and EV charging infrastructure, from 2017 to 2026.",
+			"canonical": "https://tavkor-plus.vercel.app/en/projects",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 22,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/services",
+			"url": "https://tavkor-plus.vercel.app/en/services",
+			"lang": "en",
+			"h1": 1,
+			"title": "Services — the full construction cycle — Tavkor Plus",
+			"description": "General contracting, construction and reconstruction of fuel stations, industrial and civil buildings, engineering systems, EV charging infrastructure.",
+			"canonical": "https://tavkor-plus.vercel.app/en/services",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/about",
+			"url": "https://tavkor-plus.vercel.app/en/about",
+			"lang": "en",
+			"h1": 1,
+			"title": "About the company — Tavkor Plus",
+			"description": "Tavkor Plus LLC since 2010: general contracting, construction and reconstruction of fuel stations and industrial projects, an in-house production base and an accredited laboratory.",
+			"canonical": "https://tavkor-plus.vercel.app/en/about",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/about"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/about"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/about"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/documents",
+			"url": "https://tavkor-plus.vercel.app/en/documents",
+			"lang": "en",
+			"h1": 1,
+			"title": "Documents and certificates — Tavkor Plus",
+			"description": "Third-category general contractor attestation, attestations of conformity, ISO 9001 and ISO 45001 certificates, laboratory accreditation to ГОСТ ISO/IEC 17025-2019.",
+			"canonical": "https://tavkor-plus.vercel.app/en/documents",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/documents"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/documents"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/documents"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/careers",
+			"url": "https://tavkor-plus.vercel.app/en/careers",
+			"lang": "en",
+			"h1": 1,
+			"title": "Careers and vacancies — Tavkor Plus",
+			"description": "Average tenure of 8 years; 97% of employees stay on a permanent basis. Open construction vacancies with salaries from 1,500 to 3,500 BYN.",
+			"canonical": "https://tavkor-plus.vercel.app/en/careers",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/careers"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/careers"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/careers"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 7,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/contacts",
+			"url": "https://tavkor-plus.vercel.app/en/contacts",
+			"lang": "en",
+			"h1": 1,
+			"title": "Contacts — Tavkor Plus",
+			"description": "Volkovysk office: 151A Oktyabrskaya Street. Minsk office: 10A Biryuzova Street, Green Plaza business centre. Telephones, email and company details.",
+			"canonical": "https://tavkor-plus.vercel.app/en/contacts",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/contacts"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/contacts"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/contacts"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 15,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/privacy",
+			"url": "https://tavkor-plus.vercel.app/en/privacy",
+			"lang": "en",
+			"h1": 1,
+			"title": "Privacy policy — Tavkor Plus",
+			"description": "The website does not collect personal data and does not use cookies or analytics.",
+			"canonical": "https://tavkor-plus.vercel.app/en/privacy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/privacy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/privacy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/privacy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 0,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 5,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/projects/azs-32-slonim",
+			"url": "https://tavkor-plus.vercel.app/en/projects/azs-32-slonim",
+			"lang": "en",
+			"h1": 1,
+			"title": "Reconstruction of AZS No. 32, Slonim — Tavkor Plus",
+			"description": "Reconstruction of station No. 32 in Slonim — one of the company's projects in Grodno region.",
+			"canonical": "https://tavkor-plus.vercel.app/en/projects/azs-32-slonim",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects/azs-32-slonim"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects/azs-32-slonim"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects/azs-32-slonim"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/projects/grain-complex-penchitsy",
+			"url": "https://tavkor-plus.vercel.app/en/projects/grain-complex-penchitsy",
+			"lang": "en",
+			"h1": 1,
+			"title": "Grain complex of 60 t/h near Penchitsy — Tavkor Plus",
+			"description": "A grain drying complex with six silos for 12,000 tonnes of grain in Dyatlovo district.",
+			"canonical": "https://tavkor-plus.vercel.app/en/projects/grain-complex-penchitsy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects/grain-complex-penchitsy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects/grain-complex-penchitsy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects/grain-complex-penchitsy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/projects/azs-77-senitsy",
+			"url": "https://tavkor-plus.vercel.app/en/projects/azs-77-senitsy",
+			"lang": "en",
+			"h1": 1,
+			"title": "Reconstruction of AZS No. 77, Senitsy rural council — Tavkor Plus",
+			"description": "AZS No. 77 in Minsk district — reconstruction of an operating station under a general contract.",
+			"canonical": "https://tavkor-plus.vercel.app/en/projects/azs-77-senitsy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/projects/azs-77-senitsy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/projects/azs-77-senitsy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/projects/azs-77-senitsy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 6,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/services/azs",
+			"url": "https://tavkor-plus.vercel.app/en/services/azs",
+			"lang": "en",
+			"h1": 1,
+			"title": "Fuel stations and fuel infrastructure — Tavkor Plus",
+			"description": "Construction and reconstruction of fuel stations, including small stations (MAZS): from the site and canopy to commissioning and handover.",
+			"canonical": "https://tavkor-plus.vercel.app/en/services/azs",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services/azs"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services/azs"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services/azs"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 4,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/services/genpodryad",
+			"url": "https://tavkor-plus.vercel.app/en/services/genpodryad",
+			"lang": "en",
+			"h1": 1,
+			"title": "Full-cycle general contracting — Tavkor Plus",
+			"description": "One contract for the whole project: documentation, permits, construction and installation works, equipment, commissioning and warranty support.",
+			"canonical": "https://tavkor-plus.vercel.app/en/services/genpodryad",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services/genpodryad"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services/genpodryad"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services/genpodryad"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 4,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		},
+		{
+			"route": "/en/services/energy",
+			"url": "https://tavkor-plus.vercel.app/en/services/energy",
+			"lang": "en",
+			"h1": 1,
+			"title": "EV charging infrastructure — Tavkor Plus",
+			"description": "Ultra-fast EV charging hubs and charging stations for electric vehicles — from site to grid connection.",
+			"canonical": "https://tavkor-plus.vercel.app/en/services/energy",
+			"alternates": [
+				{
+					"hreflang": "ru",
+					"href": "https://tavkor-plus.vercel.app/ru/services/energy"
+				},
+				{
+					"hreflang": "be",
+					"href": "https://tavkor-plus.vercel.app/be/services/energy"
+				},
+				{
+					"hreflang": "en",
+					"href": "https://tavkor-plus.vercel.app/en/services/energy"
+				}
+			],
+			"jsonLdValid": true,
+			"jsonLdTypes": ["GeneralContractor"],
+			"imagesTotal": 3,
+			"imagesBroken": 0,
+			"imagesMissingAlt": 0,
+			"emptyLinks": 0,
+			"emptyButtons": 0,
+			"telLinks": 6,
+			"landmarks": {
+				"header": 2,
+				"nav": 3,
+				"main": 1,
+				"footer": 1
+			},
+			"scrollWidth": 1440,
+			"clientWidth": 1440
+		}
+	],
+	"failures": [],
+	"warnings": [
+		{
+			"check": "root redirect",
+			"detail": "/  → /en",
+			"rootStatus": "navigated"
+		}
+	]
+}

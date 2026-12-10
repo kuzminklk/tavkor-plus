@@ -74,8 +74,9 @@ designer, media engineer, two translators, three frontend builders, QA).
    accessibility and reduced-motion support
 8. Verified with typecheck, lint, i18n parity, unit tests, production build and
    a headless-browser audit
-9. Published the repository on GitHub and launched production on Vercel with
-   automatic deploys from `main`
+9. Published the repository on GitHub and launched production on Vercel on
+   2026-12-11 with automatic deploys from `main` (verified deployment
+   `dpl_Fav4p7v7wwHXKteKicXwH6T73XJy`, commit `612d42c`)
 
 ### Pages
 
@@ -154,8 +155,11 @@ Production: [https://tavkor-plus.vercel.app](https://tavkor-plus.vercel.app)
 
 The site is deployed on Vercel (project `tavkor-plus`, team
 `kuzminklk-projects`) and the GitHub repository is connected: every push to
-`main` triggers a production deployment. See
-[docs/ops/vercel-deployment.md](docs/ops/vercel-deployment.md).
+`main` triggers a production deployment. Launch verification (2026-12-11):
+deployment `dpl_Fav4p7v7wwHXKteKicXwH6T73XJy` is `READY` at commit `612d42c`,
+42/42 sampled routes return `200`, the sitemap lists 108 URLs, and all security
+headers are present. See [docs/ops/vercel-deployment.md](docs/ops/vercel-deployment.md)
+and the [launch QA report](docs/qa/2026-12-11-launch.md).
 
 ### Clone
 

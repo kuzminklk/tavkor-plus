@@ -373,9 +373,8 @@ async function auditRoute(env, locale, path) {
 		fail(`overflow ${route}`, `${data.scrollWidth} > ${data.clientWidth}`);
 	}
 
-	const externalHosts = [...cdp.networkHosts].filter(
-		(host) => !host.startsWith('127.0.0.1') && !host.startsWith('localhost'),
-	);
+	const allowedHosts = new Set(['127.0.0.1', 'localhost', new URL(BASE).host]);
+	const externalHosts = [...cdp.networkHosts].filter((host) => !allowedHosts.has(host));
 	if (externalHosts.length > 0) fail(`third-party ${route}`, externalHosts.join(', '));
 	const errors = cdp.consoleErrors.filter(
 		(message) =>
