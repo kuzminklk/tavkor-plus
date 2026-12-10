@@ -1,0 +1,32 @@
+/*
+ * Privacy — legal copy as plain semantic prose: a narrow reading measure, one
+ * hairline between articles, display-serif section headings. No cards, no
+ * accordions, no decoration beyond the catalogue's rule.
+ */
+
+.layout {
+	max-inline-size: var(--measure);
+}
+
+.section {
+	padding-block-start: var(--space-5);
+	border-block-start: 1px solid var(--line);
+}
+
+.section + .section {
+	margin-block-start: var(--space-6);
+}
+
+.section:first-child {
+	padding-block-start: 0;
+	border-block-start: 0;
+}
+
+.title {
+	font-size: var(--text-h3);
+	line-height: var(--leading-tight);
+}
+
+.section p {
+	margin-block-start: var(--space-3);
+}

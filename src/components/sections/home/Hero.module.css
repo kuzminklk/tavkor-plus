@@ -1,0 +1,186 @@
+/*
+ * Hero — an exhibition plate with an editorial label above and its caption band
+ * below. The photograph is full-bleed; the monumental wordmark sits in the
+ * lower third of the image, where the graded pavement keeps paper-white type
+ * legible under the flat ink scrim. No gradients, no parallax, no shadows.
+ */
+
+.hero {
+	--hero-block: clamp(26rem, 62svh, 44rem);
+
+	background: var(--bg);
+}
+
+/* ── Label above the plate ───────────────────────────────────────────────── */
+
+.label {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-4) var(--space-7);
+	padding-block: var(--space-4) var(--space-5);
+}
+
+.meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: var(--space-2) var(--space-6);
+	margin: 0;
+}
+
+.metaItem {
+	display: flex;
+	flex-direction: column;
+	gap: 0.15rem;
+}
+
+.metaLabel {
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	font-weight: 500;
+	line-height: 1.3;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--fg-soft);
+}
+
+.metaValue {
+	margin: 0;
+	font-family: var(--font-mono);
+	font-size: var(--text-meta);
+	line-height: 1.3;
+	letter-spacing: var(--tracking-mono);
+	color: var(--fg);
+}
+
+/* ── The plate ───────────────────────────────────────────────────────────── */
+
+.plate {
+	min-block-size: var(--hero-block);
+}
+
+.plateInner {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	min-block-size: var(--hero-block);
+	padding-block: var(--space-7) var(--space-6);
+}
+
+.plateFoot {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: var(--space-5) var(--space-6);
+	inline-size: 100%;
+}
+
+.h1 {
+	margin: 0;
+	font-size: inherit;
+	line-height: 1;
+}
+
+.plateAside {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: var(--space-4);
+	margin-inline-start: auto;
+}
+
+.seal {
+	text-align: center;
+}
+
+.scrollCue {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-2);
+	color: var(--fg-soft);
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	font-weight: 500;
+	line-height: 1.2;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	text-decoration: none;
+	transition: color var(--dur) var(--ease-out);
+}
+
+.scrollCue svg {
+	inline-size: 0.9rem;
+	block-size: 0.9rem;
+	transition: transform var(--dur) var(--ease-out);
+}
+
+.scrollCue:hover {
+	color: var(--fg);
+}
+
+.scrollCue:hover svg {
+	transform: translateY(0.2em);
+}
+
+/* ── Caption band below the plate ────────────────────────────────────────── */
+
+.caption {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-6);
+	padding-block: var(--space-7) var(--space-9);
+}
+
+.tagline {
+	max-inline-size: 18ch;
+	font-family: var(--font-display);
+	font-size: var(--text-h2);
+	font-weight: 500;
+	line-height: var(--leading-tight);
+	letter-spacing: var(--tracking-display);
+	text-wrap: balance;
+	color: var(--fg);
+}
+
+.captionBody {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-5);
+	min-inline-size: 0;
+}
+
+.lead {
+	max-inline-size: var(--measure);
+}
+
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-3);
+}
+
+/* ── Desktop composition ─────────────────────────────────────────────────── */
+
+@media (min-width: 64em) {
+	.label {
+		padding-block: var(--space-5) var(--space-6);
+	}
+
+	.caption {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		align-items: start;
+	}
+
+	.tagline {
+		grid-column: 1 / span 6;
+	}
+
+	.captionBody {
+		grid-column: 8 / span 5;
+	}
+}

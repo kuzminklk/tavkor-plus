@@ -1,0 +1,82 @@
+/*
+ * Wordmark lockup — the word «ТАВКОР» is the hero image.
+ * Steps are driven by tokens so the same component is the 19 px header mark,
+ * the footer signature and the full-bleed hero wordmark.
+ */
+
+.root {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: flex-start;
+	color: inherit;
+	line-height: 1;
+	text-decoration: none;
+}
+
+.main {
+	font-family: var(--font-display);
+	font-size: var(--wm-main);
+	font-weight: 500;
+	line-height: 0.82;
+	letter-spacing: var(--tracking-display);
+	white-space: nowrap;
+}
+
+/* «ПЛЮС» is set as a small tracked coda, right-aligned under the wordmark.
+ * It inherits the ink/paper colour of its context and drops to a softer
+ * optical weight so it never competes with «ТАВКОР». */
+.suffix {
+	align-self: flex-end;
+	padding-inline-end: 0.08em;
+	margin-block-start: var(--wm-gap);
+	font-family: var(--font-mono);
+	font-size: var(--wm-suffix);
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: 0.42em;
+	text-transform: uppercase;
+	color: currentColor;
+	opacity: 0.72;
+	white-space: nowrap;
+}
+
+.caption {
+	margin-block-start: var(--space-3);
+	font-family: var(--font-mono);
+	font-size: var(--text-label);
+	font-weight: 500;
+	line-height: 1.4;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--fg-soft);
+}
+
+/* ── Steps ────────────────────────────────────────────────────────────────── */
+
+.sm {
+	--wm-main: var(--wordmark-sm);
+	--wm-suffix: 0.4375rem;
+	--wm-gap: 0.25rem;
+}
+
+.md {
+	--wm-main: var(--wordmark-md);
+	--wm-suffix: 0.5rem;
+	--wm-gap: 0.4rem;
+}
+
+.lg {
+	--wm-main: var(--wordmark-lg);
+	--wm-suffix: 0.625rem;
+	--wm-gap: 0.6rem;
+}
+
+.hero {
+	--wm-main: var(--text-wordmark);
+	--wm-suffix: clamp(0.75rem, 1.6vw, 1.5rem);
+	--wm-gap: clamp(0.75rem, 1.4vw, 1.5rem);
+}
+
+.hero .caption {
+	font-size: var(--text-label);
+}

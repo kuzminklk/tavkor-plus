@@ -1,0 +1,95 @@
+/*
+ * CareersOpenings — eleven roles as one register: index, role, salary floor,
+ * application. The application is an arrow link to the company mailbox with the
+ * role as the subject, so no form and no stored CV data are involved.
+ */
+
+.note {
+	max-inline-size: var(--measure-narrow);
+	font-size: var(--text-small);
+	line-height: 1.5;
+	color: var(--fg-soft);
+	text-wrap: pretty;
+}
+
+.list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-block-end: 1px solid var(--line);
+}
+
+.row {
+	display: grid;
+	grid-template-columns: 2.25rem minmax(0, 1fr);
+	column-gap: var(--space-3);
+	row-gap: var(--space-2);
+	align-items: baseline;
+	padding-block: var(--space-4);
+	border-block-start: 1px solid var(--line);
+}
+
+.rowIndex {
+	grid-column: 1;
+	grid-row: 1;
+}
+
+.title {
+	grid-column: 2;
+	grid-row: 1;
+	font-family: var(--font-display);
+	font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+	font-weight: 500;
+	line-height: 1.25;
+	letter-spacing: -0.01em;
+	color: var(--fg);
+	text-wrap: pretty;
+}
+
+.meta {
+	grid-column: 2;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-2) var(--space-5);
+}
+
+.salary {
+	font-family: var(--font-mono);
+	font-size: var(--text-meta);
+	line-height: 1.4;
+	letter-spacing: var(--tracking-mono);
+	font-variant-numeric: tabular-nums;
+	color: var(--fg-soft);
+	white-space: nowrap;
+}
+
+.apply {
+	color: var(--accent-ink);
+}
+
+@media (min-width: 64em) {
+	.row {
+		grid-template-columns: 3rem minmax(0, 1fr) auto;
+		column-gap: var(--grid-gap);
+		row-gap: 0;
+		align-items: center;
+	}
+
+	.rowIndex {
+		grid-column: 1;
+		grid-row: auto;
+	}
+
+	.title {
+		grid-column: 2;
+		grid-row: auto;
+	}
+
+	.meta {
+		grid-column: 3;
+		justify-content: flex-end;
+		gap: var(--space-6);
+	}
+}

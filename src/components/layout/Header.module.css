@@ -1,0 +1,98 @@
+/*
+ * Header — quiet sticky paper band. The mobile drawer lives in MobileMenu.
+ */
+
+.root {
+	position: sticky;
+	inset-block-start: 0;
+	z-index: var(--z-header);
+	background: var(--bg);
+	border-block-end: 1px solid var(--line);
+}
+
+.inner {
+	display: flex;
+	align-items: center;
+	gap: clamp(1rem, 2.5vw, 2.5rem);
+	min-block-size: var(--header-h);
+}
+
+.brand {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-3);
+	margin-inline-end: auto;
+	color: var(--fg);
+	text-decoration: none;
+}
+
+.mark {
+	flex: none;
+	color: var(--fg);
+}
+
+.nav {
+	/* Displayed from the desktop breakpoint in HeaderNav.module.css. */
+}
+
+.actions {
+	display: flex;
+	align-items: center;
+	gap: clamp(0.75rem, 1.5vw, 1.5rem);
+}
+
+.languages {
+	display: none;
+}
+
+.phone {
+	display: none;
+	flex-direction: column;
+	gap: 0.15rem;
+	color: var(--fg);
+	text-decoration: none;
+}
+
+.phoneLabel {
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	font-weight: 500;
+	letter-spacing: var(--tracking-label);
+	line-height: 1;
+	text-transform: uppercase;
+	color: var(--fg-soft);
+}
+
+.phoneNumber {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: 1;
+	letter-spacing: 0.02em;
+}
+
+.phone:hover .phoneNumber {
+	text-decoration: underline;
+	text-decoration-color: var(--accent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.3em;
+}
+
+.cta {
+	display: none;
+}
+
+@media (min-width: 60em) {
+	.languages {
+		display: flex;
+	}
+
+	.cta {
+		display: inline-flex;
+	}
+}
+
+@media (min-width: 75em) {
+	.phone {
+		display: flex;
+	}
+}

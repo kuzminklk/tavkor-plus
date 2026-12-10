@@ -1,0 +1,21 @@
+/*
+ * CareersStats — three numbers on the dark room surface. Stat itself owns the
+ * hairline rule, the Didone figure and the mono label.
+ */
+
+.grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-6);
+}
+
+.cell {
+	min-inline-size: 0;
+}
+
+@media (min-width: 40em) {
+	.grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+	}
+}

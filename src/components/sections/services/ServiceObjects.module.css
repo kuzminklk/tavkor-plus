@@ -1,0 +1,162 @@
+/*
+ * ServiceObjects — related built objects as a compact catalogue register:
+ * project number, small framed plate and the object's facts, separated by
+ * hairlines. Related rows keep the plate thumbnail optional (the manifest can
+ * be partial) and the title link stretches over the whole entry.
+ */
+
+.root {
+	padding-block: var(--space-section);
+}
+
+.head {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+	padding-block-end: var(--space-5);
+	border-block-end: 1px solid var(--line-strong);
+	margin-block-end: var(--space-6);
+}
+
+.title {
+	font-size: var(--text-h2);
+	line-height: var(--leading-tight);
+}
+
+.list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-block-end: 1px solid var(--line);
+}
+
+.item {
+	border-block-start: 1px solid var(--line);
+}
+
+.row {
+	position: relative;
+	display: grid;
+	grid-template-columns: 7rem minmax(0, 1fr);
+	grid-template-areas:
+		'index index'
+		'plate body';
+	column-gap: var(--space-4);
+	row-gap: var(--space-3);
+	padding-block: var(--space-5);
+}
+
+.index {
+	grid-area: index;
+	display: flex;
+	align-items: baseline;
+	gap: var(--space-3);
+}
+
+.plate {
+	grid-area: plate;
+	min-inline-size: 0;
+}
+
+.body {
+	grid-area: body;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-2);
+	min-inline-size: 0;
+}
+
+.category {
+	color: var(--fg-soft);
+}
+
+.objectTitle {
+	margin: 0;
+	font-family: var(--font-display);
+	font-size: var(--text-h3);
+	font-weight: 500;
+	line-height: var(--leading-tight);
+	letter-spacing: var(--tracking-display);
+	text-wrap: balance;
+}
+
+.link {
+	color: inherit;
+	text-decoration: none;
+}
+
+/* The stretched link turns the whole related-object row into one target. */
+.link::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+}
+
+.link:hover,
+.link:focus-visible {
+	text-decoration: underline;
+	text-decoration-color: var(--accent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.16em;
+}
+
+.summary {
+	max-inline-size: 52ch;
+	font-size: var(--text-small);
+	line-height: 1.5;
+	color: var(--fg-soft);
+	text-wrap: pretty;
+}
+
+.meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-2) var(--space-5);
+	margin: 0;
+}
+
+.metaItem {
+	display: flex;
+	flex-direction: column;
+	gap: 0.1rem;
+	min-inline-size: 0;
+}
+
+.meta dt {
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	font-weight: 500;
+	line-height: 1.4;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--fg-soft);
+}
+
+.meta dd {
+	margin: 0;
+	font-size: var(--text-small);
+	line-height: 1.4;
+	color: var(--fg);
+}
+
+.row:hover :global(.plate__img),
+.row:focus-within :global(.plate__img) {
+	transform: scale(1.03);
+}
+
+@media (min-width: 48em) {
+	.row {
+		grid-template-columns: 2.5rem 10rem minmax(0, 1fr);
+		grid-template-areas: 'index plate body';
+		column-gap: var(--space-5);
+		align-items: center;
+		padding-block: var(--space-6);
+	}
+
+	.index {
+		align-self: start;
+		padding-block-start: var(--space-1);
+	}
+}

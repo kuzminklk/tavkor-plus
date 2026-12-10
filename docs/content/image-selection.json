@@ -1,0 +1,927 @@
+{
+	"version": 1,
+	"generated": "2026-12-10",
+	"owner": "media",
+	"note": "Reproducible selection of the company's own documentary photography from its public tavkor.by project pages. Used by scripts/fetch-images.py, which downloads each source URL, applies the offline warm-desaturated grade and exports the WebP plates referenced by src/content/media.ts. Do not commit originals; the cache lives in .cache/source-images/ (git-ignored).",
+	"source": {
+		"site": "https://tavkor.by",
+		"retrieved": "2026-12-10",
+		"urlInventory": "docs/content/source-images.json",
+		"inventoryCount": 694,
+		"stillPhotoCount": 693,
+		"note": "The source inventory lists 694 URLs across 22 published project pages; exactly one URL is an MP4 video and is not used. The remaining 693 are still photographs and were reviewed as contact sheets before selection."
+	},
+	"grade": {
+		"preset": "warm-documentary",
+		"steps": [
+			"white balance: highlights warm, R x1.03, G x1.01, B x0.985",
+			"saturation: -14.5% toward luminance (blend factor 0.855)",
+			"contrast: +6% around mid-grey (pivot 128)",
+			"black point: shadows lifted to ink #141210 (not pure black)",
+			"resize before grading, no cropping except the explicit crop entries above",
+			"quality is set one notch below the brief (large q80, small q78) to keep all 226 files under the 30 MB public/images budget"
+		],
+		"targets": {
+			"largeMaxWidth": 2000,
+			"largeQuality": 80,
+			"smallMaxWidth": 900,
+			"smallQuality": 78,
+			"totalBudgetMB": 30
+		}
+	},
+	"outputs": {
+		"projects": "public/images/projects/<slug>/{cover,01,02,...}.webp and -900.webp siblings",
+		"editorial": "public/images/editorial/<key>.webp and -900.webp siblings",
+		"format": "WebP, metadata stripped, no ICC profile, no EXIF"
+	},
+	"projects": {
+		"azs-77-senitsy": {
+			"sourceKey": "rekonstrukcija-azs-77-raspolozhennoj-po-adresu-minskaja-oblast-minskij-r-n-senic",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-77-raspolozhennoj-po-adresu-minskaja-oblast-minskij-r-n-senic/",
+			"year": "2026",
+			"title": "Реконструкция АЗС № 77, расположенной по адресу: Минская область, Минский р-н, Сеницкий с/с, 50",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2026/04/izobrazhenie_viber_2026-04-18_09-32-04-384.jpg",
+				"sourceIndex": 1,
+				"output": "projects/azs-77-senitsy/cover.webp",
+				"note": "Finished green canopy over a paved forecourt, service trucks underneath, open sky above."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2026/04/izobrazhenie_viber_2026-04-15_09-48-05-487.jpg",
+					"sourceIndex": 0,
+					"output": "projects/azs-77-senitsy/01.webp",
+					"note": "Approach road to the finished station."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2026/04/izobrazhenie_viber_2026-11-09_16-40-05-833.jpg",
+					"sourceIndex": 12,
+					"output": "projects/azs-77-senitsy/02.webp",
+					"note": "Paving and canopy base during the final works."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2026/04/izobrazhenie_viber_2026-11-26_14-33-08-100.jpg",
+					"sourceIndex": 17,
+					"output": "projects/azs-77-senitsy/03.webp",
+					"note": "Wide view of the canopy and forecourt with a road roller."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2026/04/izobrazhenie_viber_2026-11-07_15-32-39-611.jpg",
+					"sourceIndex": 8,
+					"output": "projects/azs-77-senitsy/04.webp",
+					"note": "Drainage channel and kerb detail during the works."
+				}
+			]
+		},
+		"azs-82-shomyslitsy": {
+			"sourceKey": "rekonstrukcija-azs-82-raspolozhennoj-po-adresu-minskaja-obl-minskij-r-n-shhomysl",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-82-raspolozhennoj-po-adresu-minskaja-obl-minskij-r-n-shhomysl/",
+			"year": "2026",
+			"title": "Реконструкция АЗС № 82, расположенной по адресу: Минская обл., Минский р-н, Щомыслицкий с/с, 51, район «Проспект Известий-МКАД»",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2026/03/izobrazhenie_viber_2026-03-04_15-36-55-081.jpg",
+				"sourceIndex": 0,
+				"output": "projects/azs-82-shomyslitsy/cover.webp",
+				"note": "Finished station and cafe market in blue-hour light, clean forecourt."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2026/03/izobrazhenie_viber_2026-10-22_09-25-51-533.jpg",
+					"sourceIndex": 8,
+					"output": "projects/azs-82-shomyslitsy/01.webp",
+					"note": "Finished CAFE MARKET facade in evening light."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2026/03/izobrazhenie_viber_2026-10-22_09-25-51-553.jpg",
+					"sourceIndex": 9,
+					"output": "projects/azs-82-shomyslitsy/02.webp",
+					"note": "Canopy and forecourt at dusk."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2026/03/izobrazhenie_viber_2026-03-18_17-11-22-471.jpg",
+					"sourceIndex": 3,
+					"output": "projects/azs-82-shomyslitsy/03.webp",
+					"note": "Initial site works with prepared sub-base."
+				}
+			]
+		},
+		"service-building-mogilev": {
+			"sourceKey": "vozvedenie-zdanija-servisnogo-obsluzhivanija-voditelej-i-passazhirov-s-rekonstru",
+			"sourcePage": "https://tavkor.by/vozvedenie-zdanija-servisnogo-obsluzhivanija-voditelej-i-passazhirov-s-rekonstru/",
+			"year": "2026",
+			"title": "Возведение здания сервисного обслуживания водителей и пассажиров с реконструкцией АЗС №2 (автозаправочной станции) по улице Первомайской, 146 в г. Могилеве",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2025/10/izobrazhenie_viber_2025-09-05_09-18-31-080.jpg",
+				"sourceIndex": 0,
+				"output": "projects/service-building-mogilev/cover.webp",
+				"note": "Finished service building and canopy across the forecourt with mature trees."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/10/izobrazhenie_viber_2025-09-05_09-18-31-204.jpg",
+					"sourceIndex": 2,
+					"output": "projects/service-building-mogilev/01.webp",
+					"note": "Finished forecourt and canopy from the road."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/10/izobrazhenie_viber_2025-09-20_15-52-08-266.jpg",
+					"sourceIndex": 4,
+					"output": "projects/service-building-mogilev/02.webp",
+					"note": "Canopy structure against the sky."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/10/izobrazhenie_viber_2026-02-04_08-45-18-913.jpg",
+					"sourceIndex": 29,
+					"output": "projects/service-building-mogilev/03.webp",
+					"note": "New green-and-grey service building."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/10/izobrazhenie_viber_2026-02-09_14-06-08-437.jpg",
+					"sourceIndex": 31,
+					"output": "projects/service-building-mogilev/04.webp",
+					"note": "Canopy assembly with the crane still on site."
+				}
+			]
+		},
+		"grain-complex-penchitsy": {
+			"sourceKey": "vozvedenie-zsk-moshhnostju-60-t-chas-s-6-silosami-dlja-hranenija-zerna-emkostju-",
+			"sourcePage": "https://tavkor.by/vozvedenie-zsk-moshhnostju-60-t-chas-s-6-silosami-dlja-hranenija-zerna-emkostju-/",
+			"year": "2026",
+			"title": "Возведение ЗСК мощностью 60 т/час с 6 силосами для хранения зерна емкостью 12 000 тонн возле д. Пенчицы Дятловского района",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2025/07/izobrazhenie_viber_2026-05-29_17-08-40-567-1.jpg",
+				"sourceIndex": 85,
+				"output": "projects/grain-complex-penchitsy/cover.webp",
+				"note": "Six galvanised grain silos against a grey Belarusian sky — the object in its final state."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/07/izobrazhenie_viber_2026-07-14_17-08-50-967-scaled.jpg",
+					"sourceIndex": 88,
+					"output": "projects/grain-complex-penchitsy/01.webp",
+					"note": "Silo battery close up, final state."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/07/izobrazhenie_viber_2026-05-29_17-08-44-591.jpg",
+					"sourceIndex": 79,
+					"output": "projects/grain-complex-penchitsy/02.webp",
+					"note": "Headhouse, dryers and silos under heavy cloud."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/07/izobrazhenie_viber_2026-10-15_18-15-42-033.jpg",
+					"sourceIndex": 93,
+					"output": "projects/grain-complex-penchitsy/03.webp",
+					"note": "Silo rows and conveyor bridges."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/07/izobrazhenie_viber_2026-05-29_17-08-44-591-1.jpg",
+					"sourceIndex": 86,
+					"output": "projects/grain-complex-penchitsy/04.webp",
+					"note": "Silos with the dryer plant and site buildings."
+				}
+			]
+		},
+		"azs-32-slonim": {
+			"sourceKey": "rekonstrukcija-azs-32-g-slonim",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-32-g-slonim/",
+			"year": "2025",
+			"title": "Реконструкция АЗС №32 г.Слоним",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/12/izobrazhenie_viber_2025-07-11_09-19-02-911.jpg",
+				"sourceIndex": 56,
+				"output": "projects/azs-32-slonim/cover.webp",
+				"note": "Finished forecourt with benches, canopy and the shop building in low sun."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/01/izobrazhenie_viber_2025-01-29_14-09-58-019.jpg",
+					"sourceIndex": 9,
+					"output": "projects/azs-32-slonim/01.webp",
+					"note": "Canopy section being lifted into place."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/01/izobrazhenie_viber_2025-01-29_10-43-29-848.jpg",
+					"sourceIndex": 22,
+					"output": "projects/azs-32-slonim/02.webp",
+					"note": "Steel frame and columns during assembly."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/12/izobrazhenie_viber_2025-05-19_10-42-19-554.jpg",
+					"sourceIndex": 39,
+					"output": "projects/azs-32-slonim/03.webp",
+					"note": "Concrete pumping for the forecourt slab."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/12/izobrazhenie_viber_2025-05-19_10-42-19-983.jpg",
+					"sourceIndex": 46,
+					"output": "projects/azs-32-slonim/04.webp",
+					"note": "Finished service building and green entrance portal."
+				}
+			]
+		},
+		"mazs-5-lida": {
+			"sourceKey": "rekonstrukcija-zdanija-mazs-5-g-lida-ul-fomichjova-1a",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-zdanija-mazs-5-g-lida-ul-fomichjova-1a/",
+			"year": "2025",
+			"title": "Реконструкция здания МАЗС № 5 г. Лида, ул. Фомичёва, 1А",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2025/07/izobrazhenie_viber_2025-08-25_08-58-38-038.jpg",
+				"sourceIndex": 37,
+				"output": "projects/mazs-5-lida/cover.webp",
+				"note": "Finished CAFE MARKET facade with the green canopy line and clean paving."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/07/izobrazhenie_viber_2025-07-11_09-38-09-807.jpg",
+					"sourceIndex": 0,
+					"output": "projects/mazs-5-lida/01.webp",
+					"note": "Finished canopy and market facade from the forecourt."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/07/izobrazhenie_viber_2025-07-11_09-38-13-227.jpg",
+					"sourceIndex": 6,
+					"output": "projects/mazs-5-lida/02.webp",
+					"note": "Forecourt approach before the final works."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/07/izobrazhenie_viber_2025-08-25_16-00-27-058.jpg",
+					"sourceIndex": 29,
+					"output": "projects/mazs-5-lida/03.webp",
+					"note": "Facade and glazing works."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2025/07/izobrazhenie_viber_2025-08-25_15-57-43-452.jpg",
+					"sourceIndex": 31,
+					"output": "projects/mazs-5-lida/04.webp",
+					"note": "Interior with the new window line."
+				}
+			]
+		},
+		"press-foundation": {
+			"sourceKey": "vozvedenie-fundamenta-dlja-gidravlicheskih-press-nozhnic-s-navesom-i-prijamkom-g",
+			"sourcePage": "https://tavkor.by/vozvedenie-fundamenta-dlja-gidravlicheskih-press-nozhnic-s-navesom-i-prijamkom-g/",
+			"year": "2025",
+			"title": "«Возведение фундамента для гидравлических пресс-ножниц с навесом и приямком готовой продукции по адресу: г. Волковыск, ул. Октябрьская, 165»",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2025-09-26_12-29-37-718.jpg",
+				"sourceIndex": 100,
+				"output": "projects/press-foundation/cover.webp",
+				"note": "Completed hydraulic press-shear installation: blue portal press and building."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/11/izobrazhenie_viber_2024-11-06_16-28-30-761.jpg",
+					"sourceIndex": 53,
+					"output": "projects/press-foundation/01.webp",
+					"note": "Pile-driving works against an evening sky."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2025-09-26_12-29-36-650.jpg",
+					"sourceIndex": 98,
+					"output": "projects/press-foundation/02.webp",
+					"note": "Completed machine hall with the installed equipment."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2025-09-26_12-29-36-374.jpg",
+					"sourceIndex": 97,
+					"output": "projects/press-foundation/03.webp",
+					"note": "Blue stair tower and service annex under a clear sky."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/11/izobrazhenie_viber_2024-11-15_16-52-00-302.jpg",
+					"sourceIndex": 74,
+					"output": "projects/press-foundation/04.webp",
+					"note": "Foundation pit and press equipment during assembly."
+				}
+			]
+		},
+		"azs-79-vishnevka": {
+			"sourceKey": "rekonstrukcija-azs-79-minskij-r-n-papernjanskij-ss-52-rajon-a-g-vishnevka",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-79-minskij-r-n-papernjanskij-ss-52-rajon-a-g-vishnevka/",
+			"year": "2024",
+			"title": "Реконструкция АЗС № 79 Минский р-н, Папернянский с.с., 52, район а.г.Вишневка",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/img_20240524_160710-scaled.jpg",
+				"sourceIndex": 13,
+				"output": "projects/azs-79-vishnevka/cover.webp",
+				"note": "Wide finished view of the reconstructed station, canopy and shop under a clear sky."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/79.jpg",
+					"sourceIndex": 15,
+					"output": "projects/azs-79-vishnevka/01.webp",
+					"note": "Canopy frontage with the new paving works around it."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/79-img-d9f12fa2af1b5ed633a0dec27e8188ee-v.jpg",
+					"sourceIndex": 17,
+					"output": "projects/azs-79-vishnevka/02.webp",
+					"note": "Finished paving and drainage along the shop."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/emk-79-img-479d75149b4ee6a3353dfbe76b7ace21-v.jpg",
+					"sourceIndex": 7,
+					"output": "projects/azs-79-vishnevka/03.webp",
+					"note": "Underground tank installation."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/emk-79-img-93de429ad736d72a7c2406870a4a5869-v.jpg",
+					"sourceIndex": 8,
+					"output": "projects/azs-79-vishnevka/04.webp",
+					"note": "Fuel tank being lowered into its pit."
+				}
+			]
+		},
+		"azs-8-zhodino": {
+			"sourceKey": "rekonstrukcija-azs-8-g-zhodino-ul-boguslavo-pole-1b",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-8-g-zhodino-ul-boguslavo-pole-1b/",
+			"year": "2024",
+			"title": "Реконструкция АЗС № 8 г.Жодино, ул.Богуславо Поле, 1б",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-11-29_11-56-36-318.jpg",
+				"sourceIndex": 50,
+				"output": "projects/azs-8-zhodino/cover.webp",
+				"note": "Rain-soaked finished forecourt with canopy reflections, no people in the frame."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-07-17_12-42-42-817.jpg",
+					"sourceIndex": 20,
+					"output": "projects/azs-8-zhodino/01.webp",
+					"note": "Crane lifting the tank onto its foundations."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-07-17_13-15-30-364.jpg",
+					"sourceIndex": 22,
+					"output": "projects/azs-8-zhodino/02.webp",
+					"note": "Reservoir installation in the excavation."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-10-25_09-29-24-641.jpg",
+					"sourceIndex": 46,
+					"output": "projects/azs-8-zhodino/03.webp",
+					"note": "Paving works around the new canopy."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-11-29_11-56-38-521.jpg",
+					"sourceIndex": 51,
+					"output": "projects/azs-8-zhodino/04.webp",
+					"note": "Finished market building and forecourt."
+				}
+			]
+		},
+		"dormitory-pleshchenitsy": {
+			"sourceKey": "rekonstrukcija-zdanija-obshhezhitija-v-g-p-pleshhenicy-ul-sovetskaja-8",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-zdanija-obshhezhitija-v-g-p-pleshhenicy-ul-sovetskaja-8/",
+			"year": "2024",
+			"title": "Реконструкция здания общежития в г.п. Плещеницы, ул. Советская, 8",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-25_15-49-17-788.jpg",
+				"sourceIndex": 30,
+				"output": "projects/dormitory-pleshchenitsy/cover.webp",
+				"note": "Completed dormitory facade in warm afternoon light, street view."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-15_18-20-55-206.jpg",
+					"sourceIndex": 22,
+					"output": "projects/dormitory-pleshchenitsy/01.webp",
+					"note": "Crane and scaffolding around the reconstructed facade."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-15_18-20-54-718.jpg",
+					"sourceIndex": 18,
+					"output": "projects/dormitory-pleshchenitsy/02.webp",
+					"note": "Scaffolded facade during the insulation works."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-20_18-33-11-282.jpg",
+					"sourceIndex": 26,
+					"output": "projects/dormitory-pleshchenitsy/03.webp",
+					"note": "Finished orange-and-green facade in sun."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-09-11_09-14-56-071.jpg",
+					"sourceIndex": 37,
+					"output": "projects/dormitory-pleshchenitsy/04.webp",
+					"note": "Completed building from the garden side."
+				}
+			]
+		},
+		"ev-grodno-folyush": {
+			"sourceKey": "superbystryj-jelektrozarjadnyj-kompleks-na-op-foljush-g-grodno",
+			"sourcePage": "https://tavkor.by/superbystryj-jelektrozarjadnyj-kompleks-na-op-foljush-g-grodno/",
+			"year": "2024",
+			"title": "Супербыстрый электрозарядный комплекс на ОП Фолюш, г. Гродно",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/foljush2-e1721834742855.jpg",
+				"sourceIndex": 2,
+				"output": "projects/ev-grodno-folyush/cover.webp",
+				"note": "Row of fast EV chargers at dusk with the sky reflecting in the wet paving."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/fol-img-3efcce01184ce56c764f32957679f400-v.jpg",
+					"sourceIndex": 6,
+					"output": "projects/ev-grodno-folyush/01.webp",
+					"note": "Charging hub with a service van on the finished paving."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/foljush.jpg",
+					"sourceIndex": 3,
+					"output": "projects/ev-grodno-folyush/02.webp",
+					"note": "Finished paving and charger line."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/foljushshshsh.jpg",
+					"sourceIndex": 1,
+					"output": "projects/ev-grodno-folyush/03.webp",
+					"note": "Paved approach to the charging bays."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/fol-img-b4619c6cdbaed74d06d9e47f99d066db-v.jpg",
+					"sourceIndex": 5,
+					"output": "projects/ev-grodno-folyush/04.webp",
+					"note": "Red conduit runs during the electrical works."
+				}
+			]
+		},
+		"ev-volkovysk-pankova": {
+			"sourceKey": "zarjadnye-stancii-dlja-jelektromobilnogo-transporta-v-rajone-ul-pankova-57a-g-vo",
+			"sourcePage": "https://tavkor.by/zarjadnye-stancii-dlja-jelektromobilnogo-transporta-v-rajone-ul-pankova-57a-g-vo/",
+			"year": "2024",
+			"title": "«Зарядные станции для электромобильного транспорта в районе ул. Панкова, 57А, г. Волковыск»",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-12_16-54-12-542-1.jpg",
+				"sourceIndex": 13,
+				"output": "projects/ev-volkovysk-pankova/cover.webp",
+				"crop": {
+					"bottom": 0.16,
+					"right": 0.2
+				},
+				"note": "SUPER 120 kW chargers against blue sky, cropped at right and bottom to remove foreground plastic sheeting."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-02_17-13-42-391.jpg",
+					"sourceIndex": 10,
+					"output": "projects/ev-volkovysk-pankova/01.webp",
+					"note": "Cable conduits being laid for the chargers."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-05_17-20-08-750.jpg",
+					"sourceIndex": 11,
+					"output": "projects/ev-volkovysk-pankova/02.webp",
+					"note": "Charger foundations and conduit entries."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/08/izobrazhenie_viber_2024-07-31_16-42-39-538.jpg",
+					"sourceIndex": 6,
+					"output": "projects/ev-volkovysk-pankova/03.webp",
+					"note": "Charging bays with the parking apron."
+				}
+			]
+		},
+		"azs-11-brest": {
+			"sourceKey": "rekonstrukcija-azs-11-g-brest-pr-d-krepostnoj-4",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-11-g-brest-pr-d-krepostnoj-4/",
+			"year": "2023",
+			"title": "Реконструкция АЗС №11 г.Брест, пр-д Крепостной, 4",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/img_20230205_134044-scaled.jpg",
+				"sourceIndex": 1,
+				"output": "projects/azs-11-brest/cover.webp",
+				"note": "The signature green arch canopy across the station, low grey sky."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/img_20230205_134109-scaled.jpg",
+					"sourceIndex": 0,
+					"output": "projects/azs-11-brest/01.webp",
+					"note": "Finished arch canopy across the forecourt."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/img_20230205_133949-scaled.jpg",
+					"sourceIndex": 2,
+					"output": "projects/azs-11-brest/02.webp",
+					"note": "Service building beside the arch canopy."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/img_20230205_133924-scaled.jpg",
+					"sourceIndex": 3,
+					"output": "projects/azs-11-brest/03.webp",
+					"note": "Station approach with the arch overhead."
+				}
+			]
+		},
+		"azs-3-minsk": {
+			"sourceKey": "rekonstrukcija-azs-3-ul-serova-g-minske",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-3-ul-serova-g-minske/",
+			"year": "2023",
+			"title": "Реконструкция АЗС №3 ул.Серова, г.Минске",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/1694581584706-1.webp",
+				"sourceIndex": 0,
+				"output": "projects/azs-3-minsk/cover.webp",
+				"note": "Finished reconstructed station in its city setting, white-and-green canopy under a blue sky (source file is 900x495 — the only finished exterior on the page)."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/3-ja.jpg",
+					"sourceIndex": 5,
+					"output": "projects/azs-3-minsk/01.webp",
+					"note": "Canopy and forecourt while the paving works were still running."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/3-jajajaja.jpg",
+					"sourceIndex": 3,
+					"output": "projects/azs-3-minsk/02.webp",
+					"note": "Site works with the new canopy behind."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-38-49-047.jpg",
+					"sourceIndex": 15,
+					"output": "projects/azs-3-minsk/03.webp",
+					"note": "Operator register interior during the works."
+				}
+			]
+		},
+		"bellakt-milk-tanks": {
+			"sourceKey": "montazh-emkostej-dlja-prijomki-moloka-s-zakupkoj-oborudovanija-po-adresu-g-volko",
+			"sourcePage": "https://tavkor.by/montazh-emkostej-dlja-prijomki-moloka-s-zakupkoj-oborudovanija-po-adresu-g-volko/",
+			"year": "2022",
+			"title": "«Монтаж емкостей для приёмки молока с закупкой оборудования по адресу: г. Волковыск, ул. Октябрьская, 133»",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/08/izobrazhenie_viber_2024-08-06_10-32-14-098.jpg",
+				"sourceIndex": 5,
+				"output": "projects/bellakt-milk-tanks/cover.webp",
+				"note": "Finished white milk-reception building with blue roof and stainless silos behind."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/08/izobrazhenie_viber_2024-08-06_10-32-14-783.jpg",
+					"sourceIndex": 9,
+					"output": "projects/bellakt-milk-tanks/01.webp",
+					"note": "Silo battery with the new reception building."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/08/izobrazhenie_viber_2024-08-06_10-32-17-827.jpg",
+					"sourceIndex": 22,
+					"output": "projects/bellakt-milk-tanks/02.webp",
+					"note": "Crane and silos during erection."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/08/izobrazhenie_viber_2024-08-06_10-32-16-115.jpg",
+					"sourceIndex": 16,
+					"output": "projects/bellakt-milk-tanks/03.webp",
+					"note": "Crane setting a silo section in place."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/08/izobrazhenie_viber_2024-08-06_10-32-14-445.jpg",
+					"sourceIndex": 7,
+					"output": "projects/bellakt-milk-tanks/04.webp",
+					"note": "Reception building and silo row from the yard."
+				}
+			]
+		},
+		"azs-14-bolshaya-kaplica": {
+			"sourceKey": "rekonstrukcija-azs-14-v-d-bolshaja-kaplica-grodnenskogo-rajona",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-14-v-d-bolshaja-kaplica-grodnenskogo-rajona/",
+			"year": "2022",
+			"title": "Реконструкция АЗС №14 в д.Большая Каплица Гродненского района",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-37-07-774.jpg",
+				"sourceIndex": 0,
+				"output": "projects/azs-14-bolshaya-kaplica/cover.webp",
+				"note": "Finished canopy in low sun with the forecourt and traffic beyond."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-37-00-444.jpg",
+					"sourceIndex": 1,
+					"output": "projects/azs-14-bolshaya-kaplica/01.webp",
+					"note": "Paving materials staged under the new canopy."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-37-07-472.jpg",
+					"sourceIndex": 3,
+					"output": "projects/azs-14-bolshaya-kaplica/02.webp",
+					"note": "Finished forecourt from under the canopy."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-37-07-195.jpg",
+					"sourceIndex": 12,
+					"output": "projects/azs-14-bolshaya-kaplica/03.webp",
+					"note": "Opening day at the finished station."
+				}
+			]
+		},
+		"azs-62-borovlyany": {
+			"sourceKey": "azs-na-13-14-km-pravo-avtodorogi-m-3-minsk-vitebsk-azs-62-borovljany",
+			"sourcePage": "https://tavkor.by/azs-na-13-14-km-pravo-avtodorogi-m-3-minsk-vitebsk-azs-62-borovljany/",
+			"year": "2021",
+			"title": "АЗС на 13-14 км (право) автодороги М-3 Минск-Витебск (АЗС №62) Боровляны",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-31-42-410.jpg",
+				"sourceIndex": 2,
+				"output": "projects/azs-62-borovlyany/cover.webp",
+				"note": "Finished CAFE MARKET building and station frontage on a stormy-sky day."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-31-42-179.jpg",
+					"sourceIndex": 3,
+					"output": "projects/azs-62-borovlyany/01.webp",
+					"note": "Finished market building and forecourt."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-31-42-657.jpg",
+					"sourceIndex": 1,
+					"output": "projects/azs-62-borovlyany/02.webp",
+					"note": "Charger and bench line by the entrance."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-31-38-843.jpg",
+					"sourceIndex": 12,
+					"output": "projects/azs-62-borovlyany/03.webp",
+					"note": "Canopy frame being assembled."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-31-38-455.jpg",
+					"sourceIndex": 13,
+					"output": "projects/azs-62-borovlyany/04.webp",
+					"note": "Paving works below the new canopy."
+				}
+			]
+		},
+		"azs-chizhovka": {
+			"sourceKey": "stroitelstvo-azs-chizhovka-v-rajone-ul-uborevicha-ul-tashkentskoj",
+			"sourcePage": "https://tavkor.by/stroitelstvo-azs-chizhovka-v-rajone-ul-uborevicha-ul-tashkentskoj/",
+			"year": "2021",
+			"title": "Строительство АЗС Чижовка, в районе ул.Уборевича-ул.Ташкентской",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-32-49-442.jpg",
+				"sourceIndex": 1,
+				"output": "projects/azs-chizhovka/cover.webp",
+				"crop": {
+					"bottom": 0.12
+				},
+				"note": "Reconstructed canopy on a wet grey morning, reflections in the forecourt; bottom edge cropped to remove a car roof."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-32-49-715.jpg",
+					"sourceIndex": 0,
+					"output": "projects/azs-chizhovka/01.webp",
+					"note": "Finished market building on a wet morning."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-32-47-977.jpg",
+					"sourceIndex": 6,
+					"output": "projects/azs-chizhovka/02.webp",
+					"note": "Earthworks for the new forecourt."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-32-47-710.jpg",
+					"sourceIndex": 7,
+					"output": "projects/azs-chizhovka/03.webp",
+					"note": "Prepared sub-base and drainage."
+				}
+			]
+		},
+		"azs-7-skidel": {
+			"sourceKey": "rekonstrukcija-azs-7-po-ul-lenina-76b-v-g-skidel",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-7-po-ul-lenina-76b-v-g-skidel/",
+			"year": "2020",
+			"title": "Реконструкция АЗС №7 по ул. Ленина, 76Б в г.Скидель",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-25-47-602.jpg",
+				"sourceIndex": 5,
+				"output": "projects/azs-7-skidel/cover.webp",
+				"note": "Finished BЕЛОРУСНЕФТЬ canopy with a van and clean line marking."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-25-47-217.jpg",
+					"sourceIndex": 6,
+					"output": "projects/azs-7-skidel/01.webp",
+					"note": "Finished CAFE MARKET facade."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-25-46-530.jpg",
+					"sourceIndex": 8,
+					"output": "projects/azs-7-skidel/02.webp",
+					"note": "Canopy steel frame and tank being installed."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-25-45-046.jpg",
+					"sourceIndex": 12,
+					"output": "projects/azs-7-skidel/03.webp",
+					"note": "Foundation pit and reinforcement."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-25-43-212.jpg",
+					"sourceIndex": 17,
+					"output": "projects/azs-7-skidel/04.webp",
+					"note": "Underground tank on site."
+				}
+			]
+		},
+		"azs-27-ivacevichi": {
+			"sourceKey": "rekonstrukcija-azs-27-ivacevichskij-rajon-r-2-144-j-km-2",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-27-ivacevichskij-rajon-r-2-144-j-km-2/",
+			"year": "2019",
+			"title": "Реконструкция АЗС №27 (Ивацевичский район, Р-2,144-й км, 2)",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-21-39-754.jpg",
+				"sourceIndex": 7,
+				"output": "projects/azs-27-ivacevichi/cover.webp",
+				"crop": {
+					"bottom": 0.13,
+					"right": 0.06
+				},
+				"note": "CAFE MARKET at night, green light on wet paving; cropped at right and bottom to remove the camera timestamp and car window edge."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-21-38-511.jpg",
+					"sourceIndex": 11,
+					"output": "projects/azs-27-ivacevichi/01.webp",
+					"note": "Finished forecourt and canopy from the road."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-21-46-676.jpg",
+					"sourceIndex": 1,
+					"output": "projects/azs-27-ivacevichi/02.webp",
+					"note": "Newly fitted operator interior."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-21-39-108.jpg",
+					"sourceIndex": 8,
+					"output": "projects/azs-27-ivacevichi/03.webp",
+					"note": "Station forecourt with the shop beyond."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-21-37-207.jpg",
+					"sourceIndex": 17,
+					"output": "projects/azs-27-ivacevichi/04.webp",
+					"note": "Canopy frame during reconstruction."
+				}
+			]
+		},
+		"azs-31-zelva": {
+			"sourceKey": "rekonstrukcija-azs-31-g-p-zelva-ul-shossejnaja-1",
+			"sourcePage": "https://tavkor.by/rekonstrukcija-azs-31-g-p-zelva-ul-shossejnaja-1/",
+			"year": "2018",
+			"title": "АЗС №31 г.п.Зельва, ул.Шоссейная,1",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/photo_2024-07-25_13-40-19.jpg",
+				"sourceIndex": 0,
+				"output": "projects/azs-31-zelva/cover.webp",
+				"note": "Reconstructed station under a bright sky with the green canopy and shop."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-52-48-150.jpg",
+					"sourceIndex": 1,
+					"output": "projects/azs-31-zelva/01.webp",
+					"note": "Figure on the demolition rubble against the sky."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-52-56-412.jpg",
+					"sourceIndex": 8,
+					"output": "projects/azs-31-zelva/02.webp",
+					"note": "Demolition and site clearance."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-52-57-668.jpg",
+					"sourceIndex": 7,
+					"output": "projects/azs-31-zelva/03.webp",
+					"note": "Old structures during dismantling."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-06-19_10-53-00-310.jpg",
+					"sourceIndex": 5,
+					"output": "projects/azs-31-zelva/04.webp",
+					"note": "Reinforcement works for the new foundations."
+				}
+			]
+		},
+		"admin-building-volkovysk": {
+			"sourceKey": "stroitelstvo-zdanija-administrativno-torgovogo-naznachenija-v-gorode-volkovyske-",
+			"sourcePage": "https://tavkor.by/stroitelstvo-zdanija-administrativno-torgovogo-naznachenija-v-gorode-volkovyske-/",
+			"year": "2017",
+			"title": "«Строительство здания административно-торгового назначения в городе Волковыске по улице Жолудева У-1575»",
+			"cover": {
+				"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-07_10-15-24-667.jpg",
+				"sourceIndex": 24,
+				"output": "projects/admin-building-volkovysk/cover.webp",
+				"note": "Completed administrative-trading building in Volkovysk, seen across the lawn from the street."
+			},
+			"gallery": [
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-07_10-15-21-553.jpg",
+					"sourceIndex": 12,
+					"output": "projects/admin-building-volkovysk/01.webp",
+					"note": "Street view of the building during the works."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-07_10-15-21-923.jpg",
+					"sourceIndex": 13,
+					"output": "projects/admin-building-volkovysk/02.webp",
+					"note": "Red steel roof trusses inside the shell."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-07_10-15-23-580.jpg",
+					"sourceIndex": 18,
+					"output": "projects/admin-building-volkovysk/03.webp",
+					"note": "Main stair during the works."
+				},
+				{
+					"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-08-07_10-15-16-926.jpg",
+					"sourceIndex": 1,
+					"output": "projects/admin-building-volkovysk/04.webp",
+					"note": "Concrete frame during construction."
+				}
+			]
+		}
+	},
+	"editorial": [
+		{
+			"source": "https://tavkor.by/wp-content/uploads/2024/07/img_20230205_134109-scaled.jpg",
+			"sourceIndex": 0,
+			"output": "editorial/hero.webp",
+			"note": "Primary hero candidate: green arch canopy across the frame, two thirds of the frame is an uncluttered grey sky for the monumental «ТАВКОР» wordmark in paper white; finished object, no people in focus.",
+			"project": "azs-11-brest",
+			"sourceKey": "rekonstrukcija-azs-11-g-brest-pr-d-krepostnoj-4"
+		},
+		{
+			"source": "https://tavkor.by/wp-content/uploads/2024/07/img_20240524_160710-scaled.jpg",
+			"sourceIndex": 13,
+			"output": "editorial/hero-b.webp",
+			"note": "Alternative hero: wide finished station under a clean blue sky; very uncluttered, slightly brighter than the primary.",
+			"project": "azs-79-vishnevka",
+			"sourceKey": "rekonstrukcija-azs-79-minskij-r-n-papernjanskij-ss-52-rajon-a-g-vishnevka"
+		},
+		{
+			"source": "https://tavkor.by/wp-content/uploads/2026/03/izobrazhenie_viber_2026-10-30_15-40-31-287.jpg",
+			"sourceIndex": 11,
+			"output": "editorial/hero-c.webp",
+			"crop": {
+				"bottom": 0.12
+			},
+			"note": "Alternative hero with more drama: grey cloud bank over the finished station; bottom 12% cropped to remove a blurred foreground object.",
+			"project": "azs-82-shomyslitsy",
+			"sourceKey": "rekonstrukcija-azs-82-raspolozhennoj-po-adresu-minskaja-obl-minskij-r-n-shhomysl"
+		},
+		{
+			"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2025-09-26_12-29-38-859.jpg",
+			"sourceIndex": 103,
+			"output": "editorial/about-base.webp",
+			"note": "Production base plate: completed press-shear plant and machine yard in Volkovysk — the company at work as an industrial builder.",
+			"project": "press-foundation",
+			"sourceKey": "vozvedenie-fundamenta-dlja-gidravlicheskih-press-nozhnic-s-navesom-i-prijamkom-g"
+		},
+		{
+			"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2024-07-17_12-42-42-567.jpg",
+			"sourceIndex": 18,
+			"output": "editorial/about-fleet.webp",
+			"note": "Fleet plate: the company crane lifting a fuel reservoir; loader and truck in frame.",
+			"project": "azs-8-zhodino",
+			"sourceKey": "rekonstrukcija-azs-8-g-zhodino-ul-boguslavo-pole-1b"
+		},
+		{
+			"source": "https://tavkor.by/wp-content/uploads/2024/11/izobrazhenie_viber_2024-10-28_16-00-43-610.jpg",
+			"sourceIndex": 34,
+			"output": "editorial/quality.webp",
+			"note": "Quality plate: reinforcement cage lifted by crane against the sky — precision and engineering control.",
+			"project": "press-foundation",
+			"sourceKey": "vozvedenie-fundamenta-dlja-gidravlicheskih-press-nozhnic-s-navesom-i-prijamkom-g"
+		},
+		{
+			"source": "https://tavkor.by/wp-content/uploads/2024/11/izobrazhenie_viber_2024-11-06_17-21-55-432.jpg",
+			"sourceIndex": 57,
+			"output": "editorial/careers.webp",
+			"note": "Careers plate: two workers watching a concrete pour, seen from behind — human but faces not in focus.",
+			"project": "press-foundation",
+			"sourceKey": "vozvedenie-fundamenta-dlja-gidravlicheskih-press-nozhnic-s-navesom-i-prijamkom-g"
+		},
+		{
+			"source": "https://tavkor.by/wp-content/uploads/2024/12/izobrazhenie_viber_2025-07-11_09-19-03-098.jpg",
+			"sourceIndex": 57,
+			"output": "editorial/geography.webp",
+			"note": "Geography plate: a wide roadside view of a finished station under an open sky, used as a wide caption image.",
+			"project": "azs-32-slonim",
+			"sourceKey": "rekonstrukcija-azs-32-g-slonim"
+		},
+		{
+			"source": "https://tavkor.by/wp-content/uploads/2024/07/izobrazhenie_viber_2025-09-26_12-29-36-374.jpg",
+			"sourceIndex": 97,
+			"output": "editorial/contacts.webp",
+			"note": "Contacts plate: the completed blue production-building annex of the press-shear facility in Volkovysk, part of the company's home base.",
+			"project": "press-foundation",
+			"sourceKey": "vozvedenie-fundamenta-dlja-gidravlicheskih-press-nozhnic-s-navesom-i-prijamkom-g"
+		}
+	]
+}

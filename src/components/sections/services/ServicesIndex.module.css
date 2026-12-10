@@ -1,0 +1,186 @@
+/*
+ * ServicesIndex — the six directions as an editorial index. Numbered rows with
+ * a display-serif title, a mono tagline, the summary and one representative
+ * object plate; consecutive rows mirror their columns and hairlines close every
+ * entry.
+ */
+
+.root {
+	padding-block: var(--space-section-tight) var(--space-section);
+}
+
+.head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: end;
+	justify-content: space-between;
+	gap: var(--space-4);
+	padding-block-end: var(--space-5);
+	border-block-end: 1px solid var(--line-strong);
+}
+
+.list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-block-end: 1px solid var(--line);
+}
+
+.item {
+	border-block-start: 1px solid var(--line);
+}
+
+.row {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-5);
+	padding-block: var(--space-6);
+}
+
+.index {
+	display: flex;
+	align-items: baseline;
+	gap: var(--space-3);
+}
+
+.body {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-3);
+	min-inline-size: 0;
+}
+
+.title {
+	max-inline-size: 20ch;
+	margin: 0;
+	font-family: var(--font-display);
+	font-size: var(--text-h2);
+	font-weight: 500;
+	line-height: var(--leading-tight);
+	letter-spacing: var(--tracking-display);
+	text-wrap: balance;
+}
+
+.link {
+	color: inherit;
+	text-decoration: none;
+}
+
+/* The stretched link makes the whole service entry one keyboard stop. */
+.link::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+}
+
+.link:hover,
+.link:focus-visible {
+	text-decoration: underline;
+	text-decoration-color: var(--accent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.16em;
+}
+
+.summary {
+	max-inline-size: 44ch;
+	font-size: var(--text-small);
+	line-height: 1.5;
+	color: var(--fg-soft);
+	text-wrap: pretty;
+}
+
+.action {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-3);
+	margin-block-start: var(--space-1);
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	font-weight: 500;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--fg-soft);
+	transition: color var(--dur) var(--ease-out);
+}
+
+.action svg {
+	inline-size: 1rem;
+	block-size: 1rem;
+	transition: transform var(--dur) var(--ease-out);
+}
+
+.row:hover .action,
+.row:focus-within .action {
+	color: var(--accent-ink);
+}
+
+.row:hover .action svg,
+.row:focus-within .action svg {
+	transform: translateX(0.3em);
+}
+
+.row:hover :global(.plate__img),
+.row:focus-within :global(.plate__img) {
+	transform: scale(1.03);
+}
+
+.plate {
+	min-inline-size: 0;
+}
+
+@media (min-width: 48em) {
+	.row {
+		grid-template-columns: 3rem minmax(0, 1fr);
+		column-gap: var(--space-5);
+	}
+
+	.index {
+		flex-direction: column;
+	}
+
+	.body,
+	.plate {
+		grid-column: 2;
+	}
+}
+
+@media (min-width: 64em) {
+	.row {
+		grid-template-columns: 3.5rem repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		row-gap: 0;
+		align-items: center;
+		padding-block: var(--space-7);
+	}
+
+	/* Pin every cell to one row so mirrored spreads never wrap. */
+	.row > * {
+		grid-row: 1;
+	}
+
+	.index {
+		grid-column: 1;
+		align-self: start;
+		padding-block-start: var(--space-2);
+	}
+
+	.body {
+		grid-column: 2 / span 6;
+	}
+
+	.plate {
+		grid-column: 9 / span 4;
+	}
+
+	/* Asymmetry: every second direction mirrors the spread. */
+	.item:nth-child(even) .body {
+		grid-column: 7 / span 6;
+	}
+
+	.item:nth-child(even) .plate {
+		grid-column: 2 / span 4;
+	}
+}

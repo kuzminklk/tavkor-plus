@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Тавкор Плюс">
+	<rect width="64" height="64" fill="#EFEBE1"/>
+	<g fill="none" stroke="#141210" stroke-width="3.2" stroke-linecap="square">
+		<circle cx="32" cy="25.6" r="9"/>
+		<path d="M32 6.4v7.2M32 34.6v10.2M13 25.6h6.4M41 25.6h6.4"/>
+	</g>
+	<path d="M26.5 43.6 32 54.4l5.5-10.8z" fill="#D94C1B"/>
+</svg>

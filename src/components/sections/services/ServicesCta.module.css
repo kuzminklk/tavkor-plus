@@ -1,0 +1,65 @@
+/*
+ * ServicesCta — the closing contact band of a service page. The page's single
+ * dark room: statement and sentence on the left, the primary action and the
+ * direct phone line on the right.
+ */
+
+.root {
+	background: var(--bg-deep);
+}
+
+.inner {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-6);
+}
+
+.main {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+	min-inline-size: 0;
+}
+
+.title {
+	max-inline-size: 20ch;
+	font-size: var(--text-h2);
+	line-height: var(--leading-tight);
+}
+
+.text {
+	max-inline-size: var(--measure-narrow);
+}
+
+.actions {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-4);
+}
+
+.phone {
+	color: var(--fg);
+}
+
+.phone:hover,
+.phone:focus-visible {
+	color: var(--accent-ink);
+}
+
+@media (min-width: 64em) {
+	.inner {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		align-items: end;
+	}
+
+	.main {
+		grid-column: 1 / span 7;
+	}
+
+	.actions {
+		grid-column: 9 / span 4;
+		padding-block-end: var(--space-1);
+	}
+}

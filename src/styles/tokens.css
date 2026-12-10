@@ -1,0 +1,124 @@
+/*
+ * Design tokens — «Каталог построенного» / The Built Catalogue.
+ *
+ * This is the only stylesheet allowed to contain raw colour values. Every other
+ * file and every component references these semantic custom properties. The
+ * `.dark-room` / `.on-dark` scopes in `components.css` remap the same names for
+ * dark surfaces, so a component written once works on paper and on ink.
+ *
+ * Reference: docs/design/visual-language.md, docs/design/typography.md.
+ */
+
+:root {
+	/* ── Surfaces ─────────────────────────────────────────────────────────── */
+	/* Warm paper architecture: one accent hue, no gradients, no shadows. */
+	--bg: #efebe1; /* default paper surface */
+	--bg-lift: #f6f2e9; /* raised paper: panels, plate mats, hover fills */
+	--bg-deep: #121110; /* the dark "exhibition room" section */
+	--bg-deep-lift: #1d1a17; /* raised surface inside a dark room */
+
+	/* ── Type colour ──────────────────────────────────────────────────────── */
+	--fg: #141210; /* ink type on paper */
+	--fg-soft: #57524a; /* secondary prose, captions (AA 6.5:1 on --bg) */
+	--fg-dim: #8a8378; /* decorative / disabled only — 3.1:1, not for text */
+	--paper: #f1ede4; /* type on dark surfaces */
+	--paper-soft: rgba(241, 237, 228, 0.78); /* secondary type on dark */
+	--paper-faint: rgba(241, 237, 228, 0.56); /* decorative type on dark */
+
+	/* ── Hairlines and frames ─────────────────────────────────────────────── */
+	--line: rgba(20, 18, 16, 0.16);
+	--line-strong: rgba(20, 18, 16, 0.4);
+	--line-dark: rgba(241, 237, 228, 0.18);
+	--line-dark-strong: rgba(241, 237, 228, 0.42);
+
+	/* ── Signal accent — safety-vest / oxide orange ───────────────────────── */
+	/* One hue family, three values, each with a job:
+	 * --accent      decorative markers, rules, indices on paper (3.5:1, large only)
+	 * --accent-ink  accent as small text on paper (5.4:1, AA)
+	 * --accent-lift accent as small text on --bg-deep (5.2:1, AA)
+	 */
+	--accent: #d94c1b;
+	--accent-ink: #a83a12;
+	--accent-lift: #e45a24;
+
+	/* ── Imagery ──────────────────────────────────────────────────────────── */
+	/* Flat ink wash for type over photography. Never a gradient. */
+	--overlay-ink: rgba(18, 17, 16, 0.42);
+	--overlay-ink-soft: rgba(18, 17, 16, 0.24);
+	--plate-frame-bg: var(--bg-lift);
+	--plate-frame-line: var(--line-strong);
+	--plate-media-bg: var(--bg-deep);
+
+	/* ── Type scale (docs/design/typography.md) ───────────────────────────── */
+	--text-wordmark: clamp(4.25rem, 15vw, 15rem);
+	--text-display: clamp(2.6rem, 6.5vw, 6.5rem);
+	--text-h1: clamp(2.4rem, 5.5vw, 5rem);
+	--text-h2: clamp(1.9rem, 3.6vw, 3.4rem);
+	--text-h3: clamp(1.35rem, 2vw, 1.75rem);
+	--text-lead: clamp(1.125rem, 1.55vw, 1.4375rem);
+	/* Body copy stays at >=17px on the smallest viewport (accessibility spec). */
+	--text-body: clamp(1.0625rem, 1.05vw, 1.1875rem);
+	--text-small: 0.875rem;
+	--text-meta: 0.8125rem;
+	--text-label: 0.6875rem;
+	--text-micro: 0.625rem;
+
+	/* Wordmark lockup steps: header, footer, single-line. */
+	--wordmark-sm: 1.1875rem;
+	--wordmark-md: 2rem;
+	--wordmark-lg: clamp(2.25rem, 4.5vw, 3.5rem);
+
+	--leading-display: 0.9;
+	--leading-tight: 1.06;
+	--leading-body: 1.55;
+	--tracking-display: -0.02em;
+	--tracking-label: 0.16em;
+	--tracking-mono: 0.04em;
+	--measure: 64ch; /* comfortable reading measure */
+	--measure-narrow: 46ch;
+
+	/* ── Space ────────────────────────────────────────────────────────────── */
+	--space-1: 0.25rem;
+	--space-2: 0.5rem;
+	--space-3: 0.75rem;
+	--space-4: 1rem;
+	--space-5: 1.5rem;
+	--space-6: 2rem;
+	--space-7: 3rem;
+	--space-8: 4rem;
+	--space-9: 6rem;
+	--space-10: 8rem;
+	/* Section vertical rhythm — generous, museum-catalogue whitespace. */
+	--space-section: clamp(6rem, 11vw, 11rem);
+	--space-section-tight: clamp(4rem, 7vw, 7rem);
+
+	/* ── Layout ───────────────────────────────────────────────────────────── */
+	--container: 1600px;
+	--gutter: clamp(1.25rem, 4.5vw, 5rem);
+	--grid-gap: clamp(1rem, 2vw, 2rem);
+	--grid-gap-block: clamp(2rem, 4vw, 4rem);
+	--header-h: clamp(3.75rem, 4.6vw, 4.75rem);
+	--plate-mat: clamp(0.75rem, 1.3vw, 1.5rem);
+	--focus-ring: 2px;
+	--focus-offset: 3px;
+
+	/* ── Motion — restrained editorial fades, no parallax ─────────────────── */
+	--ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+	--ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+	--dur-fast: 160ms;
+	--dur: 320ms;
+	--dur-slow: 700ms;
+	--reveal-dur: 700ms;
+	--reveal-shift: 1rem; /* 16 px */
+
+	/* ── Component tokens (remapped by .dark-room / .on-dark) ─────────────── */
+	--btn-solid-hover-bg: var(--accent-ink);
+	--btn-solid-hover-fg: var(--paper);
+	--selection-bg: var(--fg);
+	--selection-fg: var(--bg);
+
+	/* ── Layers ───────────────────────────────────────────────────────────── */
+	--z-header: 50;
+	--z-menu: 60;
+	--z-skip: 100;
+}

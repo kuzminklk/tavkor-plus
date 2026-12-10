@@ -1,0 +1,73 @@
+/*
+ * AboutBase — the production-base exhibit on the dark room surface. Tokens are
+ * remapped by `.dark-room`, so prose, indices and hairlines need no variants.
+ */
+
+.layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-7);
+}
+
+.prose {
+	max-inline-size: var(--measure);
+}
+
+.itemsWrap {
+	min-inline-size: 0;
+}
+
+.items {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.item {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+	padding-block: var(--space-5);
+	border-block-start: 1px solid var(--line);
+}
+
+.itemTitle {
+	font-size: var(--text-h3);
+	line-height: var(--leading-tight);
+}
+
+.itemText {
+	max-inline-size: var(--measure-narrow);
+	font-size: var(--text-small);
+	line-height: 1.5;
+	color: var(--fg-soft);
+}
+
+@media (min-width: 48em) {
+	.items {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+	}
+
+	.item {
+		padding-block-end: var(--space-6);
+	}
+}
+
+@media (min-width: 64em) {
+	.layout {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		align-items: start;
+	}
+
+	.prose {
+		grid-column: 1 / span 4;
+	}
+
+	.itemsWrap {
+		grid-column: 6 / span 7;
+	}
+}

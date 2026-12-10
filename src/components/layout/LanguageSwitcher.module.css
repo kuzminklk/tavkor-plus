@@ -1,0 +1,54 @@
+/*
+ * Language switcher — mono codes separated by hairlines, the current one
+ * marked with an accent underline.
+ */
+
+.list {
+	display: flex;
+	align-items: center;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.item {
+	display: flex;
+	align-items: center;
+}
+
+.item + .item::before {
+	content: '/';
+	padding-inline: 0.15rem;
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	line-height: 1;
+	color: var(--fg-dim);
+}
+
+.link {
+	display: inline-flex;
+	align-items: center;
+	min-block-size: 2.75rem;
+	padding-inline: 0.3rem;
+	font-family: var(--font-mono);
+	font-size: var(--text-label);
+	font-weight: 500;
+	letter-spacing: 0.1em;
+	line-height: 1;
+	text-transform: uppercase;
+	text-decoration: none;
+	color: var(--fg-soft);
+	transition: color var(--dur) var(--ease-out);
+}
+
+.link:hover {
+	color: var(--fg);
+}
+
+.link[aria-current] {
+	color: var(--fg);
+	text-decoration: underline;
+	text-decoration-color: var(--accent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.45em;
+}

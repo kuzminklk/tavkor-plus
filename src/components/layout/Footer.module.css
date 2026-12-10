@@ -1,0 +1,247 @@
+/*
+ * Footer — the catalogue colophon. Raised paper panel, hairline structure,
+ * no rounded corners, no shadows.
+ */
+
+.root {
+	background: var(--bg-lift);
+	border-block-start: 1px solid var(--line-strong);
+	color: var(--fg);
+}
+
+.inner {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-8);
+	padding-block: var(--space-9) var(--space-6);
+}
+
+.top {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-7);
+}
+
+/* ── Wordmark and tagline ─────────────────────────────────────────────────── */
+
+.brandCol {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+}
+
+.wordmarkLink {
+	align-self: flex-start;
+	color: var(--fg);
+	text-decoration: none;
+}
+
+.tagline {
+	max-inline-size: 26ch;
+	font-family: var(--font-display);
+	font-style: italic;
+	font-size: var(--text-lead);
+	font-weight: 400;
+	line-height: 1.25;
+	color: var(--fg-soft);
+}
+
+/* ── Section links ────────────────────────────────────────────────────────── */
+
+.navCol {
+	min-inline-size: 0;
+}
+
+.navList {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.navList a {
+	font-family: var(--font-mono);
+	font-size: var(--text-label);
+	font-weight: 500;
+	letter-spacing: var(--tracking-label);
+	line-height: 1.4;
+	text-transform: uppercase;
+	color: var(--fg-soft);
+}
+
+.navList a:hover {
+	color: var(--fg);
+}
+
+/* ── Offices ──────────────────────────────────────────────────────────────── */
+
+.colTitle {
+	margin-block-end: var(--space-4);
+}
+
+.offices {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+}
+
+.office {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-2);
+}
+
+.officeLabel {
+	font-family: var(--font-display);
+	font-size: 1.1rem;
+	font-weight: 500;
+	line-height: 1.2;
+	letter-spacing: -0.01em;
+	color: var(--fg);
+}
+
+.address {
+	display: flex;
+	flex-direction: column;
+	font-family: var(--font-mono);
+	font-size: var(--text-meta);
+	font-style: normal;
+	line-height: 1.6;
+	letter-spacing: 0.02em;
+	color: var(--fg-soft);
+}
+
+.note {
+	font-size: var(--text-small);
+	line-height: 1.5;
+	color: var(--fg-soft);
+}
+
+.contactLink {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: 1.5;
+	letter-spacing: 0.02em;
+	text-decoration: none;
+	color: var(--fg);
+}
+
+.contactLink:hover {
+	color: var(--accent-ink);
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.25em;
+}
+
+.mapLink {
+	margin-block-start: var(--space-1);
+	color: var(--fg-soft);
+}
+
+.mapLink:hover {
+	color: var(--fg);
+}
+
+/* ── Contact column ───────────────────────────────────────────────────────── */
+
+.contactCol {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-3);
+	min-inline-size: 0;
+}
+
+.contactCol .contactLink {
+	font-size: var(--text-meta);
+}
+
+.contactCol .contactLink:first-of-type {
+	font-size: var(--text-h3);
+	font-family: var(--font-display);
+	letter-spacing: var(--tracking-display);
+	line-height: 1.1;
+}
+
+/* ── Colophon bar ─────────────────────────────────────────────────────────── */
+
+.bottom {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: var(--space-3) var(--space-6);
+	padding-block-start: var(--space-5);
+	border-block-start: 1px solid var(--line);
+}
+
+.copyright,
+.meta,
+.legalLink {
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	line-height: 1.6;
+	letter-spacing: 0.04em;
+	color: var(--fg-soft);
+}
+
+.copyright {
+	color: var(--fg);
+}
+
+.legalLink {
+	text-decoration: none;
+}
+
+.legalLink:hover {
+	color: var(--fg);
+}
+
+.backToTop {
+	align-self: center;
+	margin-inline-start: auto;
+}
+
+/* ── Desktop grid ─────────────────────────────────────────────────────────── */
+
+@media (min-width: 40em) {
+	.offices {
+		flex-direction: row;
+		gap: var(--space-7);
+	}
+
+	.office {
+		flex: 1 1 0;
+	}
+}
+
+@media (min-width: 64em) {
+	.top {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		align-items: start;
+	}
+
+	.brandCol {
+		grid-column: 1 / span 4;
+		padding-inline-end: var(--space-7);
+	}
+
+	.navCol {
+		grid-column: 5 / span 2;
+	}
+
+	.officesCol {
+		grid-column: 7 / span 3;
+	}
+
+	.contactCol {
+		grid-column: 10 / span 3;
+	}
+
+	.offices {
+		flex-direction: column;
+	}
+}

@@ -1,0 +1,58 @@
+/*
+ * ServiceStatement — the monumental claim of a direction. The display-serif
+ * tagline runs across the main column, the description paragraphs follow in a
+ * reading measure, and a representative object plate sits in the margin.
+ */
+
+.root {
+	padding-block: var(--space-section);
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-7);
+}
+
+.main {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-7);
+	min-inline-size: 0;
+}
+
+.statement {
+	max-inline-size: 18ch;
+	font-family: var(--font-display);
+	font-size: var(--text-display);
+	font-weight: 500;
+	line-height: var(--leading-display);
+	letter-spacing: var(--tracking-display);
+	text-wrap: balance;
+}
+
+.prose {
+	max-inline-size: var(--measure);
+}
+
+.aside {
+	min-inline-size: 0;
+}
+
+@media (min-width: 64em) {
+	.grid {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		align-items: start;
+	}
+
+	.main {
+		grid-column: 1 / span 7;
+	}
+
+	.aside {
+		grid-column: 9 / span 4;
+		position: sticky;
+		inset-block-start: calc(var(--header-h) + var(--space-6));
+	}
+}

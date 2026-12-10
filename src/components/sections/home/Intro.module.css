@@ -1,0 +1,52 @@
+/*
+ * Intro — the page's first paper band: one oversized statement, then the
+ * editorial prose column and the four-fact register. The asymmetry is the
+ * point: the register sits high on the right while the prose keeps the reading
+ * measure on the left.
+ */
+
+.layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-7);
+}
+
+.story {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+	min-inline-size: 0;
+}
+
+.lead {
+	max-inline-size: var(--measure);
+}
+
+.prose {
+	max-inline-size: var(--measure);
+}
+
+.stats {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--space-6) var(--space-5);
+	min-inline-size: 0;
+}
+
+@media (min-width: 64em) {
+	.layout {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		align-items: start;
+	}
+
+	.story {
+		grid-column: 1 / span 6;
+	}
+
+	.stats {
+		grid-column: 8 / span 5;
+		align-self: start;
+		padding-block-start: var(--space-2);
+	}
+}

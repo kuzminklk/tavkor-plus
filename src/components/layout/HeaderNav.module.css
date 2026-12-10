@@ -1,0 +1,59 @@
+/*
+ * Primary navigation — tracked mono labels with an accent tick for the
+ * current section.
+ */
+
+.nav {
+	display: none;
+}
+
+.list {
+	display: flex;
+	align-items: center;
+	gap: clamp(1rem, 1.8vw, 1.75rem);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.link {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	min-block-size: 2.75rem;
+	padding-block: 0.5rem;
+	font-family: var(--font-mono);
+	font-size: var(--text-label);
+	font-weight: 500;
+	letter-spacing: 0.12em;
+	line-height: 1;
+	text-transform: uppercase;
+	text-decoration: none;
+	color: var(--fg-soft);
+	transition: color var(--dur) var(--ease-out);
+}
+
+.link:hover {
+	color: var(--fg);
+}
+
+/* Small signal tick above the current section. */
+.link[aria-current='page'] {
+	color: var(--fg);
+}
+
+.link[aria-current='page']::before {
+	content: '';
+	position: absolute;
+	inset-block-start: 0;
+	inset-inline-start: 0;
+	inline-size: 1.1rem;
+	block-size: 2px;
+	background: var(--accent);
+}
+
+@media (min-width: 60em) {
+	.nav {
+		display: block;
+	}
+}

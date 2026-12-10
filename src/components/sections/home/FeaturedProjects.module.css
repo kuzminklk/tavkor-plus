@@ -1,0 +1,74 @@
+/*
+ * FeaturedProjects — the catalogue in miniature. The plate compositions are
+ * deliberately unequal: one wide object, a staggered pair and a three-plate row
+ * whose tall civil-object plate anchors the middle. Below 64em the plates stack
+ * but keep their frames, captions and the alternating indent.
+ */
+
+.grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	row-gap: var(--space-7);
+	align-items: start;
+}
+
+.plateA,
+.plateB,
+.plateC,
+.plateD,
+.plateE {
+	min-inline-size: 0;
+}
+
+@media (max-width: 47.99em) {
+	.plateB,
+	.plateD {
+		margin-inline-start: var(--space-5);
+	}
+}
+
+@media (min-width: 48em) and (max-width: 63.99em) {
+	.grid {
+		row-gap: var(--space-8);
+	}
+
+	.plateB,
+	.plateD {
+		margin-inline-start: 8%;
+	}
+}
+
+@media (min-width: 64em) {
+	.grid {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		row-gap: var(--space-9);
+	}
+
+	/* Row one: the wide industrial plate, then a smaller station plate dropped
+	 * a full section step to open the diagonal. */
+	.plateA {
+		grid-column: 1 / span 7;
+	}
+
+	.plateB {
+		grid-column: 9 / span 4;
+		padding-block-start: var(--space-9);
+	}
+
+	/* Row two: an indented triptych. The tall dormitory plate in the middle
+	 * keeps the register from resolving into a symmetric row. */
+	.plateC {
+		grid-column: 2 / span 3;
+	}
+
+	.plateD {
+		grid-column: 6 / span 4;
+		padding-block-start: var(--space-7);
+	}
+
+	.plateE {
+		grid-column: 10 / span 3;
+		padding-block-start: var(--space-9);
+	}
+}

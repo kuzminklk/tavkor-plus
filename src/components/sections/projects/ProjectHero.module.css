@@ -1,0 +1,112 @@
+/*
+ * ProjectHero — the opener of a project page: catalogue number and kicker, the
+ * object title and summary, then the cover plate cropped as a full-bleed band.
+ * One object presented as one catalogue page.
+ */
+
+.hero {
+	padding-block: var(--space-section-tight) 0;
+}
+
+.inner {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-6);
+}
+
+.top {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-4);
+}
+
+.eyebrow {
+	display: flex;
+	align-items: center;
+	gap: var(--space-3);
+}
+
+.body {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-6);
+	align-items: end;
+}
+
+.title {
+	max-inline-size: 18ch;
+	font-size: var(--text-h1);
+	font-weight: 500;
+	line-height: var(--leading-display);
+	letter-spacing: var(--tracking-display);
+	text-wrap: balance;
+}
+
+.side {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+}
+
+.lead {
+	max-inline-size: var(--measure);
+}
+
+.facts {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: var(--space-2);
+	font-size: var(--text-small);
+	color: var(--fg-soft);
+}
+
+.facts :global(.mono) {
+	font-size: var(--text-meta);
+}
+
+/* The cover runs to the page edge; the section sets the cropped band height
+ * (a taller documentary crop on phones, a cinematic band on wide screens). */
+.cover {
+	margin-block-start: var(--space-7);
+	background: var(--bg-deep);
+}
+
+.cover :global(.plate__media) {
+	/* The plate sets an inline aspect-ratio; with a definite height the
+	 * ratio would also drive the width, so force the full-bleed width. */
+	inline-size: 100%;
+	block-size: clamp(15rem, 42vw, 38rem);
+}
+
+@media (min-width: 64em) {
+	.body {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		row-gap: var(--space-7);
+	}
+
+	.title {
+		grid-column: 1 / span 8;
+	}
+
+	.side {
+		grid-column: 10 / span 3;
+		padding-block-end: var(--space-1);
+	}
+
+	.cover {
+		margin-block-start: var(--space-8);
+	}
+}
+
+/* The plate is cropped by block-size but must still span the full bleed: an
+ * explicit aspect-ratio on `.plate__media` otherwise shrinks its inline-size
+ * and leaves an ink strip at the right edge. */
+.cover :global(.plate),
+.cover :global(.plate__frame),
+.cover :global(.plate__media) {
+	inline-size: 100%;
+}

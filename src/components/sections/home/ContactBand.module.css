@@ -1,0 +1,80 @@
+/*
+ * ContactBand — the closing spread. A heavy rule opens the band, the statement
+ * takes the left columns and the primary action hangs on the right; underneath,
+ * the offices and the e-mail are a three-column register of direct channels.
+ */
+
+.root {
+	border-block-start: 1px solid var(--line-strong);
+}
+
+.channels {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+}
+
+.offices {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-6);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.office {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-2);
+	min-inline-size: 0;
+	padding-block-start: var(--space-4);
+	border-block-start: 1px solid var(--line-strong);
+}
+
+.phone {
+	font-family: var(--font-display);
+	font-size: var(--text-h3);
+	font-weight: 500;
+	line-height: var(--leading-tight);
+	letter-spacing: var(--tracking-display);
+	color: var(--fg);
+	text-decoration: none;
+	transition: color var(--dur) var(--ease-out);
+}
+
+.phone:hover {
+	color: var(--accent-ink);
+}
+
+.email {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: 1.5;
+	letter-spacing: var(--tracking-mono);
+	color: var(--fg);
+	text-decoration: none;
+	overflow-wrap: anywhere;
+	transition: color var(--dur) var(--ease-out);
+}
+
+.email:hover {
+	color: var(--accent-ink);
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.22em;
+}
+
+@media (min-width: 48em) {
+	.offices {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+	}
+}
+
+@media (min-width: 64em) {
+	.channels {
+		gap: var(--space-4);
+	}
+}

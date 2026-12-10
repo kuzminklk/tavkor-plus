@@ -1,0 +1,69 @@
+/*
+ * ContactsRequisites — the legal identity as a ledger on the right column: UNP
+ * in the display serif, registration, address and mailbox as mono rows. The
+ * note closes the register like a footnote.
+ */
+
+.layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-5);
+}
+
+.listWrap {
+	min-inline-size: 0;
+}
+
+.list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-block-end: 1px solid var(--line);
+}
+
+.primary {
+	padding-block: var(--space-4);
+	border-block-start: 1px solid var(--line-strong);
+	font-family: var(--font-display);
+	font-size: var(--text-h3);
+	font-weight: 500;
+	line-height: var(--leading-tight);
+	letter-spacing: var(--tracking-display);
+	font-variant-numeric: tabular-nums;
+	color: var(--fg);
+}
+
+.row {
+	padding-block: var(--space-3);
+	border-block-start: 1px solid var(--line);
+	font-family: var(--font-mono);
+	font-size: var(--text-meta);
+	line-height: 1.6;
+	letter-spacing: var(--tracking-mono);
+	color: var(--fg-soft);
+	overflow-wrap: anywhere;
+}
+
+.note {
+	max-inline-size: var(--measure);
+	font-size: var(--text-small);
+	line-height: 1.5;
+	color: var(--fg-soft);
+	text-wrap: pretty;
+}
+
+@media (min-width: 64em) {
+	.layout {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		align-items: start;
+	}
+
+	.listWrap {
+		grid-column: 5 / span 8;
+	}
+
+	.note {
+		grid-column: 5 / span 8;
+	}
+}

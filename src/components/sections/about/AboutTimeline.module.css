@@ -1,0 +1,71 @@
+/*
+ * AboutTimeline — the chronology as a year register. Each row is a hairline
+ * entry: catalogue number and the year in the display serif on the left rail,
+ * title and prose on the right.
+ */
+
+.list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-block-end: 1px solid var(--line);
+}
+
+.row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-2);
+	padding-block: var(--space-5);
+	border-block-start: 1px solid var(--line);
+}
+
+.rail {
+	display: flex;
+	align-items: baseline;
+	gap: var(--space-4);
+	min-inline-size: 0;
+}
+
+.year {
+	font-family: var(--font-display);
+	font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+	font-weight: 500;
+	line-height: 0.95;
+	letter-spacing: var(--tracking-display);
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+	color: var(--fg);
+}
+
+.body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	min-inline-size: 0;
+}
+
+.title {
+	font-size: var(--text-h3);
+	line-height: var(--leading-tight);
+}
+
+.text {
+	max-inline-size: var(--measure);
+	color: var(--fg-soft);
+	text-wrap: pretty;
+}
+
+@media (min-width: 64em) {
+	.row {
+		grid-template-columns: minmax(0, 16rem) minmax(0, 1fr);
+		column-gap: var(--grid-gap);
+		align-items: start;
+		padding-block: var(--space-6);
+	}
+
+	.rail {
+		flex-direction: column;
+		gap: var(--space-2);
+		align-items: flex-start;
+	}
+}

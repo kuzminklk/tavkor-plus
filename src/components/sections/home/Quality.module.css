@@ -1,0 +1,65 @@
+/*
+ * Quality — a staggered four-entry register. Every entry opens with a 1 px ink
+ * rule and an accent catalogue number; the right-hand column of the register
+ * drops below the left one so the spread keeps the catalogue's asymmetry. The
+ * band is typographic on purpose — a quiet page after the dark room.
+ */
+
+.register {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	row-gap: var(--space-7);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.item {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+	padding-block-start: var(--space-4);
+	border-block-start: 1px solid var(--line-strong);
+	min-inline-size: 0;
+}
+
+.title {
+	max-inline-size: 30ch;
+	font-size: var(--text-h3);
+	line-height: var(--leading-tight);
+	text-wrap: balance;
+}
+
+.text {
+	max-inline-size: var(--measure-narrow);
+	font-size: var(--text-small);
+	line-height: 1.5;
+	color: var(--fg-soft);
+	text-wrap: pretty;
+}
+
+@media (min-width: 64em) {
+	.register {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		row-gap: var(--space-9);
+	}
+
+	.item1 {
+		grid-column: 1 / span 5;
+	}
+
+	.item2 {
+		grid-column: 8 / span 5;
+		margin-block-start: var(--space-9);
+	}
+
+	.item3 {
+		grid-column: 2 / span 5;
+	}
+
+	.item4 {
+		grid-column: 7 / span 5;
+		margin-block-start: var(--space-7);
+	}
+}

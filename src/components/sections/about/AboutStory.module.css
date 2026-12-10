@@ -1,0 +1,84 @@
+/*
+ * AboutStory — prose on the left, a company-fact register on the right. The
+ * register is the institutional counterweight to the story paragraphs: mono
+ * labels over tabular facts, hairline rows, no decoration.
+ */
+
+.layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-7);
+}
+
+.story {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+	min-inline-size: 0;
+}
+
+.lead {
+	max-inline-size: var(--measure);
+}
+
+.prose {
+	max-inline-size: var(--measure);
+}
+
+.register {
+	display: flex;
+	flex-direction: column;
+	margin: 0;
+	min-inline-size: 0;
+}
+
+.row {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-1);
+	padding-block: var(--space-3);
+	border-block-start: 1px solid var(--line);
+}
+
+.row:last-child {
+	border-block-end: 1px solid var(--line);
+}
+
+.value {
+	margin: 0;
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: 1.5;
+	letter-spacing: var(--tracking-mono);
+	font-variant-numeric: tabular-nums;
+	color: var(--fg);
+	overflow-wrap: anywhere;
+}
+
+.valueLink {
+	text-decoration: none;
+	color: var(--fg);
+}
+
+.valueLink:hover {
+	color: var(--accent-ink);
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.22em;
+}
+
+@media (min-width: 64em) {
+	.layout {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		align-items: start;
+	}
+
+	.story {
+		grid-column: 1 / span 7;
+	}
+
+	.register {
+		grid-column: 9 / span 4;
+	}
+}

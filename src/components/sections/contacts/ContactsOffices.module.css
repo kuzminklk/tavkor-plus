@@ -1,0 +1,130 @@
+/*
+ * ContactsOffices — two address columns marked with registration crosshairs.
+ * A hairline tops each column; on wide screens the second column is separated
+ * by a vertical rule, so the block reads as a survey plan, not two cards.
+ */
+
+.grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-7);
+}
+
+.office {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-3);
+	padding-block-start: var(--space-5);
+	border-block-start: 1px solid var(--line-strong);
+}
+
+.marks {
+	position: absolute;
+	inset-block-start: 0;
+	inset-inline: 0;
+	color: var(--line-strong);
+	pointer-events: none;
+}
+
+.markStart,
+.markEnd {
+	position: absolute;
+	inset-block-start: 0;
+}
+
+.markStart {
+	inset-inline-start: 0;
+	transform: translate(-50%, -50%);
+}
+
+.markEnd {
+	inset-inline-end: 0;
+	transform: translate(50%, -50%);
+}
+
+.officeLabel {
+	font-size: var(--text-h3);
+	line-height: var(--leading-tight);
+}
+
+.address {
+	display: flex;
+	flex-direction: column;
+	font-family: var(--font-mono);
+	font-size: var(--text-meta);
+	font-style: normal;
+	line-height: 1.6;
+	letter-spacing: var(--tracking-mono);
+	color: var(--fg-soft);
+}
+
+.note {
+	font-size: var(--text-small);
+	line-height: 1.5;
+	color: var(--fg-soft);
+}
+
+.channel {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-1);
+	margin-block-start: var(--space-2);
+}
+
+.phone {
+	font-family: var(--font-mono);
+	font-size: var(--text-lead);
+	line-height: 1.4;
+	letter-spacing: var(--tracking-mono);
+	font-variant-numeric: tabular-nums;
+	text-decoration: none;
+	color: var(--fg);
+	white-space: nowrap;
+}
+
+.phone:hover {
+	color: var(--accent-ink);
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.22em;
+}
+
+.maps {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-2) var(--space-4);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.mapLink {
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	font-weight: 500;
+	line-height: 1.4;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	text-decoration: none;
+	color: var(--fg-soft);
+}
+
+.mapLink:hover {
+	color: var(--fg);
+}
+
+@media (min-width: 48em) {
+	.grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+	}
+}
+
+@media (min-width: 64em) {
+	.grid > * + * {
+		border-inline-start: 1px solid var(--line);
+		padding-inline-start: var(--space-6);
+	}
+}

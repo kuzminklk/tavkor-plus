@@ -1,0 +1,1169 @@
+{
+	"meta": {
+		"title": "Tavkor Plus — general contractor, Volkovysk",
+		"siteName": "Tavkor Plus",
+		"description": "A full-cycle general contractor since 2010: construction and reconstruction of fuel stations, industrial and civil buildings, engineering systems and EV charging infrastructure across Belarus.",
+		"keywords": "Tavkor Plus, general contractor, fuel station construction, reconstruction, Volkovysk, Minsk, industrial projects, Belarus",
+		"ogAlt": "Tavkor Plus — a catalogue of built projects"
+	},
+	"a11y": {
+		"skipToContent": "Skip to content",
+		"openMenu": "Open menu",
+		"closeMenu": "Close menu",
+		"mainNav": "Main navigation",
+		"languageSwitcher": "Interface language",
+		"filter": "Project filter",
+		"menu": "Menu",
+		"404": "Page not found"
+	},
+	"common": {
+		"brand": {
+			"full": "Tavkor Plus",
+			"short": "Tavkor",
+			"latin": "TAVKOR PLUS"
+		},
+		"tagline": "Building the future, changing the past",
+		"actions": {
+			"call": "Call",
+			"email": "Email",
+			"discuss": "Discuss a project",
+			"catalog": "View the catalogue",
+			"allProjects": "All projects",
+			"allServices": "All services",
+			"details": "Details",
+			"viewProject": "View project",
+			"backToProjects": "All projects",
+			"backToServices": "All services",
+			"scroll": "Scroll down",
+			"all": "All"
+		},
+		"labels": {
+			"year": "Year",
+			"customer": "Client",
+			"location": "Location",
+			"category": "Category",
+			"scope": "Scope of works",
+			"gallery": "Photographs",
+			"offices": "Offices",
+			"phone": "Phone",
+			"email": "Email",
+			"address": "Address",
+			"unp": "UNP",
+			"registered": "Registered",
+			"photoAlt": "Photograph of the project “{title}”",
+			"project": "Project",
+			"catalogue": "Catalogue",
+			"objectNo": "No.",
+			"from": "from",
+			"loading": "Loading"
+		},
+		"nav": {
+			"aria": "Main navigation",
+			"projects": "Projects",
+			"services": "Services",
+			"about": "Company",
+			"documents": "Documents",
+			"careers": "Careers",
+			"contacts": "Contacts",
+			"privacy": "Privacy"
+		},
+		"categories": {
+			"azs": "Fuel stations",
+			"industrial": "Industrial",
+			"civil": "Civil",
+			"energy": "EV charging"
+		},
+		"footer": {
+			"copyright": "© {year} Tavkor Plus LLC",
+			"studio": "Design and development — Digital Belarus",
+			"unip": "UNP 590774183",
+			"registered": "Registered 23.02.2010",
+			"legal": "Legal information",
+			"backToTop": "Back to top",
+			"nav": "Site navigation"
+		},
+		"languages": {
+			"aria": "Interface language"
+		}
+	},
+	"home": {
+		"meta": {
+			"title": "Tavkor Plus — full-cycle general contractor, Volkovysk",
+			"description": "Construction and reconstruction of fuel stations, industrial and civil buildings since 2010. General contracting, in-house production, a vehicle fleet and an accredited laboratory."
+		},
+		"hero": {
+			"eyebrow": "General contractor · since 2010",
+			"wordmark": "TAVKOR",
+			"suffix": "Plus",
+			"tagline": "Building the future, changing the past",
+			"lead": "Full-cycle construction of fuel stations, industrial and public buildings — from design and cost documentation to commissioning and warranty support.",
+			"primaryCta": "View the catalogue",
+			"secondaryCta": "Discuss a project",
+			"meta": [
+				{
+					"value": "Since 2010",
+					"label": "In business"
+				},
+				{
+					"value": "50+ projects",
+					"label": "Across Belarus"
+				},
+				{
+					"value": "2 offices",
+					"label": "Volkovysk and Minsk"
+				}
+			],
+			"scroll": "Scroll down"
+		},
+		"intro": {
+			"kicker": "Company",
+			"title": "We build what stays on the map",
+			"paragraphs": [
+				"Tavkor Plus LLC is a full-cycle general contractor from Volkovysk. Since 2010 we have built and reconstructed fuel stations, industrial and civil buildings across Belarus.",
+				"An in-house production base, a vehicle fleet, an accredited electrical testing laboratory and a third-category general contractor attestation let us take a project from the first estimate to handover under a single contract.",
+				"Every project in this catalogue exists. You can travel there and see it."
+			],
+			"stats": [
+				{
+					"value": "2010",
+					"label": "year founded",
+					"note": "Volkovysk, Grodno region"
+				},
+				{
+					"value": "50+",
+					"label": "projects since 2010",
+					"note": "construction and reconstruction"
+				},
+				{
+					"value": "15",
+					"label": "fuel stations in the catalogue",
+					"note": "from Borovlyany to Slonim"
+				},
+				{
+					"value": "2",
+					"label": "offices",
+					"note": "Volkovysk and Minsk"
+				}
+			]
+		},
+		"featured": {
+			"kicker": "Catalogue · 2017–2026",
+			"title": "Selected projects",
+			"lead": "22 published projects: fuel stations, a grain complex, a dormitory, industrial foundations and EV charging hubs.",
+			"cta": "The full catalogue"
+		},
+		"services": {
+			"kicker": "What we do",
+			"title": "The full cycle under one contract",
+			"lead": "General contracting and fuel station construction, industrial and civil buildings, engineering systems, EV charging infrastructure and in-house PVC window production.",
+			"cta": "All services"
+		},
+		"process": {
+			"kicker": "Process",
+			"title": "From estimate to warranty",
+			"lead": "Five stages the company goes through on every project.",
+			"steps": [
+				{
+					"title": "Analysis and estimate",
+					"text": "We study the design and cost documentation, the requirements for the project and the financial model. We prepare a commercial proposal and a works programme."
+				},
+				{
+					"title": "Design and permits",
+					"text": "We develop and agree the detailed design and obtain the permits required to start construction."
+				},
+				{
+					"title": "Construction and installation works",
+					"text": "We carry out the full scope of construction and installation works on site, complying with current technical regulations, building codes and safety standards."
+				},
+				{
+					"title": "Equipment and commissioning",
+					"text": "We supply the equipment, carry out commissioning and trial operation."
+				},
+				{
+					"title": "Warranty and support",
+					"text": "We support the project in operation, monitor it and provide full warranty support."
+				}
+			]
+		},
+		"quality": {
+			"kicker": "Documents",
+			"title": "Competences you can verify",
+			"lead": "Attestations, certificates and accreditations — working documents, not a declaration.",
+			"items": [
+				{
+					"title": "Third-category general contractor attestation",
+					"text": "The right to act as general contractor and to carry out the full scope of construction works."
+				},
+				{
+					"title": "ISO 9001:2015 and ISO 45001:2020",
+					"text": "The quality management system and the occupational health and safety management system are implemented and in force."
+				},
+				{
+					"title": "Laboratory accredited to ГОСТ ISO/IEC 17025-2019",
+					"text": "Accreditation BY/112 2.5555: electrical testing up to 1,000 V, RCDs and circuit breakers."
+				},
+				{
+					"title": "In-house production",
+					"text": "Certified production of PVC window and door units and an attested welding production."
+				}
+			],
+			"cta": "Documents and certificates"
+		},
+		"geography": {
+			"kicker": "Geography",
+			"title": "From Volkovysk to Mogilev",
+			"lead": "The company has built in Minsk and Minsk region, Brest, Grodno, Mogilev, Lida, Slonim, Zhodino, Zelva, Skidel, Ivacevichi and Dyatlovo district.",
+			"cities": [
+				"Minsk",
+				"Brest",
+				"Grodno",
+				"Mogilev",
+				"Lida",
+				"Slonim",
+				"Zhodino",
+				"Zelva",
+				"Skidel",
+				"Volkovysk"
+			],
+			"note": "Public project addresses are listed in the catalogue records."
+		},
+		"careers": {
+			"kicker": "Team",
+			"title": "Average tenure — 8 years",
+			"lead": "97% of employees stay with the company on a permanent basis. The average salary is 2,000 BYN or more, with a full social package and housing on business trips.",
+			"stats": [
+				{
+					"value": "8 years",
+					"label": "average tenure"
+				},
+				{
+					"value": "97%",
+					"label": "stay on a permanent basis"
+				},
+				{
+					"value": "2,000+ BYN",
+					"label": "average salary"
+				}
+			],
+			"cta": "Open vacancies"
+		},
+		"contact": {
+			"kicker": "Contacts",
+			"title": "Tell us about your project",
+			"lead": "Two offices, direct lines to managers and technical departments — no call centre. Call or write to discuss the estimate, the schedule and the scope of works."
+		}
+	},
+	"about": {
+		"meta": {
+			"title": "About the company",
+			"description": "Tavkor Plus LLC since 2010: general contracting, construction and reconstruction of fuel stations and industrial projects, an in-house production base and an accredited laboratory."
+		},
+		"hero": {
+			"kicker": "Company",
+			"title": "An engineering company with its own production base",
+			"lead": "Tavkor Plus LLC has been operating since 2010. General contracting, in-house production, a vehicle fleet and an accredited laboratory — all within one legal entity.",
+			"aside": "UNP 590774183 · since 2010"
+		},
+		"story": {
+			"kicker": "About the company",
+			"title": "From Volkovysk to projects across the country",
+			"paragraphs": [
+				"Tavkor Plus LLC was founded in 2010 in Volkovysk. Starting with general construction works, the company grew into a full-cycle general contractor: design and cost documentation, permits, construction and installation works, equipment supply and commissioning, warranty support.",
+				"The priority area is the construction and reconstruction of fuel stations. The company works with organisations of the Belorusneft system and other clients; the catalogue publishes 22 projects built and reconstructed between 2017 and 2026.",
+				"Behind the company are more than 50 projects in the construction, repair and reconstruction of industrial and residential buildings. All works are carried out to current technical regulations and building codes, and the materials have the necessary certificates and technical data sheets.",
+				"The company is a team of engineers, installers, estimators and workers, backed by a production base in Volkovysk and an office in Minsk. We listen to the client and take responsibility for the result at every stage."
+			]
+		},
+		"timeline": {
+			"kicker": "History",
+			"title": "Timeline",
+			"items": [
+				{
+					"year": "2010",
+					"title": "Founding of the company",
+					"text": "Tavkor Plus LLC was registered in Volkovysk on 23 February 2010."
+				},
+				{
+					"year": "2017",
+					"title": "First civil project",
+					"text": "An administrative and retail building was built in Volkovysk — the company's first published civil project."
+				},
+				{
+					"year": "2018—2023",
+					"title": "A series of fuel station reconstructions",
+					"text": "Stations in Zelva, Skidel, Brest, Minsk and Grodno district: the company consolidates its position as a contractor in fuel infrastructure."
+				},
+				{
+					"year": "2024",
+					"title": "EV charging infrastructure",
+					"text": "An ultra-fast hub in Grodno and charging stations in Volkovysk open a new line of work."
+				},
+				{
+					"year": "2025",
+					"title": "Laboratory accreditation",
+					"text": "The electrical testing laboratory is accredited to ГОСТ ISO/IEC 17025-2019 (BY/112 2.5555)."
+				},
+				{
+					"year": "2026",
+					"title": "A grain complex and new fuel stations",
+					"text": "A grain drying complex near Dyatlovo, station reconstructions in Minsk district and a service building in Mogilev."
+				}
+			]
+		},
+		"base": {
+			"kicker": "Production base",
+			"title": "Our own people, our own fleet, our own laboratory",
+			"paragraphs": [
+				"The production base in Volkovysk at 151A Oktyabrskaya Street houses in-house production and storage, the vehicle fleet and the testing laboratory.",
+				"The fleet includes cars and lorries, a truck crane and excavators. The certified production of PVC window and door units meets the projects' need for glazed structures."
+			],
+			"items": [
+				{
+					"title": "Vehicle fleet",
+					"text": "Cars and lorries, a truck crane, excavators."
+				},
+				{
+					"title": "PVC production",
+					"text": "Certified production of window and door units."
+				},
+				{
+					"title": "Laboratory",
+					"text": "Electrical testing to ГОСТ ISO/IEC 17025-2019."
+				},
+				{
+					"title": "Welding production",
+					"text": "Attested welding production and certificates of conformity."
+				}
+			]
+		},
+		"quality": {
+			"kicker": "Quality system",
+			"title": "Documents instead of promises",
+			"paragraphs": [
+				"The company has implemented and maintains a quality management system to ISO 9001 and an occupational health and safety management system to ISO 45001. It is certified in the field of construction and special works and holds a certificate of technical competence of the production control system."
+			],
+			"items": [
+				{
+					"title": "ISO 9001:2015",
+					"text": "Quality management at every stage, from estimate to warranty."
+				},
+				{
+					"title": "ISO 45001:2020",
+					"text": "Occupational health and safety management on site."
+				},
+				{
+					"title": "Production control",
+					"text": "A certificate of technical competence of the production control system."
+				},
+				{
+					"title": "Attestations of conformity",
+					"text": "A third-category general contractor attestation and attestations for individual types of works."
+				}
+			],
+			"cta": "All documents"
+		},
+		"clients": {
+			"kicker": "Clients",
+			"title": "Trusted with projects across the Belorusneft system",
+			"lead": "Among the clients are republican unitary enterprises in petroleum product supply, «Беллакт», «Гродновторчермет» and private companies.",
+			"note": "The full list of clients is in the project records of the catalogue."
+		},
+		"cta": {
+			"kicker": "Cooperation",
+			"title": "Ready to discuss your project",
+			"text": "Call the office or write to us — we will prepare a proposal for the scope of works and the schedule.",
+			"action": "Discuss a project"
+		}
+	},
+	"projects": {
+		"meta": {
+			"title": "Projects — a catalogue of completed work",
+			"description": "22 projects published by the company: fuel stations, a grain complex, a dormitory, industrial foundations and EV charging infrastructure, from 2017 to 2026."
+		},
+		"hero": {
+			"kicker": "Catalogue · 2017–2026",
+			"title": "Built",
+			"lead": "22 projects published by the company: fuel stations, industrial complexes, civil buildings and EV charging infrastructure.",
+			"aside": "22 projects · 4 categories · 15 AZS"
+		},
+		"filters": {
+			"label": "Project categories",
+			"empty": "No published projects in this category yet.",
+			"count": "{count, plural, one {# project} other {# projects}}"
+		},
+		"detail": {
+			"kicker": "Project",
+			"factsTitle": "Project record",
+			"scopeTitle": "Scope of works",
+			"galleryTitle": "Project photographs",
+			"nextTitle": "Next project",
+			"backToProjects": "All projects",
+			"ctaTitle": "Planning something similar?",
+			"ctaText": "Tell us what you need — we will propose the scope of works and a solution.",
+			"ctaAction": "Discuss a project"
+		},
+		"categories": {
+			"azs": {
+				"title": "Fuel stations",
+				"text": "Construction and reconstruction of fuel stations — the company's priority area since 2010."
+			},
+			"industrial": {
+				"title": "Industry and agriculture",
+				"text": "Grain complexes, foundations for equipment, installation of process tanks."
+			},
+			"civil": {
+				"title": "Civil buildings",
+				"text": "Dormitories, administrative and retail buildings — from foundation to finishes."
+			},
+			"energy": {
+				"title": "EV charging infrastructure",
+				"text": "Ultra-fast EV charging hubs and charging stations for electric vehicles."
+			}
+		},
+		"customers": {
+			"belorusneft-minskobl": "РУП «Белоруснефть-Минскоблнефтепродукт»",
+			"grodnonefteprodukt": "РУП «Белоруснефть-Гроднооблнефтепродукт»",
+			"belorusneft-mogilev": "РУП «Белоруснефть-Могилевоблнефтепродукт»",
+			"brestnefteprodukt": "РУП «Белоруснефть-Брестоблнефтепродукт»",
+			"belorusneft-po": "РУП «Производственное объединение «Белоруснефть»»",
+			"minskavtozapravka": "РУП «Белоруснефть-Минскавтозаправка»",
+			"lida-nefteprodukt": "ОАО «Лиданефтепродукт»",
+			"bellakt": "Волковысское ОАО «Беллакт»",
+			"grodno-vtorchermet": "ПУП «Гродновторчермет»",
+			"private-client": "Private client"
+		},
+		"cities": {
+			"minsk-region": "Minsk district",
+			"minsk": "Minsk",
+			"brest": "Brest",
+			"grodno": "Grodno",
+			"grodno-region": "Grodno district",
+			"mogilev": "Mogilev",
+			"lida": "Lida",
+			"slonim": "Slonim",
+			"zelva": "Zelva",
+			"skidel": "Skidel",
+			"zhodino": "Zhodino",
+			"pleshchenitsy": "Pleshchenitsy",
+			"borovlyany": "Borovlyany",
+			"volkovysk": "Volkovysk",
+			"dyatlovo-region": "Dyatlovo district",
+			"ivacevichi-region": "Ivacevichi district"
+		},
+		"items": {
+			"azs-77-senitsy": {
+				"title": "Reconstruction of AZS No. 77, Senitsy rural council",
+				"summary": "AZS No. 77 in Minsk district — reconstruction of an operating station under a general contract.",
+				"description": [
+					"Fuel station No. 77 stands in the Senitsy rural council of Minsk district, on the route linking Minsk with the south-eastern districts of the region. The company reconstructed the station in 2026.",
+					"Works on an operating site call for a schedule that keeps the station serving motorists. The reconstruction was carried out in stages — from construction and installation works to equipment adjustment and landscaping."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"azs-82-shomyslitsy": {
+				"title": "Reconstruction of AZS No. 82, Shchomyslitsy rural council",
+				"summary": "AZS No. 82 outside Minsk, at the Prospekt Izvestiy — MKAD junction, reconstructed in 2026.",
+				"description": [
+					"Station No. 82 is in the Shchomyslitsy rural council of Minsk district, at the Prospekt Izvestiy — MKAD junction. The company reconstructed the station in 2026.",
+					"The station belongs to a series the company is renewing for organisations of the Belorusneft system. Behind the reconstruction is a full cycle: construction and installation works, engineering systems, finishes and commissioning."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"service-building-mogilev": {
+				"title": "Service building and reconstruction of AZS No. 2, Mogilev",
+				"summary": "Construction of a service building for drivers and passengers, with reconstruction of the fuel station at 146 Pervomayskaya Street.",
+				"description": [
+					"In Mogilev, at 146 Pervomayskaya Street, the company built a service building for drivers and passengers and reconstructed AZS No. 2. The project was handed over in 2026.",
+					"The service building extends what the station offers: it houses facilities for drivers and passengers. The project brought new construction and the reconstruction of an operating fuel station together on one site."
+				],
+				"scope": [
+					"General contracting",
+					"Construction of the service building",
+					"Reconstruction of the fuel station",
+					"Engineering systems and commissioning"
+				]
+			},
+			"grain-complex-penchitsy": {
+				"title": "Grain complex of 60 t/h near Penchitsy",
+				"summary": "A grain drying complex with six silos for 12,000 tonnes of grain in Dyatlovo district.",
+				"description": [
+					"Near the village of Penchitsy in Dyatlovo district the company built a grain drying complex with a capacity of 60 tonnes per hour and six silos holding 12,000 tonnes of grain. The project was handed over in 2026.",
+					"The grain complex is an example of work beyond fuel infrastructure: foundations, steel structures, process silos, engineering networks and equipment commissioning. The client was РУП «Белоруснефть-Гроднооблнефтепродукт»."
+				],
+				"scope": [
+					"Foundations and subgrade",
+					"Steel structures and silos",
+					"Process networks",
+					"Equipment commissioning"
+				]
+			},
+			"azs-32-slonim": {
+				"title": "Reconstruction of AZS No. 32, Slonim",
+				"summary": "Reconstruction of station No. 32 in Slonim — one of the company's projects in Grodno region.",
+				"description": [
+					"AZS No. 32 in Slonim is one of the stations in Grodno region reconstructed by the company. Works were completed in 2025.",
+					"The reconstruction covered both the station building and its engineering systems. The project shows how the company combines construction and engineering work under a single general contract."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"mazs-5-lida": {
+				"title": "Reconstruction of the MAZS No. 5 building, Lida",
+				"summary": "Reconstruction of the small fuel station building at 1A Fomichova Street in Lida.",
+				"description": [
+					"MAZS No. 5 in Lida, at 1A Fomichova Street, is a reconstruction of a small fuel station building for ОАО «Лиданефтепродукт». The works were completed in 2025.",
+					"The project belongs to a series of reconstructions in which the company is responsible for the building, the structure and the station's engineering systems."
+				],
+				"scope": [
+					"General contracting",
+					"Reconstruction of the building",
+					"Engineering networks",
+					"Landscaping"
+				]
+			},
+			"press-foundation": {
+				"title": "Foundation for hydraulic press shears, Volkovysk",
+				"summary": "A foundation with a canopy and a finished-product pit for ПУП «Гродновторчермет» at 165 Oktyabrskaya Street.",
+				"description": [
+					"For ПУП «Гродновторчермет» at 165 Oktyabrskaya Street in Volkovysk the company built a foundation for hydraulic press shears, with a canopy and a finished-product pit. The project was handed over in 2025.",
+					"An industrial foundation is work where precision matters: the load from the equipment, the pit and the canopy all demand engineering calculation and careful execution. The project was carried out on the site of an operating enterprise."
+				],
+				"scope": [
+					"Foundation for equipment",
+					"Canopy and steel structures",
+					"Finished-product pit",
+					"Concrete and installation works"
+				]
+			},
+			"azs-79-vishnevka": {
+				"title": "Reconstruction of AZS No. 79, Vishnevka",
+				"summary": "Station No. 79 in Minsk district, Papernyany rural council, reconstructed in 2024.",
+				"description": [
+					"AZS No. 79 is in Minsk district, Papernyany rural council, 52, near the agro-town of Vishnevka. The reconstruction of the station was completed in 2024.",
+					"The station serves a country route with heavy traffic. The works were carried out without interrupting fuel sales — one of the conditions the company meets on operating sites."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"azs-8-zhodino": {
+				"title": "Reconstruction of AZS No. 8, Zhodino",
+				"summary": "Station No. 8 at 1b Boguslavo Pole Street in Zhodino, reconstructed in 2024.",
+				"description": [
+					"AZS No. 8 in Zhodino, at 1b Boguslavo Pole Street, is a 2024 reconstruction. The station stands in an industrial town with heavy traffic.",
+					"The reconstruction was carried out without interrupting service. The project shows how the company plans works on a site that keeps operating."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"dormitory-pleshchenitsy": {
+				"title": "Reconstruction of a dormitory in Pleshchenitsy",
+				"summary": "The dormitory at 8 Sovetskaya Street in Pleshchenitsy — conversion of the building into modern housing.",
+				"description": [
+					"In Pleshchenitsy the company reconstructed the dormitory building at 8 Sovetskaya Street. Works were completed in 2024.",
+					"The conversion of a dormitory is a civil project where not only structures and services matter, but the quality of the environment for future residents. The project was carried out under a general contract."
+				],
+				"scope": [
+					"General contracting",
+					"Reconstruction of the building",
+					"Engineering systems",
+					"Finishes and landscaping"
+				]
+			},
+			"ev-grodno-folyush": {
+				"title": "Ultra-fast EV charging hub, Grodno",
+				"summary": "An EV charging hub at the Folyush site in Grodno — one of the company's first ultra-fast installations.",
+				"description": [
+					"At the Folyush site in Grodno the company built an ultra-fast EV charging hub for РУП «Производственное объединение «Белоруснефть»». The project was handed over in 2024.",
+					"EV charging infrastructure calls for a compact site, a grid connection and careful landscaping. The company offers this work as a separate service."
+				],
+				"scope": [
+					"Site and foundations",
+					"Electrical equipment and grid connection",
+					"Charging stations",
+					"Landscaping"
+				]
+			},
+			"ev-volkovysk-pankova": {
+				"title": "Electric vehicle charging stations, Volkovysk",
+				"summary": "Charging stations near 57A Pankova Street — EV charging infrastructure in the company's home town.",
+				"description": [
+					"In Volkovysk, near 57A Pankova Street, the company built charging stations for electric vehicles — a 2024 project in its home town.",
+					"Small in area, such projects require a full engineering cycle: grid connection, foundations, equipment installation and landscaping."
+				],
+				"scope": [
+					"Site and foundations",
+					"Grid connection",
+					"Installation of charging stations",
+					"Landscaping"
+				]
+			},
+			"azs-11-brest": {
+				"title": "Reconstruction of AZS No. 11, Brest",
+				"summary": "Station No. 11 at 4 Krepostnoy Passage in Brest, reconstructed in 2023.",
+				"description": [
+					"AZS No. 11 in Brest, at 4 Krepostnoy Passage, is a 2023 reconstruction. The station stands in the city that is the first to meet travellers from the west.",
+					"The project was part of a series of reconstructions for organisations of the Belorusneft system in Brest region."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"azs-3-minsk": {
+				"title": "Reconstruction of AZS No. 3 on Serova Street, Minsk",
+				"summary": "The urban station No. 3 in Serova Street, reconstructed in 2023.",
+				"description": [
+					"AZS No. 3 on Serova Street in Minsk is a 2023 reconstruction in a dense built-up area. The client was РУП «Белоруснефть-Минскавтозаправка».",
+					"Working in the city demands a compact construction site, logistics and coordination with municipal services. The station kept serving motorists during the reconstruction."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"bellakt-milk-tanks": {
+				"title": "Installation of milk receiving tanks, «Беллакт»",
+				"summary": "Installation of process tanks with equipment procurement for Волковысское ОАО «Беллакт».",
+				"description": [
+					"For Волковысское ОАО «Беллакт» the company installed milk receiving tanks with the procurement of equipment. A 2022 project.",
+					"Installing process tanks is work at the meeting point of construction and food production: cleanliness, precise connections and strict adherence to process."
+				],
+				"scope": [
+					"Equipment supply",
+					"Installation of process tanks",
+					"Connection to engineering networks",
+					"Commissioning"
+				]
+			},
+			"azs-14-bolshaya-kaplica": {
+				"title": "Reconstruction of AZS No. 14, Bolshaya Kaplitsa",
+				"summary": "Station No. 14 in the village of Bolshaya Kaplitsa, Grodno district, reconstructed in 2022.",
+				"description": [
+					"AZS No. 14 in the village of Bolshaya Kaplitsa, Grodno district, is a 2022 reconstruction on the road to Grodno.",
+					"The project was carried out for РУП «Белоруснефть-Гроднооблнефтепродукт» as part of the region's station renewal programme."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"azs-62-borovlyany": {
+				"title": "Construction of AZS No. 62 near Borovlyany",
+				"summary": "A fuel station at the 13–14 km mark of the M-3 Minsk — Vitebsk road.",
+				"description": [
+					"AZS No. 62 at the 13–14 km mark of the M-3 Minsk — Vitebsk road, near Borovlyany, was built by the company and completed in 2021.",
+					"The project on a country road sets a standard: a spacious site, a canopy, engineering systems and landscaping. The client was РУП «Белоруснефть-Минскоблнефтепродукт»."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"External networks",
+					"Landscaping"
+				]
+			},
+			"azs-chizhovka": {
+				"title": "Construction of AZS Chizhovka, Minsk",
+				"summary": "A station near the junction of Uborovicha and Tashkentskaya streets in Minsk, built in 2021.",
+				"description": [
+					"AZS Chizhovka, near the junction of Uborovicha and Tashkentskaya streets in Minsk, is a station built by the company and completed in 2021. The client was РУП «Белоруснефть-Минскавтозаправка».",
+					"The station was built from scratch: site, canopy, operator building, engineering networks and landscaping."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"External networks",
+					"Landscaping"
+				]
+			},
+			"azs-7-skidel": {
+				"title": "Reconstruction of AZS No. 7, Skidel",
+				"summary": "Station No. 7 at 76B Lenina Street in Skidel, reconstructed in 2020.",
+				"description": [
+					"AZS No. 7 in Skidel, at 76B Lenina Street, is a 2020 reconstruction. The station serves the town and the direction towards Grodno.",
+					"The project was carried out for РУП «Белоруснефть-Гроднооблнефтепродукт» and belongs to a series of station reconstructions in Grodno region."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"azs-27-ivacevichi": {
+				"title": "Reconstruction of AZS No. 27, Ivacevichi district",
+				"summary": "Station No. 27 at the 144th km of the P-2 road, reconstructed in 2019.",
+				"description": [
+					"AZS No. 27 in Ivacevichi district, at the 144th km of the P-2 road, is a 2019 reconstruction for РУП «Белоруснефть-Брестоблнефтепродукт».",
+					"A roadside station demands reliable engineering and considered landscaping: the flow of vehicles here never stops."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"azs-31-zelva": {
+				"title": "Reconstruction of AZS No. 31, Zelva",
+				"summary": "Station No. 31 in Zelva, at 1 Shosseynaya Street, reconstructed in 2018.",
+				"description": [
+					"AZS No. 31 in the town of Zelva, at 1 Shosseynaya Street, is a 2018 reconstruction. One of the company's early projects in Grodno region.",
+					"The station serves the road and the district centre; the works were carried out for РУП «Белоруснефть-Гроднооблнефтепродукт»."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering networks",
+					"Equipment and commissioning"
+				]
+			},
+			"admin-building-volkovysk": {
+				"title": "Administrative and retail building, Volkovysk",
+				"summary": "An administrative and retail building in Zholudeva Street, Volkovysk — the company's first published civil project.",
+				"description": [
+					"The administrative and retail building in Zholudeva Street in Volkovysk is the company's first published civil project, built in 2017.",
+					"This project began the civil line of work that later continued with the dormitory in Pleshchenitsy. The client was a private company."
+				],
+				"scope": [
+					"General contracting",
+					"Construction and installation works",
+					"Engineering systems",
+					"Finishes and landscaping"
+				]
+			}
+		}
+	},
+	"services": {
+		"meta": {
+			"title": "Services — the full construction cycle",
+			"description": "General contracting, construction and reconstruction of fuel stations, industrial and civil buildings, engineering systems, EV charging infrastructure."
+		},
+		"hero": {
+			"kicker": "Services",
+			"title": "The full construction cycle",
+			"lead": "Six areas the company covers with its own teams and subcontracted specialists — from general contracting to engineering systems and EV charging infrastructure.",
+			"aside": "One contract — one accountable party"
+		},
+		"labels": {
+			"servicesTitle": "Service areas",
+			"objectsTitle": "Projects in this area",
+			"scopeTitle": "What is included"
+		},
+		"detail": {
+			"kicker": "Service area",
+			"scopeTitle": "What is included",
+			"objectsTitle": "Projects in this area",
+			"nextService": "Next service area",
+			"backToServices": "All services",
+			"ctaTitle": "Discuss your project",
+			"ctaText": "Tell us what you need — we will propose the scope of works, the schedule and a solution.",
+			"ctaAction": "Discuss a project"
+		},
+		"items": {
+			"azs": {
+				"title": "Fuel stations and fuel infrastructure",
+				"tagline": "The priority area since 2010",
+				"summary": "Construction and reconstruction of fuel stations, including small stations (MAZS): from the site and canopy to commissioning and handover.",
+				"description": [
+					"Fuel stations are the area the company started with and grew on. Since 2010 Tavkor Plus has built and reconstructed AZS and MAZS stations for organisations of the Belorusneft system and other clients.",
+					"Working on operating stations requires a schedule that does not stop fuel sales. The company carries out reconstruction in stages, combining construction and installation works with equipment supply and adjustment."
+				],
+				"scope": [
+					"Reconstruction and construction of AZS and MAZS stations",
+					"Construction and installation works",
+					"Fuel and engineering equipment",
+					"Landscaping and external networks",
+					"Commissioning and handover"
+				]
+			},
+			"genpodryad": {
+				"title": "Full-cycle general contracting",
+				"tagline": "From estimate to handover",
+				"summary": "One contract for the whole project: documentation, permits, construction and installation works, equipment, commissioning and warranty support.",
+				"description": [
+					"General contracting means responsibility for the project as a whole. The company takes on the review of design and cost documentation, the financial model, the commercial proposal and the works programme, participation in the tender and the signing of the contract.",
+					"Then come the development and approval of the detailed design, permits, construction and installation works, equipment supply, commissioning, trial operation and warranty support. The client deals with one contractor."
+				],
+				"scope": [
+					"Review of design and cost documentation",
+					"Commercial proposal and works programme",
+					"Permits and approvals",
+					"Construction and installation works",
+					"Equipment supply and commissioning",
+					"Warranty support"
+				]
+			},
+			"industrial": {
+				"title": "Industrial and agro-industrial projects",
+				"tagline": "Process, foundation, networks",
+				"summary": "Grain complexes, foundations for equipment, installation of process tanks and industrial structures.",
+				"description": [
+					"The company's industrial projects are grain drying complexes with silos, foundations for hydraulic equipment and the installation of process tanks for food production.",
+					"Such projects require engineering calculation, precise work with loads and coordination with the client's operating production."
+				],
+				"scope": [
+					"Foundations for equipment",
+					"Grain drying complexes and silos",
+					"Installation of process tanks",
+					"External networks and landscaping"
+				]
+			},
+			"civil": {
+				"title": "Civil and public buildings",
+				"tagline": "Construction and conversion",
+				"summary": "Dormitories, administrative and retail buildings: from foundation to finishes and landscaping.",
+				"description": [
+					"The company's civil line is the dormitory in Pleshchenitsy and the administrative and retail building in Volkovysk. These are projects where not only structures matter, but the quality of the environment.",
+					"The company carries out construction and reconstruction of buildings under a general contract, including engineering systems, finishes and landscaping."
+				],
+				"scope": [
+					"Construction of buildings",
+					"Reconstruction and re-planning",
+					"Foundations and frames",
+					"Finishes and landscaping"
+				]
+			},
+			"engineering": {
+				"title": "Engineering systems and electrical works",
+				"tagline": "Networks, electrics, testing",
+				"summary": "External and internal networks, electrical equipment and testing in the company's own accredited laboratory.",
+				"description": [
+					"The engineering part is a mandatory element of every project: external networks and structures, electrical equipment, lighting, ventilation and water supply.",
+					"Measurements and testing are carried out by the company's own electrical testing laboratory, accredited to ГОСТ ISO/IEC 17025-2019. This shortens the time needed to hand the project over."
+				],
+				"scope": [
+					"External networks and structures",
+					"Electrical equipment and lighting",
+					"Ventilation and water supply",
+					"Electrical testing to ГОСТ ISO/IEC 17025-2019"
+				]
+			},
+			"energy": {
+				"title": "EV charging infrastructure",
+				"tagline": "Charging stations and hubs",
+				"summary": "Ultra-fast EV charging hubs and charging stations for electric vehicles — from site to grid connection.",
+				"description": [
+					"The company has been building EV charging infrastructure since 2024: the ultra-fast hub at the Folyush site in Grodno and charging stations in Volkovysk.",
+					"The area calls for a compact site, a grid connection and careful landscaping — all of which the company delivers under one contract."
+				],
+				"scope": [
+					"Site and foundations",
+					"Electrical equipment and grid connection",
+					"Charging stations",
+					"Landscaping and commissioning"
+				]
+			}
+		}
+	},
+	"documents": {
+		"meta": {
+			"title": "Documents and certificates",
+			"description": "Third-category general contractor attestation, attestations of conformity, ISO 9001 and ISO 45001 certificates, laboratory accreditation to ГОСТ ISO/IEC 17025-2019."
+		},
+		"hero": {
+			"kicker": "Documents",
+			"title": "Permits and certificates",
+			"lead": "The company holds every permit required to carry out the full scope of construction works as a general contractor.",
+			"aside": "ISO 9001 · ISO 45001 · 17025"
+		},
+		"intro": "Below is the list of documents confirming the company's competences. Copies are provided on request: contact the company office.",
+		"groups": {
+			"attestats": {
+				"title": "Attestations of conformity",
+				"items": {
+					"works": {
+						"title": "Attestations of conformity for the right to carry out works",
+						"note": "Construction and special works"
+					},
+					"gencontractor": {
+						"title": "Third-category attestation",
+						"note": "Performance of general contractor functions"
+					}
+				}
+			},
+			"competence": {
+				"title": "Technical competence",
+				"items": {
+					"competence": {
+						"title": "Certificate of technical competence of the production control system",
+						"note": "Confirms the quality control system in operation at the company"
+					}
+				}
+			},
+			"iso": {
+				"title": "Management systems",
+				"items": {
+					"iso9001": {
+						"title": "ISO 9001:2015",
+						"note": "Quality management"
+					},
+					"iso45001": {
+						"title": "ISO 45001:2020",
+						"note": "Occupational health and safety management"
+					}
+				}
+			},
+			"conformity": {
+				"title": "Certificates of conformity",
+				"items": {
+					"windows": {
+						"title": "Production of PVC windows",
+						"note": "Certified production of PVC window and door units"
+					},
+					"landscaping": {
+						"title": "Landscaping",
+						"note": "Landscaping and external works"
+					},
+					"networks": {
+						"title": "External networks and structures",
+						"note": "Construction of external engineering networks"
+					},
+					"waterproofing": {
+						"title": "Waterproofing",
+						"note": "Waterproofing works"
+					},
+					"insulation": {
+						"title": "Thermal insulation",
+						"note": "Thermal insulation of building envelopes"
+					},
+					"foundations": {
+						"title": "Foundation works",
+						"note": "Foundations and subgrade"
+					},
+					"welding": {
+						"title": "Welding production",
+						"note": "Attested welding production"
+					}
+				}
+			},
+			"lab": {
+				"title": "Testing laboratory",
+				"items": {
+					"accreditation": {
+						"title": "Accreditation BY/112 2.5555",
+						"note": "ГОСТ ISO/IEC 17025-2019, cycle 31.01.2025 — 31.01.2030"
+					},
+					"scope": {
+						"title": "Scope of accreditation",
+						"note": "Electrical testing up to 1,000 V: apparatus, power and lighting networks, cable lines, RCD-D, circuit breakers"
+					}
+				}
+			}
+		},
+		"note": "Scans of the documents are not published: the company office provides copies on request.",
+		"cta": {
+			"title": "Need a copy of a document?",
+			"text": "Call the office — we will prepare a set for your tender submission.",
+			"action": "Contact the office"
+		}
+	},
+	"careers": {
+		"meta": {
+			"title": "Careers and vacancies",
+			"description": "Average tenure of 8 years; 97% of employees stay on a permanent basis. Open construction vacancies with salaries from 1,500 to 3,500 BYN."
+		},
+		"hero": {
+			"kicker": "Careers",
+			"title": "We build the team the way we build projects",
+			"lead": "The company creates the conditions for a safe, productive and healthy working environment. Average tenure is 8 years; 97% of employees stay on a permanent basis.",
+			"aside": "11 open vacancies"
+		},
+		"stats": [
+			{
+				"value": "8 years",
+				"label": "average tenure at the company"
+			},
+			{
+				"value": "97%",
+				"label": "stay on a permanent basis"
+			},
+			{
+				"value": "2,000+ BYN",
+				"label": "average salary"
+			}
+		],
+		"principles": {
+			"kicker": "Principles",
+			"title": "The team is the decisive factor",
+			"items": [
+				{
+					"title": "How we work",
+					"text": "Teamwork is the decisive factor in the company's development. Every employee has a stake in a specific project."
+				},
+				{
+					"title": "Our team",
+					"text": "A team is people who carry out tasks within a project and share responsibility for the outcome."
+				},
+				{
+					"title": "Our advantages",
+					"text": "A full social package, housing on business trips and payments in accordance with the law."
+				}
+			]
+		},
+		"benefits": {
+			"kicker": "Conditions",
+			"title": "What we offer",
+			"items": [
+				"A full social package",
+				"Housing on business trips",
+				"Payments in accordance with the law",
+				"Training and growth within projects"
+			]
+		},
+		"openings": {
+			"title": "Open vacancies",
+			"note": "Salaries are based on company data for 2026.",
+			"salaryFrom": "from {amount} BYN",
+			"apply": "Apply",
+			"items": {
+				"plumber": "Plumbing and sanitary systems installer",
+				"electrician": "Electrical installation technician",
+				"rebar": "Steel fixer",
+				"tiler": "Wall and floor tiler",
+				"roofer": "Roofer",
+				"pipelayer": "External pipeline installer",
+				"ventilation": "Ventilation systems installer",
+				"handyman": "General labourer",
+				"crane-operator": "Truck crane operator",
+				"driver-d": "Category D driver",
+				"road-worker": "Road worker"
+			}
+		},
+		"apply": {
+			"kicker": "Application",
+			"title": "Join the team",
+			"text": "Send a CV or call the HR department. We are always looking for people who want to build a career in construction; experience and education are discussed individually.",
+			"hrLabel": "HR department",
+			"hrNote": "CVs are accepted by email and telephone.",
+			"call": "Call HR",
+			"email": "Send a CV"
+		}
+	},
+	"contacts": {
+		"meta": {
+			"title": "Contacts",
+			"description": "Volkovysk office: 151A Oktyabrskaya Street. Minsk office: 10A Biryuzova Street, Green Plaza business centre. Telephones, email and company details."
+		},
+		"hero": {
+			"kicker": "Contacts",
+			"title": "Two offices, direct telephone lines",
+			"lead": "The Volkovysk office is next to the production base; the Minsk office is in the Green Plaza business centre. Call about projects, documents and vacancies.",
+			"aside": "Volkovysk · Minsk"
+		},
+		"offices": {
+			"title": "Offices",
+			"volkovysk": {
+				"label": "Volkovysk office",
+				"lines": ["230415, Grodno region", "151A Oktyabrskaya Street, Volkovysk"],
+				"note": "The company's production base"
+			},
+			"minsk": {
+				"label": "Minsk office",
+				"lines": ["220073, Minsk, 10A Biryuzova Street,", "unit 27N, office 503"],
+				"note": "Green Plaza business centre"
+			},
+			"mapLinks": {
+				"google": "Google Maps",
+				"yandex": "Yandex Maps",
+				"osm": "OpenStreetMap"
+			}
+		},
+		"people": {
+			"title": "Management and departments",
+			"roles": {
+				"director": "Director (reception)",
+				"deputy": "Deputy director",
+				"chiefEngineer": "Chief engineer",
+				"accounting": "Accounting",
+				"hr": "HR department",
+				"pto": "Head of the production and technical department"
+			}
+		},
+		"requisites": {
+			"title": "Legal details",
+			"unip": "UNP 590774183",
+			"registered": "Registration date: 23.02.2010",
+			"address": "Legal address: 230415, Grodno region, Volkovysk, 151A Oktyabrskaya Street",
+			"email": "Email: tavkor@mail.ru",
+			"note": "Full legal name: Tavkor Plus LLC (Общество с ограниченной ответственностью «Тавкор Плюс»)."
+		},
+		"cta": {
+			"title": "Not sure who to contact?",
+			"text": "Call reception — we will put you through to the right department.",
+			"action": "Call"
+		}
+	},
+	"privacy": {
+		"meta": {
+			"title": "Privacy policy",
+			"description": "The website does not collect personal data and does not use cookies or analytics."
+		},
+		"hero": {
+			"kicker": "Legal information",
+			"title": "Privacy policy",
+			"lead": "The website does not collect personal data and does not use cookies or analytics."
+		},
+		"sections": [
+			{
+				"title": "What data we collect",
+				"paragraphs": [
+					"The website has no registration forms, does not store personal data and does not use web analytics. The only personal data that may be passed on is a name and contact details, if you provide them yourself by telephone or email."
+				]
+			},
+			{
+				"title": "Cookies and local storage",
+				"paragraphs": [
+					"The website does not set cookies. The selected language is determined by the page address and is not stored in the browser."
+				]
+			},
+			{
+				"title": "External links",
+				"paragraphs": [
+					"The website contains links to maps and mail services. When you follow an external link, the privacy policy of the relevant service applies."
+				]
+			},
+			{
+				"title": "Data enquiries",
+				"paragraphs": [
+					"Questions about data processing should be sent to tavkor@mail.ru or by telephone to the office."
+				]
+			}
+		],
+		"updated": "Updated 10 December 2026"
+	},
+	"notFound": {
+		"kicker": "404",
+		"title": "This project could not be found",
+		"text": "The page may have moved, or the address was entered incorrectly. Return to the catalogue — all 22 projects are there.",
+		"cta": "Back to home",
+		"catalog": "View the catalogue"
+	}
+}

@@ -1,0 +1,574 @@
+/*
+ * Shared component primitives — the visual grammar of «Каталог построенного».
+ *
+ * Pages and sections compose these classes; UI components in
+ * `src/components/ui/` build on the same names. Nothing here contains raw
+ * colour values — only semantic tokens from tokens.css.
+ *
+ * Grammar:
+ *   type      .display .kicker .label .mono .lead .index .rule
+ *   links     .link-underline .arrow-link .plate-link
+ *   actions   .btn (+ --primary --outline --text --circle --sm)
+ *   filters   .tag .filter-chip
+ *   plates    .plate .plate__frame .plate__media .plate__img .plate__caption
+ *   surfaces  .dark-room .on-dark .media-backdrop
+ *
+ * Reference: docs/design/visual-language.md.
+ */
+
+/* ── Dark surfaces ────────────────────────────────────────────────────────── */
+/*
+ * Remapping the semantic tokens inside a scope means every primitive below —
+ * and every component built from them — works on ink without a second variant.
+ * `.dark-room` is the one full-bleed "exhibition room"; `.on-dark` applies the
+ * same mapping to a local block inside a paper page.
+ */
+.dark-room,
+.on-dark {
+	--fg: var(--paper);
+	--fg-soft: var(--paper-soft);
+	--fg-dim: var(--paper-faint);
+	--bg: var(--bg-deep);
+	--bg-lift: var(--bg-deep-lift);
+	--line: var(--line-dark);
+	--line-strong: var(--line-dark-strong);
+	--accent-ink: var(--accent-lift);
+	--plate-frame-bg: transparent;
+	--plate-frame-line: var(--line-dark-strong);
+	--plate-media-bg: var(--bg-deep);
+	--btn-solid-hover-bg: var(--accent-lift);
+	--btn-solid-hover-fg: var(--bg-deep);
+	--selection-bg: var(--paper);
+	--selection-fg: var(--bg-deep);
+	color: var(--fg);
+}
+
+.dark-room {
+	background: var(--bg-deep);
+	color: var(--fg);
+}
+
+/* ── Typography primitives ────────────────────────────────────────────────── */
+
+.display {
+	font-family: var(--font-display);
+	font-size: var(--text-display);
+	font-weight: 500;
+	line-height: var(--leading-display);
+	letter-spacing: var(--tracking-display);
+	text-wrap: balance;
+}
+
+.kicker {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-3);
+	font-family: var(--font-mono);
+	font-size: var(--text-label);
+	font-weight: 500;
+	line-height: 1.25;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--fg-soft);
+}
+
+/* Registration tick before an eyebrow — a surveyor's mark, not a bullet. */
+.kicker::before {
+	content: '';
+	flex: none;
+	inline-size: 1.75rem;
+	block-size: 1px;
+	background: var(--accent);
+}
+
+.kicker--plain::before {
+	display: none;
+}
+
+.label {
+	font-family: var(--font-mono);
+	font-size: var(--text-label);
+	font-weight: 500;
+	line-height: 1.3;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--fg-soft);
+}
+
+.mono {
+	font-family: var(--font-mono);
+	font-variant-numeric: tabular-nums;
+	letter-spacing: var(--tracking-mono);
+}
+
+.lead {
+	max-inline-size: var(--measure);
+	font-size: var(--text-lead);
+	line-height: 1.5;
+	color: var(--fg-soft);
+	text-wrap: pretty;
+}
+
+/* Catalogue number: 01, 02 … 22. Accent text uses the AA-safe accent ink. */
+.index {
+	font-family: var(--font-mono);
+	font-size: var(--text-label);
+	font-weight: 500;
+	font-variant-numeric: tabular-nums;
+	letter-spacing: var(--tracking-label);
+	line-height: 1.2;
+	color: var(--accent-ink);
+}
+
+.rule {
+	block-size: 1px;
+	inline-size: 100%;
+	border: 0;
+	background: var(--line);
+}
+
+.rule--strong {
+	background: var(--line-strong);
+}
+
+.rule--accent {
+	background: var(--accent);
+}
+
+/* ── Links ────────────────────────────────────────────────────────────────── */
+
+/* Text link with an underline drawn on hover — accent appears in motion. */
+.link-underline {
+	position: relative;
+	display: inline-block;
+	padding-block-end: 0.1em;
+	color: inherit;
+	text-decoration: none;
+}
+
+.link-underline::after {
+	content: '';
+	position: absolute;
+	inset-inline: 0;
+	inset-block-end: 0;
+	block-size: 1px;
+	background: var(--accent);
+	transform: scaleX(0);
+	transform-origin: left center;
+	transition: transform var(--dur) var(--ease-out);
+}
+
+.link-underline:hover::after,
+.link-underline:focus-visible::after {
+	transform: scaleX(1);
+}
+
+/* Arrow link — "all projects", "details". Used by <ArrowLink>. */
+.arrow-link {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-3);
+	padding-block: 0.35rem;
+	font-family: var(--font-mono);
+	font-size: var(--text-label);
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	text-decoration: none;
+	color: var(--fg);
+}
+
+.arrow-link::after {
+	content: '';
+	position: absolute;
+	inset-inline: 0;
+	inset-block-end: 0;
+	block-size: 1px;
+	background: var(--accent);
+	transform: scaleX(0);
+	transform-origin: left center;
+	transition: transform var(--dur) var(--ease-out);
+}
+
+.arrow-link:hover::after,
+.arrow-link:focus-visible::after {
+	transform: scaleX(1);
+}
+
+.arrow-link svg {
+	inline-size: 1.1em;
+	block-size: 1.1em;
+	transition: transform var(--dur) var(--ease-out);
+}
+
+.arrow-link:hover svg,
+.arrow-link:focus-visible svg {
+	transform: translateX(0.25em);
+}
+
+/* Wrapper for a whole plate that is a link. The image scales, the rule draws. */
+.plate-link {
+	display: block;
+	color: inherit;
+	text-decoration: none;
+}
+
+.plate-link:hover .plate__img,
+.plate-link:focus-visible .plate__img {
+	transform: scale(1.03);
+}
+
+.plate-link:hover .plate__title,
+.plate-link:focus-visible .plate__title {
+	text-decoration: underline;
+	text-decoration-color: var(--accent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.18em;
+}
+
+/* ── Actions ──────────────────────────────────────────────────────────────── */
+
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--space-3);
+	min-block-size: 2.75rem;
+	padding: 0.8rem 1.4rem;
+	border: 1px solid transparent;
+	background: transparent;
+	color: var(--fg);
+	font-family: var(--font-mono);
+	font-size: var(--text-label);
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	text-decoration: none;
+	text-align: center;
+	cursor: pointer;
+	transition:
+		color var(--dur) var(--ease-out),
+		background-color var(--dur) var(--ease-out),
+		border-color var(--dur) var(--ease-out);
+}
+
+.btn svg {
+	inline-size: 0.95em;
+	block-size: 0.95em;
+	transition: transform var(--dur) var(--ease-out);
+}
+
+.btn:hover svg,
+.btn:focus-visible svg {
+	transform: translateX(0.22em);
+}
+
+.btn:disabled,
+.btn[aria-disabled='true'] {
+	color: var(--fg-dim);
+	border-color: var(--line);
+	pointer-events: none;
+}
+
+/* Primary action: an ink block; the accent appears on hover. */
+.btn--primary {
+	background: var(--fg);
+	border-color: var(--fg);
+	color: var(--bg);
+}
+
+.btn--primary:hover,
+.btn--primary:focus-visible {
+	background: var(--btn-solid-hover-bg);
+	border-color: var(--btn-solid-hover-bg);
+	color: var(--btn-solid-hover-fg);
+}
+
+/* Secondary action: a hairline frame that fills with ink on hover. */
+.btn--outline {
+	border-color: var(--line-strong);
+}
+
+.btn--outline:hover,
+.btn--outline:focus-visible {
+	background: var(--fg);
+	border-color: var(--fg);
+	color: var(--bg);
+}
+
+/* Tertiary action: a label with an arrow, no frame. */
+.btn--text {
+	min-block-size: 0;
+	padding: 0;
+	border: 0;
+	color: var(--fg);
+}
+
+.btn--text:hover,
+.btn--text:focus-visible {
+	color: var(--accent-ink);
+}
+
+.btn--sm {
+	min-block-size: 2.25rem;
+	padding: 0.55rem 1rem;
+	font-size: var(--text-micro);
+}
+
+/* Circular action — the museum "CATALOGUE" seal used over a hero plate. */
+.btn--circle {
+	inline-size: clamp(6.75rem, 9vw, 8.5rem);
+	block-size: clamp(6.75rem, 9vw, 8.5rem);
+	padding: 1rem;
+	border-radius: 50%;
+	border-color: var(--line-strong);
+	background: transparent;
+	font-size: var(--text-micro);
+	line-height: 1.5;
+}
+
+.btn--circle:hover,
+.btn--circle:focus-visible {
+	background: transparent;
+	border-color: var(--accent);
+	color: var(--fg);
+}
+
+/* ── Filters and tags ─────────────────────────────────────────────────────── */
+
+.tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	padding: 0.35rem 0.65rem;
+	border: 1px solid var(--line);
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	font-weight: 500;
+	line-height: 1.2;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--fg-soft);
+	white-space: nowrap;
+}
+
+.filter-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	min-block-size: 2.5rem;
+	padding: 0.55rem 0.95rem;
+	border: 1px solid var(--line);
+	background: transparent;
+	color: var(--fg-soft);
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	font-weight: 500;
+	letter-spacing: var(--tracking-label);
+	line-height: 1;
+	text-transform: uppercase;
+	text-decoration: none;
+	white-space: nowrap;
+	cursor: pointer;
+	transition:
+		color var(--dur) var(--ease-out),
+		background-color var(--dur) var(--ease-out),
+		border-color var(--dur) var(--ease-out);
+}
+
+.filter-chip:hover {
+	border-color: var(--line-strong);
+	color: var(--fg);
+}
+
+.filter-chip[aria-pressed='true'],
+.filter-chip[aria-current='true'] {
+	background: var(--fg);
+	border-color: var(--fg);
+	color: var(--bg);
+}
+
+/* Active marker — decorative colour on an ink button, carries no meaning. */
+.filter-chip[aria-pressed='true']::before,
+.filter-chip[aria-current='true']::before {
+	content: '';
+	flex: none;
+	inline-size: 0.45rem;
+	block-size: 0.45rem;
+	border-radius: 50%;
+	background: var(--accent);
+}
+
+/* ── Plate system ─────────────────────────────────────────────────────────── */
+/*
+ * A framed photograph with a paper mat, hairline frame, registration
+ * crosshairs and a catalogue caption. The small "-900" variant is chosen by
+ * <Plate> through an explicit srcSet; no CSS art direction is needed.
+ */
+.plate {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+	min-inline-size: 0;
+}
+
+.plate__frame {
+	position: relative;
+	padding: var(--plate-mat);
+	background: var(--plate-frame-bg);
+	border: 1px solid var(--plate-frame-line);
+}
+
+.plate__media {
+	position: relative;
+	overflow: hidden;
+	background: var(--plate-media-bg);
+}
+
+.plate__img {
+	display: block;
+	inline-size: 100%;
+	block-size: auto;
+	object-fit: cover;
+	transform: scale(1);
+	transition: transform var(--dur-slow) var(--ease-out);
+}
+
+/* Cropped plate: an explicit aspect-ratio is set by the component. */
+.plate__media[data-cover='true'] .plate__img {
+	position: absolute;
+	inset: 0;
+	inline-size: 100%;
+	block-size: 100%;
+}
+
+.plate__caption {
+	display: grid;
+	grid-template-columns: 2.75rem minmax(0, 1fr);
+	column-gap: var(--space-3);
+	align-items: start;
+}
+
+.plate__caption--plain {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.plate__body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	min-inline-size: 0;
+}
+
+.plate__title {
+	font-family: var(--font-display);
+	font-size: clamp(1.05rem, 1.4vw, 1.3rem);
+	font-weight: 500;
+	line-height: 1.2;
+	letter-spacing: -0.01em;
+	color: var(--fg);
+	text-wrap: balance;
+}
+
+.plate__meta {
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	font-weight: 400;
+	line-height: 1.5;
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--fg-soft);
+}
+
+.plate__text {
+	max-inline-size: var(--measure-narrow);
+	font-size: var(--text-small);
+	line-height: 1.5;
+	color: var(--fg-soft);
+}
+
+/* Registration marks on the four corners of the frame. */
+.plate__crosshairs {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	color: var(--line-strong);
+}
+
+.plate__crosshair {
+	position: absolute;
+	display: block;
+}
+
+.plate__crosshair--start-start {
+	inset-block-start: 0;
+	inset-inline-start: 0;
+	transform: translate(-50%, -50%);
+}
+
+.plate__crosshair--start-end {
+	inset-block-start: 0;
+	inset-inline-end: 0;
+	transform: translate(50%, -50%);
+}
+
+.plate__crosshair--end-start {
+	inset-block-end: 0;
+	inset-inline-start: 0;
+	transform: translate(-50%, 50%);
+}
+
+.plate__crosshair--end-end {
+	inset-block-end: 0;
+	inset-inline-end: 0;
+	transform: translate(50%, 50%);
+}
+
+/* Decorative plate — photograph used as material, not content. */
+.plate--bare .plate__frame {
+	padding: 0;
+	background: transparent;
+	border: 0;
+}
+
+/* ── Photography backdrops (hero, contact band) ───────────────────────────── */
+/*
+ * A photo surface used behind type. The scrim is a single flat ink wash —
+ * never a gradient — and is tuned per photo with the --overlay-ink token.
+ */
+.media-backdrop {
+	position: relative;
+	overflow: hidden;
+	background: var(--bg-deep);
+	isolation: isolate;
+}
+
+.media-backdrop > img,
+.media-backdrop .media-backdrop__img {
+	position: absolute;
+	inset: 0;
+	inline-size: 100%;
+	block-size: 100%;
+	object-fit: cover;
+}
+
+.media-backdrop__scrim {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	background: var(--overlay-ink);
+	pointer-events: none;
+}
+
+.media-backdrop--soft .media-backdrop__scrim {
+	background: var(--overlay-ink-soft);
+}
+
+.media-backdrop__content {
+	position: relative;
+	z-index: 2;
+}

@@ -1,0 +1,96 @@
+/*
+ * SectionHeading — kicker/index, display title, optional lead, optional aside.
+ * The asymmetric grid is fixed here so every section shares one heading rhythm.
+ */
+
+.root {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-7);
+	margin-block-end: var(--space-8);
+}
+
+.main {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+	min-inline-size: 0;
+}
+
+.eyebrow {
+	display: flex;
+	align-items: center;
+	gap: var(--space-4);
+}
+
+.title {
+	max-inline-size: 22ch;
+	font-family: var(--font-display);
+	font-size: var(--text-h2);
+	font-weight: 500;
+	line-height: var(--leading-tight);
+	letter-spacing: var(--tracking-display);
+	text-wrap: balance;
+}
+
+.large .title {
+	font-size: var(--text-display);
+	line-height: var(--leading-display);
+	max-inline-size: 18ch;
+}
+
+.lead {
+	max-inline-size: var(--measure);
+}
+
+.aside {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+	min-inline-size: 0;
+	font-size: var(--text-small);
+	color: var(--fg-soft);
+}
+
+/* Heading without an aside: keep the title block from spanning the full 1600 px. */
+.solo .main {
+	max-inline-size: 52rem;
+}
+
+/* Centre-aligned variant for statement sections. */
+.center .main {
+	align-items: center;
+	text-align: center;
+	margin-inline: auto;
+}
+
+.center .title,
+.center .lead {
+	margin-inline: auto;
+}
+
+@media (min-width: 64em) {
+	.root {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+		align-items: end;
+	}
+
+	.main {
+		grid-column: 1 / span 8;
+	}
+
+	.aside {
+		grid-column: 10 / span 3;
+		align-self: end;
+		padding-block-end: var(--space-1);
+	}
+
+	.solo .main {
+		grid-column: 1 / span 9;
+	}
+
+	.center .main {
+		grid-column: 2 / span 10;
+	}
+}

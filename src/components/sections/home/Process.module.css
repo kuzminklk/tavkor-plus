@@ -1,0 +1,67 @@
+/*
+ * Process — the dark exhibition room. Surface tokens are remapped by the shared
+ * `.dark-room` scope, so the hairlines, the accent index and the paper type all
+ * switch without a second set of rules. The sequence is a staged register, not
+ * a horizontal stepper: number, stage name, prose.
+ */
+
+.process {
+	position: relative;
+}
+
+.steps {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.step {
+	display: grid;
+	grid-template-columns: 2.75rem minmax(0, 1fr);
+	grid-template-areas:
+		'index title'
+		'. text';
+	gap: var(--space-2) var(--space-4);
+	padding-block: var(--space-5);
+	border-block-start: 1px solid var(--line);
+}
+
+.step:last-child {
+	border-block-end: 1px solid var(--line);
+}
+
+.number {
+	grid-area: index;
+	padding-block-start: 0.2em;
+}
+
+.title {
+	grid-area: title;
+	max-inline-size: 26ch;
+	font-size: var(--text-h3);
+	line-height: var(--leading-tight);
+	color: var(--fg);
+}
+
+.text {
+	grid-area: text;
+	max-inline-size: var(--measure-narrow);
+	font-size: var(--text-small);
+	line-height: 1.55;
+	color: var(--fg-soft);
+	text-wrap: pretty;
+}
+
+@media (min-width: 64em) {
+	.step {
+		grid-template-columns: 3rem minmax(0, 5fr) minmax(0, 6fr);
+		grid-template-areas: 'index title text';
+		align-items: baseline;
+		gap: var(--space-5) var(--grid-gap);
+		padding-block: var(--space-6);
+	}
+
+	.title {
+		max-inline-size: 22ch;
+	}
+}

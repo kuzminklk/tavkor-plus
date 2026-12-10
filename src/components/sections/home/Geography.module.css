@@ -1,0 +1,66 @@
+/*
+ * Geography — a full-bleed plate strip followed by the city roll. The roll is
+ * set in the display face and separated by mono catalogue indices and plumb
+ * crosses; the note and the catalogue link close the band on a hairline.
+ */
+
+.section {
+	border-block-start: 1px solid var(--line-strong);
+}
+
+.band {
+	margin-block: var(--space-6) var(--space-8);
+}
+
+.cities {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: var(--space-3) var(--space-6);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.city {
+	display: inline-flex;
+	align-items: baseline;
+	gap: var(--space-2);
+}
+
+.cityIndex {
+	font-family: var(--font-mono);
+	font-size: var(--text-micro);
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: var(--tracking-label);
+	font-variant-numeric: tabular-nums;
+	color: var(--accent-ink);
+}
+
+.cityName {
+	font-family: var(--font-display);
+	font-size: var(--text-h2);
+	font-weight: 500;
+	line-height: var(--leading-tight);
+	letter-spacing: var(--tracking-display);
+	color: var(--fg);
+}
+
+.foot {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-4) var(--space-7);
+	margin-block-start: var(--space-7);
+	padding-block-start: var(--space-4);
+	border-block-start: 1px solid var(--line);
+}
+
+.note {
+	max-inline-size: var(--measure-narrow);
+	font-size: var(--text-small);
+	line-height: 1.5;
+	color: var(--fg-soft);
+}
