@@ -2,6 +2,7 @@ import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {Link} from '@/i18n/navigation';
 import type {Locale} from '@/i18n/routing';
 import {editorialImages} from '@/content/media';
+import Mark from '@/components/brand/Mark';
 import Wordmark from '@/components/brand/Wordmark';
 import {smallVariantSrc} from '@/components/ui/Plate';
 import styles from './Hero.module.css';
@@ -50,7 +51,10 @@ export default async function Hero({locale}: HeroProps) {
 	return (
 		<section className={styles.hero} aria-labelledby="home-title">
 			<div className={`container ${styles.label}`}>
-				<p className="kicker">{t('hero.eyebrow')}</p>
+				<div className={styles.labelBrand}>
+					<Mark className={styles.labelMark} size={20} />
+					<p className="kicker">{t('hero.eyebrow')}</p>
+				</div>
 				<dl className={styles.meta}>
 					{meta.map((item) => (
 						<div key={item.label} className={styles.metaItem}>

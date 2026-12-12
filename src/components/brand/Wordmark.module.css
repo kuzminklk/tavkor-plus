@@ -22,9 +22,10 @@
 	white-space: nowrap;
 }
 
-/* «ПЛЮС» is set as a small tracked coda, right-aligned under the wordmark.
- * It inherits the ink/paper colour of its context and drops to a softer
- * optical weight so it never competes with «ТАВКОР». */
+/* «ПЛЮС» is set as a small tracked red coda, right-aligned under the wordmark.
+ * The red is the company's own (the original lockup is set entirely in red):
+ * here it is the one spicy note in the black-and-paper system. On the black
+ * room the token remaps to the brighter `--accent-lift`. */
 .suffix {
 	align-self: flex-end;
 	padding-inline-end: 0.08em;
@@ -35,8 +36,7 @@
 	line-height: 1;
 	letter-spacing: 0.42em;
 	text-transform: uppercase;
-	color: currentColor;
-	opacity: 0.72;
+	color: var(--accent-ink);
 	white-space: nowrap;
 }
 

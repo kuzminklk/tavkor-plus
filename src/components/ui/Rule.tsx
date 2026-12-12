@@ -1,7 +1,7 @@
 export type RuleTone = 'default' | 'strong' | 'accent';
 
 export type RuleProps = {
-	/** Hairline weight/colour. `accent` is the signal orange. */
+	/** Hairline weight/colour. `accent` is the brand red. */
 	tone?: RuleTone;
 	className?: string;
 };

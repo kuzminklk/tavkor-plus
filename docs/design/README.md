@@ -5,9 +5,10 @@ the frontend teammates; browser QA is recorded in the launch QA report.
 Owner: designer.
 
 This folder is the visual language of the Tavkor Plus website: a museum
-catalogue of built objects. Warm paper, a monumental Cyrillic Didone voice, one
-near-black exhibition room, a single signal-orange marker, documentary plates
-with catalogue captions, registration crosshairs and very generous whitespace.
+catalogue of built objects. Warm paper, a monumental Cyrillic Didone voice, the
+brand black exhibition room, a single brand-red spice, documentary plates with
+catalogue captions, registration crosshairs and very generous whitespace. The
+mark is a stylized reading of the company's original skyline monogram.
 
 Read [brief.md](brief.md) first — it is the art-direction contract. Then use
 this folder as the reference while building.
@@ -24,7 +25,8 @@ this folder as the reference while building.
 Related specifications: [visual language spec](../specs/visual-language.md) ·
 [accessibility spec](../specs/accessibility.md) ·
 [site structure](../specs/site-structure.md) ·
-[ADR 0003](../decisions/0003-built-catalogue-visual-language.md).
+[ADR 0003](../decisions/0003-built-catalogue-visual-language.md) ·
+[ADR 0009](../decisions/0009-brand-mark-black-red-spice.md).
 
 ## Code map
 
@@ -34,7 +36,7 @@ Related specifications: [visual language spec](../specs/visual-language.md) ·
 | `src/styles/fonts.css`      | 12 `@font-face` declarations (Cyrillic/Latin subsets) and the font stacks                       |
 | `src/styles/base.css`       | Reset, document type, layout utilities, prose, skip link, focus-visible, reduced motion         |
 | `src/styles/components.css` | Shared primitives: type, buttons, links, tags, plate system, dark-room surfaces, media backdrop |
-| `src/components/brand/`     | `Wordmark` (type lockup), `Mark` (plumb crosshair), `Crosshair`                                 |
+| `src/components/brand/`     | `Logo` (mark + wordmark), `Mark` (skyline monogram), `Wordmark` (type lockup), `Crosshair`      |
 | `src/components/ui/`        | `Reveal`, `SectionHeading`, `Plate`, `ArrowLink`, `Stat`, `PageHero`, `Rule`, `Index`           |
 | `src/components/layout/`    | `Header`, `Footer`, `HeaderNav`, `LanguageSwitcher`, `MobileMenu`, `BackToTop`                  |
 

@@ -32,14 +32,15 @@
 	--bg-lift: var(--bg-deep-lift);
 	--line: var(--line-dark);
 	--line-strong: var(--line-dark-strong);
+	--accent: var(--accent-lift);
 	--accent-ink: var(--accent-lift);
 	--plate-frame-bg: transparent;
 	--plate-frame-line: var(--line-dark-strong);
 	--plate-media-bg: var(--bg-deep);
 	--btn-solid-hover-bg: var(--accent-lift);
-	--btn-solid-hover-fg: var(--bg-deep);
-	--selection-bg: var(--paper);
-	--selection-fg: var(--bg-deep);
+	--btn-solid-hover-fg: var(--black);
+	--selection-bg: var(--accent-lift);
+	--selection-fg: var(--black);
 	color: var(--fg);
 }
 
@@ -132,6 +133,25 @@
 }
 
 .rule--accent {
+	background: var(--accent);
+}
+
+/* Brand rule — the catalogue's signature device: a black hairline opened by a
+ * short red segment. Used under the header, above the footer and in heroes. */
+.rule--brand {
+	position: relative;
+	display: block;
+	block-size: 1px;
+	background: var(--fg);
+}
+
+.rule--brand::before {
+	content: '';
+	position: absolute;
+	inset-block-start: -1px;
+	inset-inline-start: 0;
+	inline-size: clamp(1.75rem, 4vw, 3.75rem);
+	block-size: 3px;
 	background: var(--accent);
 }
 

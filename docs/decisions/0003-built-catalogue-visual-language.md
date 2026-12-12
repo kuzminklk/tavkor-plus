@@ -1,6 +1,6 @@
 # ADR 0003 — The Built Catalogue visual language
 
-Status: accepted (2026-12-10)
+Status: accepted (2026-12-10); brand mark and accent palette amended by [ADR 0009](0009-brand-mark-black-red-spice.md)
 Related: [design brief](../design/brief.md) · [visual language spec](../specs/visual-language.md) · [design docs](../design/visual-language.md)
 
 ## Context

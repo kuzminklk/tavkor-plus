@@ -1,5 +1,6 @@
 import type {ReactNode} from 'react';
 import Crosshair from '@/components/brand/Crosshair';
+import Mark from '@/components/brand/Mark';
 import styles from './PageHero.module.css';
 
 export type PageHeroProps = {
@@ -41,6 +42,7 @@ export default function PageHero({
 				</div>
 				{kicker || index ? (
 					<div className={styles.eyebrow}>
+						<Mark className={styles.mark} size={16} />
 						{index ? <span className="index">{index}</span> : null}
 						{kicker ? <span className="kicker">{kicker}</span> : null}
 					</div>

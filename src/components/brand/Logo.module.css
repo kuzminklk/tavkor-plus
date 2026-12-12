@@ -1,0 +1,30 @@
+/*
+ * Logo lockup — mark + wordmark. The red coda and the red slots in the mark are
+ * the only colour; everything else inherits the ink/paper of its surface.
+ */
+
+.root {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-3);
+	color: inherit;
+	text-decoration: none;
+}
+
+.mark {
+	flex: none;
+}
+
+.md {
+	gap: var(--space-4);
+}
+
+.lg {
+	gap: var(--space-5);
+}
+
+/* Footer signature: the mark sits a touch lower than the cap height, like a
+ * stamp pressed into the colophon. */
+.lg .mark {
+	align-self: center;
+}

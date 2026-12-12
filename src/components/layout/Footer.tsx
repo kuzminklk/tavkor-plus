@@ -2,14 +2,15 @@ import {getTranslations} from 'next-intl/server';
 import {Link} from '@/i18n/navigation';
 import {footerNav, site} from '@/lib/site';
 import ArrowLink from '@/components/ui/ArrowLink';
-import Wordmark from '@/components/brand/Wordmark';
+import Logo from '@/components/brand/Logo';
 import BackToTop from './BackToTop';
 import styles from './Footer.module.css';
 
 /**
- * Footer — the catalogue's colophon: wordmark and tagline, site sections, the
- * two offices (localised address lines, phones from `site.ts`), company facts
- * (UNP, registration date), privacy and the studio credit.
+ * Footer — the catalogue's colophon: the brand lockup and tagline, site
+ * sections, the two offices (localised address lines, phones from `site.ts`),
+ * company facts (UNP, registration date), privacy and the studio credit. A black
+ * colophon bar closes the page, opened by the black-and-red brand rule.
  */
 export default async function Footer() {
 	const t = await getTranslations('common');
@@ -33,10 +34,12 @@ export default async function Footer() {
 	return (
 		<footer className={styles.root}>
 			<div className={`container ${styles.inner}`}>
+				<span className={`rule--brand ${styles.brandRule}`} aria-hidden="true" />
+
 				<div className={styles.top}>
 					<div className={styles.brandCol}>
 						<Link href="/" className={styles.wordmarkLink} aria-label={t('brand.full')}>
-							<Wordmark size="lg" decorative />
+							<Logo size="lg" />
 						</Link>
 						<p className={styles.tagline}>{t('tagline')}</p>
 					</div>
@@ -93,8 +96,11 @@ export default async function Footer() {
 						</a>
 					</div>
 				</div>
+			</div>
 
-				<div className={styles.bottom}>
+			<div className={styles.colophon}>
+				<div className={`container ${styles.colophonInner}`}>
+					<span className={styles.colophonMark} aria-hidden="true" />
 					<p className={styles.copyright}>{t('footer.copyright', {year})}</p>
 					<p className={styles.meta}>{t('footer.unip')}</p>
 					<p className={styles.meta}>{t('footer.registered')}</p>

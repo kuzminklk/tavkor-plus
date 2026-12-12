@@ -48,6 +48,11 @@
 	gap: var(--space-4);
 }
 
+.mark {
+	flex: none;
+	color: var(--fg);
+}
+
 .body {
 	display: grid;
 	grid-template-columns: minmax(0, 1fr);

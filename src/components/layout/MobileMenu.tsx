@@ -3,8 +3,7 @@
 import {useCallback, useEffect, useRef, useState} from 'react';
 import {Link, usePathname} from '@/i18n/navigation';
 import {site} from '@/lib/site';
-import Mark from '@/components/brand/Mark';
-import Wordmark from '@/components/brand/Wordmark';
+import Logo from '@/components/brand/Logo';
 import LanguageSwitcher, {type LanguageOption} from './LanguageSwitcher';
 import type {NavItem} from './HeaderNav';
 import styles from './MobileMenu.module.css';
@@ -185,8 +184,7 @@ export default function MobileMenu({items, languages, labels}: MobileMenuProps) 
 						aria-label={labels.brand}
 						onClick={() => close(false)}
 					>
-						<Mark size={26} />
-						<Wordmark size="sm" decorative />
+						<Logo size="sm" />
 					</Link>
 					<button
 						type="button"

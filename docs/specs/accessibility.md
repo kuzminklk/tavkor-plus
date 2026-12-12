@@ -31,7 +31,7 @@ experience and no reliance on JavaScript for reading content.
 
 - Text contrast ≥ 4.5:1 (body) and ≥ 3:1 (large display type and UI borders that
   convey state) against paper and dark surfaces.
-- The signal-orange accent is never the only carrier of meaning: active states
+- The brand-red accent is never the only carrier of meaning: active states
   also change weight, underline or a visible label.
 - Body copy ≥ 17 px at 1.55 line-height; no text in images.
 

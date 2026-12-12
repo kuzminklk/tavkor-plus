@@ -36,9 +36,17 @@ What we change for a construction company:
   (no stock, no AI) are the plates.
 - The catalogue is a real catalogue: 22 published objects numbered `01`–`22`,
   with customer, year, city, category.
-- One restrained **signal-orange** accent (`#D94C1B`) — safety-vest / oxide
-  orange — used like an editorial marker: indices, rules, hover states, active
-  filters, one primary action per view. No other hue is introduced by the UI.
+- One restrained **brand-red** spice — the company's own red (`#E30613`) — used
+  like an editorial marker: indices, the «ПЛЮС» coda, rules, hover states, active
+  filters, one primary action per view. Pure brand black `#0B0A09` is the deepest
+  neutral (exhibition room, footer colophon). No other hue is introduced by the
+  UI.
+- **The mark returns to the company's own logo.** The original «Тавкор Плюс»
+  logo is a skyline monogram — four white tower slabs with bevelled rooftops,
+  small red slots at their base, a thin rule and the «ТАВКОР ПЛЮС» wordmark in
+  red. This project keeps that grammar but stylizes it: three ink slabs with
+  bevelled rooftops, two red slots, one hairline ground, locked up with the
+  catalogue's Didone wordmark whose «ПЛЮС» coda stays red.
 - The serif is Cyrillic-capable: the word «ТАВКОР» is the hero image.
 
 Concept name used in documentation: **«Каталог построенного» / The Built
@@ -48,20 +56,22 @@ Catalogue**.
 
 Warm paper architecture. No gradients, no glass, no glow, no soft shadows.
 
-| Token           | Value                   | Use                                                  |
-| --------------- | ----------------------- | ---------------------------------------------------- |
-| `--bg`          | `#EFEBE1`               | default paper surface                                |
-| `--bg-lift`     | `#F6F2E9`               | raised paper panels, cards, plate mats               |
-| `--bg-deep`     | `#121110`               | the dark "exhibition room" section                   |
-| `--fg`          | `#141210`               | ink type on paper                                    |
-| `--fg-soft`     | `#57524A`               | secondary prose on paper                             |
-| `--fg-dim`      | `#8A8378`               | captions, meta, disabled                             |
-| `--paper`       | `#F1EDE4`               | type on dark surfaces                                |
-| `--line`        | `rgba(20,18,16,.16)`    | hairline rules on paper                              |
-| `--line-strong` | `rgba(20,18,16,.4)`     | frames, plate borders                                |
-| `--line-dark`   | `rgba(241,237,228,.18)` | hairlines on dark                                    |
-| `--accent`      | `#D94C1B`               | signal orange: indices, active state, arrow, one CTA |
-| `--accent-ink`  | `#A83A12`               | accent text on paper where contrast needs help       |
+| Token           | Value                   | Use                                                |
+| --------------- | ----------------------- | -------------------------------------------------- |
+| `--bg`          | `#EFEBE1`               | default paper surface                              |
+| `--bg-lift`     | `#F6F2E9`               | raised paper panels, cards, plate mats             |
+| `--black`       | `#0B0A09`               | the brand black; icons, exhibition room, colophon  |
+| `--bg-deep`     | `var(--black)`          | the dark "exhibition room" section                 |
+| `--fg`          | `#141210`               | ink type on paper                                  |
+| `--fg-soft`     | `#57524A`               | secondary prose on paper                           |
+| `--fg-dim`      | `#8A8378`               | captions, meta, disabled                           |
+| `--paper`       | `#F1EDE4`               | type on dark surfaces                              |
+| `--line`        | `rgba(20,18,16,.16)`    | hairline rules on paper                            |
+| `--line-strong` | `rgba(20,18,16,.4)`     | frames, plate borders                              |
+| `--line-dark`   | `rgba(241,237,228,.18)` | hairlines on dark                                  |
+| `--accent`      | `#E30613`               | company red: indices, rules, active state, one CTA |
+| `--accent-ink`  | `#A80910`               | red as small text on paper — 6.5:1, AA             |
+| `--accent-lift` | `#FF4B45`               | red as small text/marks on the black room — 6.0:1  |
 
 Photo grade: warm, slightly desaturated documentary grade applied **offline** in
 `scripts/fetch-images.py` — not a CSS filter — so that every plate shares one
@@ -117,8 +127,11 @@ In `src/components/ui/` and `src/components/brand/`:
 
 - `Wordmark` — the «ТАВКОР ПЛЮС» lockup: monumental `ТАВКОР` + small `ПЛЮС`,
   optional `ИНН/УНП`-style micro-caption. It is type, not a raster image.
-- `Mark` — the standalone brand mark (SVG): a plumb-line crosshair.
-- `Crosshair` / `Rule` / `Index` — small decorative/structural primitives.
+- `Mark` — the standalone brand mark (SVG): the stylized skyline monogram —
+  three ink slabs with bevelled rooftops, two red slots and a hairline ground.
+- `Logo` — mark + wordmark lockup; the «ПЛЮС» coda is set in the brand red.
+- `Crosshair` / `Rule` / `Index` — small decorative/structural primitives,
+  including the black-and-red `.rule--brand` signature device.
 - `SectionHeading` — kicker + display title + optional lead + optional aside;
   used on every page.
 - `Plate` — framed image with index, caption, optional crosshairs, optional

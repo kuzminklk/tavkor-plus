@@ -22,6 +22,17 @@
 	padding-block: var(--space-4) var(--space-5);
 }
 
+.labelBrand {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-3);
+}
+
+.labelMark {
+	flex: none;
+	color: var(--fg);
+}
+
 .meta {
 	display: flex;
 	flex-wrap: wrap;

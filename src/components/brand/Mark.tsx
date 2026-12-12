@@ -4,14 +4,21 @@ type MarkProps = {
 	/** Optional accessible name; without it the mark is decorative. */
 	title?: string;
 	className?: string;
+	/** `true` renders the paper-on-black stamp used by favicons and OG cards. */
+	stamp?: boolean;
 };
 
 /**
- * Brand mark — a plumb-line crosshair: the builder's surveying grammar.
- * Drawn as SVG with `currentColor` hairlines and a single signal-orange centre,
- * so it inverts inside `.dark-room`.
+ * Brand mark — a stylized version of the company's original skyline monogram:
+ * three ink slabs of ascending height with bevelled rooftops, separated by two
+ * red slots, standing on a hairline ground. The original mark is four towers
+ * with small red bars at their base; this is the catalogue's stricter reading of
+ * the same idea — no outline, no gloss, one red spice.
+ *
+ * The slabs inherit `currentColor`, so the mark inverts inside `.dark-room`;
+ * the slots always use the brand red token.
  */
-export default function Mark({size = 28, title, className}: MarkProps) {
+export default function Mark({size = 28, title, className, stamp = false}: MarkProps) {
 	const labelled = Boolean(title);
 
 	return (
@@ -27,30 +34,21 @@ export default function Mark({size = 28, title, className}: MarkProps) {
 			focusable="false"
 		>
 			{title ? <title>{title}</title> : null}
-			{/* Crosshair: horizontal hairline and plumb line. */}
+			{stamp ? <rect width="32" height="32" fill="currentColor" /> : null}
+			{/* Three slabs — short, tall, medium — with bevelled rooftops. */}
+			<path d="M5 18H9V28H5Z" fill={stamp ? 'var(--black)' : 'currentColor'} />
+			<path d="M11 28V11L16 6V28H11Z" fill={stamp ? 'var(--black)' : 'currentColor'} />
+			<path d="M18 28V15L23 11V28H18Z" fill={stamp ? 'var(--black)' : 'currentColor'} />
+			{/* Red slots between the slabs. */}
+			<rect x="9.25" y="23" width="1.25" height="5" fill="var(--accent)" />
+			<rect x="16.25" y="20" width="1.25" height="8" fill="var(--accent)" />
+			{/* Ground line: the plinth the catalogue stands on. */}
 			<path
-				d="M2 12H30"
-				stroke="currentColor"
+				d="M3 29H29"
+				stroke={stamp ? 'var(--black)' : 'currentColor'}
 				strokeWidth="1"
 				vectorEffect="non-scaling-stroke"
 			/>
-			<path
-				d="M16 2V22"
-				stroke="currentColor"
-				strokeWidth="1"
-				vectorEffect="non-scaling-stroke"
-			/>
-			{/* Plumb bob. */}
-			<circle
-				cx="16"
-				cy="26"
-				r="2.25"
-				stroke="currentColor"
-				strokeWidth="1"
-				vectorEffect="non-scaling-stroke"
-			/>
-			{/* Signal-orange centre — the only colour in the mark. */}
-			<rect x="14.5" y="10.5" width="3" height="3" fill="var(--accent)" />
 		</svg>
 	);
 }

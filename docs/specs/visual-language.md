@@ -12,8 +12,9 @@ copying its assets, layouts or copy.
 ## Required properties
 
 - **Palette**: warm paper `--bg`, raised paper, ink, one near-black dark room,
-  and one signal-orange accent used as an editorial marker. No gradients, no
-  glow, no soft shadows, no multi-hue UI palette.
+  and one brand-red accent — the company's own — used as an editorial spice, with
+  the brand black for the deepest surfaces. No gradients, no glow, no soft
+  shadows, no second hue family.
 - **Typography**: Playfair Display (Cyrillic Didone) for display and the
   monumental wordmark; Golos Text for body/UI; JetBrains Mono for labels,
   catalogue numbers, captions and metadata. Self-hosted WOFF2 subsets only.
@@ -32,7 +33,8 @@ copying its assets, layouts or copy.
 - All colours, type sizes, spacing and motion live in `src/styles/tokens.css`.
 - Shared primitives live in `src/styles/components.css`; section styles are CSS
   Modules and consume tokens only.
-- Brand: `Wordmark` (type lockup) and `Mark` (plumb crosshair) in
+- Brand: `Logo` (mark + wordmark lockup), `Mark` (stylized skyline monogram) and
+  `Wordmark` (type lockup with the red «ПЛЮС» coda) in
   `src/components/brand/`; the plate/caption grammar lives in
   `src/components/ui/Plate.tsx`.
 - Pages reuse `PageHero`, `SectionHeading`, `Plate`, `ArrowLink`, `Stat`,

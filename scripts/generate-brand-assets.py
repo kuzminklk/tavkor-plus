@@ -5,12 +5,14 @@ Everything here is generated, never fetched at runtime and never hand-edited:
 `public/favicon.svg`, `public/icon.png` (512×512), `public/apple-icon.png`
 (180×180) and `public/og/{ru,be,en}.png` (1200×630).
 
-The mark is a plumb-line crosshair — a surveyor's grammar that suits a builder:
-an ink crosshair with a suspended ink line and one signal-orange plumb bob.
-The OG cards are a paper-and-ink composition: the «ТАВКОР ПЛЮС» wordmark set in
-Playfair Display, a framed plate of the company's own documentary photography
-(one strong project, captioned with its catalogue number), a locale-specific
-company line and a mono footer with the legal name, UNP and founding year.
+The mark is a stylized version of the company's original skyline monogram:
+three black slabs with bevelled rooftops, two red slots and a hairline ground.
+Favicons and app icons are the paper monogram stamped on the brand black.
+The OG cards are a paper-and-ink composition: the «ТАВКОР» wordmark set in
+Playfair Display with the «ПЛЮС» coda and the brand rule in the company's red,
+a framed plate of the company's own documentary photography (one strong project,
+captioned with its catalogue number), a locale-specific company line and a mono
+footer with the legal name, UNP and founding year.
 
 Fonts are the same SIL OFL families the site self-hosts (Playfair Display, Golos
 Text, JetBrains Mono). The script downloads their variable TTFs into the
@@ -37,11 +39,14 @@ PLATE_SOURCE = os.path.join(PUBLIC, "images/editorial/hero.webp")
 # Brand palette — mirrors src/styles/tokens.css. Raster assets may not read CSS
 # variables, so the values are repeated here once, on purpose.
 PAPER = (239, 235, 225)  # #EFEBE1
+PAPER_TYPE = (241, 237, 228)  # #F1EDE4 — type/paper on the black stamp
 PAPER_LIFT = (246, 242, 233)  # #F6F2E9
 INK = (20, 18, 16)  # #141210
 INK_SOFT = (87, 82, 74)  # #57524A
 INK_DIM = (138, 131, 120)  # #8A8378
-ORANGE = (217, 76, 27)  # #D94C1B
+BLACK = (11, 10, 9)  # #0B0A09 — the brand black
+RED = (227, 6, 19)  # #E30613 — the company's red
+RED_LIFT = (255, 75, 69)  # #FF4B45 — red for dark surfaces
 
 USER_AGENT = "TavkorPlusSite/1.0 (static brand asset generation)"
 
@@ -139,42 +144,56 @@ def fit_font(
 
 # ── favicon / icons ──────────────────────────────────────────────────────────
 FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Тавкор Плюс">
-\t<rect width="64" height="64" fill="#EFEBE1"/>
-\t<g fill="none" stroke="#141210" stroke-width="3.2" stroke-linecap="square">
-\t\t<circle cx="32" cy="25.6" r="9"/>
-\t\t<path d="M32 6.4v7.2M32 34.6v10.2M13 25.6h6.4M41 25.6h6.4"/>
-\t</g>
-\t<path d="M26.5 43.6 32 54.4l5.5-10.8z" fill="#D94C1B"/>
+	<rect width="64" height="64" fill="#0B0A09"/>
+	<g fill="#F1EDE4">
+		<path d="M10 36h8v20h-8z"/>
+		<path d="M22 56V22l10-10v44z"/>
+		<path d="M36 56V30l10-8v34z"/>
+	</g>
+	<g fill="#E30613">
+		<rect x="18.5" y="46" width="2.5" height="10"/>
+		<rect x="32.5" y="40" width="2.5" height="16"/>
+	</g>
+	<path d="M6 58h52" stroke="#F1EDE4" stroke-width="2"/>
 </svg>
 """
 
 
 def render_icon(size: int, paths: dict[str, str]) -> Image.Image:
+    """The paper monogram stamped on the brand black."""
     supersample = 4
-    canvas = Image.new("RGB", (size * supersample, size * supersample), PAPER)
+    canvas = Image.new("RGB", (size * supersample, size * supersample), BLACK)
     draw = ImageDraw.Draw(canvas)
-    mark_size = size * supersample * 0.72
+    mark_size = size * supersample * 0.76
     offset = (size * supersample - mark_size) / 2
-    draw_mark_scaled(draw, offset, mark_size, supersample)
+    draw_mark_scaled(draw, offset, mark_size, PAPER_TYPE, RED)
     return canvas.resize((size, size), Image.LANCZOS)
 
 
-def draw_mark_scaled(draw: ImageDraw.ImageDraw, offset: float, mark_size: float, supersample: int) -> None:
-    """Draw the mark into a box at `offset` with side `mark_size` (pre-supersample px)."""
-    unit = mark_size / 64.0
-    width = max(2, round(3.4 * unit))
-    centre_x = offset + mark_size / 2
-    centre_y = offset + mark_size * 0.40
+def draw_mark_scaled(
+    draw: ImageDraw.ImageDraw,
+    offset: float,
+    mark_size: float,
+    slab: tuple[int, int, int],
+    slot: tuple[int, int, int],
+) -> None:
+    """Draw the skyline mark into a box at `offset` with side `mark_size`."""
+    unit = mark_size / 32.0
 
-    def point(x: float, y: float) -> tuple[float, float]:
-        return (centre_x + x * unit, centre_y + y * unit)
+    def xy(x: float, y: float) -> tuple[float, float]:
+        return (offset + x * unit, offset + y * unit)
 
-    radius = 9.0 * unit
-    draw.ellipse([point(-9, -9), point(9, 9)], outline=INK, width=width)
-    for start, end in (((0, -19), (0, -12)), ((-19, 0), (-12, 0)), ((12, 0), (19, 0))):
-        draw.line([point(*start), point(*end)], fill=INK, width=width)
-    draw.line([point(0, 12), point(0, 28)], fill=INK, width=width)
-    draw.polygon([point(-5.5, 28), point(0, 40), point(5.5, 28)], fill=ORANGE)
+    def slab_rect(x0: float, y0: float, x1: float, y1: float) -> None:
+        draw.rectangle([xy(x0, y0), xy(x1, y1)], fill=slab)
+
+    slab_rect(5, 18, 9, 28)  # short
+    draw.polygon([xy(11, 28), xy(11, 11), xy(16, 6), xy(16, 28)], fill=slab)  # tall, bevelled
+    draw.polygon([xy(18, 28), xy(18, 15), xy(23, 11), xy(23, 28)], fill=slab)  # medium, bevelled
+    # Red slots (drawn last so they read as cuts between the slabs).
+    draw.rectangle([xy(9.25, 23), xy(10.5, 28)], fill=slot)
+    draw.rectangle([xy(16.25, 20), xy(17.5, 28)], fill=slot)
+    ground = max(1, round(unit))
+    draw.line([xy(3, 29), xy(29, 29)], fill=slab, width=ground)
 
 
 # ── Open Graph cards ─────────────────────────────────────────────────────────
@@ -233,7 +252,7 @@ def render_og(locale: str, paths: dict[str, str]) -> Image.Image:
     draw.line([(660, margin - 8), (660, 630 - margin + 8)], fill=(205, 199, 188), width=1)
 
     # ── left column: kicker, wordmark, locale line ───────────────────────────
-    draw.rectangle([margin, margin + 3, margin + 10, margin + 13], fill=ORANGE)
+    draw.rectangle([margin, margin + 3, margin + 10, margin + 13], fill=RED)
     kicker = font(paths, "mono", 15)
     draw_tracked(draw, margin + 22, margin + 14, "THE BUILT CATALOGUE", kicker, INK_SOFT, tracking=2.6)
 
@@ -241,7 +260,12 @@ def render_og(locale: str, paths: dict[str, str]) -> Image.Image:
     draw.text((margin - 4, 320), "ТАВКОР", font=wordmark, fill=INK, anchor="ls")
 
     plus = font(paths, "playfair", 52, 500)
-    plus_end = draw_tracked(draw, margin - 2, 392, "ПЛЮС", plus, INK, tracking=14)
+    draw_tracked(draw, margin - 2, 392, "ПЛЮС", plus, RED, tracking=14)
+
+    # Brand rule: a black hairline opened by the company's red.
+    rule_y = 438
+    draw.line([(margin, rule_y), (1200 - margin, rule_y)], fill=INK, width=1)
+    draw.rectangle([margin, rule_y - 1, margin + 40, rule_y + 2], fill=RED)
 
     locale_font = fit_font(paths, "golos", 450, LOCALE_LINES[locale], 570, start=30)
     draw.text((margin - 1, 530), LOCALE_LINES[locale], font=locale_font, fill=INK_SOFT, anchor="ls")
@@ -255,8 +279,8 @@ def render_og(locale: str, paths: dict[str, str]) -> Image.Image:
     right_width = text_width(draw, right_label, footer, tracking=1.2)
     draw_tracked(draw, 1200 - margin - right_width, 602, right_label, footer, INK_SOFT, tracking=1.2)
 
-    # small orange marker in the plate caption row keeps the accent singular
-    draw.rectangle([plate_x + plate_w - 8, caption_baseline + 6, plate_x + plate_w, caption_baseline + 18], fill=ORANGE)
+    # the red spice again: a small marker in the plate caption row
+    draw.rectangle([plate_x + plate_w - 8, caption_baseline + 6, plate_x + plate_w, caption_baseline + 18], fill=RED)
 
     return canvas
 

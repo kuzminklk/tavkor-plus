@@ -16,8 +16,8 @@ customer data storage, no cookies and no analytics.
 
 Visual direction: **«Каталог построенного» / The Built Catalogue** — an editorial
 museum-catalogue adaptation of the CANTO art-portfolio reference: warm paper,
-monumental Didone serif, signal-orange markers, documentary plates of real
-objects. See [docs/design/brief.md](docs/design/brief.md).
+monumental Didone serif, the company's red used as a restrained spice, a black
+colophon, documentary plates of real objects. See [docs/design/brief.md](docs/design/brief.md).
 
 ## Stack
 
@@ -101,11 +101,21 @@ update.
 **Design rules — The Built Catalogue.**
 
 - Palette: warm paper `#EFEBE1` (`--bg`), raised paper `#F6F2E9`, ink `#141210`
-  (`--fg`), ink-soft `#57524A`, one near-black "exhibition room" surface
-  `#121110` (`--bg-deep`) with paper type, and one restrained signal-orange
-  accent `#D94C1B` used like an editorial marker on indices, rules, hover states
-  and one primary action per view. No gradients, no glow, no soft shadows, no
-  multi-hue palettes. Photography may of course carry its own colours.
+  (`--fg`), ink-soft `#57524A`, the brand black `#0B0A09` (`--black`, used for
+  the "exhibition room" and the footer colophon) with paper type, and one
+  restrained **brand-red** spice (`--accent #E30613`; small text on paper uses
+  `--accent-ink #A80910`, the black room uses `--accent-lift #FF4B45`) on
+  catalogue indices, the «ПЛЮС» coda, rules, active states and one primary
+  action per view. No gradients, no glow, no soft shadows, no second hue
+  family. Photography may of course carry its own colours.
+- **Logo.** The brand mark is a stylized reading of the company's original
+  skyline monogram — three ink slabs with bevelled rooftops, two red slots and a
+  hairline ground (`Mark`), locked up with the Playfair wordmark whose «ПЛЮС»
+  coda is set in the brand red (`Logo`). Header, mobile drawer and footer use
+  `Logo`; the home hero uses the monumental `Wordmark`. The black-and-red
+  `.rule--brand` is the signature device (under the header, above the footer,
+  in the OG cards). Never stretch, crop or recolour the mark beyond the token
+  remap; the red slots and the red coda are the only colour inside it.
 - Sections alternate paper surfaces and one dark room; never two dark rooms in a
   row. Use semantic tokens, never raw hex values.
 - Display headings use **Playfair Display** (Cyrillic-capable Didone), large and

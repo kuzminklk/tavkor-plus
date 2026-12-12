@@ -1,12 +1,17 @@
 /*
- * Footer — the catalogue colophon. Raised paper panel, hairline structure,
- * no rounded corners, no shadows.
+ * Footer — the catalogue colophon. A raised paper panel closed by a black
+ * colophon bar; the black-and-red brand rule opens it. No rounded corners, no
+ * shadows.
  */
 
 .root {
 	background: var(--bg-lift);
-	border-block-start: 1px solid var(--line-strong);
+	border-block-start: 1px solid var(--fg);
 	color: var(--fg);
+}
+
+.brandRule {
+	margin-block-end: var(--space-6);
 }
 
 .inner {
@@ -168,13 +173,26 @@
 
 /* ── Colophon bar ─────────────────────────────────────────────────────────── */
 
-.bottom {
+.colophon {
+	background: var(--bg-deep);
+	color: var(--paper);
+}
+
+.colophonInner {
 	display: flex;
 	flex-wrap: wrap;
 	align-items: baseline;
 	gap: var(--space-3) var(--space-6);
-	padding-block-start: var(--space-5);
-	border-block-start: 1px solid var(--line);
+	padding-block: var(--space-5);
+}
+
+/* The red spice again: a short segment opening the black bar. */
+.colophonMark {
+	flex: none;
+	inline-size: clamp(1.75rem, 4vw, 3.75rem);
+	block-size: 3px;
+	background: var(--accent);
+	transform: translateY(-0.2em);
 }
 
 .copyright,
@@ -184,11 +202,11 @@
 	font-size: var(--text-micro);
 	line-height: 1.6;
 	letter-spacing: 0.04em;
-	color: var(--fg-soft);
+	color: var(--paper-soft);
 }
 
 .copyright {
-	color: var(--fg);
+	color: var(--paper);
 }
 
 .legalLink {
@@ -196,12 +214,18 @@
 }
 
 .legalLink:hover {
-	color: var(--fg);
+	color: var(--accent-lift);
 }
 
-.backToTop {
+.colophonInner .backToTop {
 	align-self: center;
 	margin-inline-start: auto;
+	color: var(--paper);
+}
+
+.colophonInner .backToTop:hover,
+.colophonInner .backToTop:focus-visible {
+	color: var(--accent-lift);
 }
 
 /* ── Desktop grid ─────────────────────────────────────────────────────────── */

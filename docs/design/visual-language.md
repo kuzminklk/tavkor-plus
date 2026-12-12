@@ -22,37 +22,39 @@ complexes, civil buildings and EV charging hubs.
 
 ## 1. Palette
 
-One hue family for the UI (ink/paper) plus a single signal orange. Photography
-is the only other source of colour on the page. No gradients, no glow, no soft
-shadows, no glass, no card chrome.
+One hue family for the UI (ink/paper/black) plus a single brand red — the
+company's own. Photography is the only other source of colour on the page. No
+gradients, no glow, no soft shadows, no glass, no card chrome.
 
 ### Paper surfaces (default)
 
-| Token            | Value     | Use                                           |
-| ---------------- | --------- | --------------------------------------------- |
-| `--bg`           | `#EFEBE1` | default warm-paper surface                    |
-| `--bg-lift`      | `#F6F2E9` | raised paper: plate mats, footer, hover fills |
-| `--bg-deep`      | `#121110` | the dark "exhibition room" band               |
-| `--bg-deep-lift` | `#1D1A17` | raised surface inside the dark room           |
+| Token            | Value          | Use                                                      |
+| ---------------- | -------------- | -------------------------------------------------------- |
+| `--black`        | `#0B0A09`      | the brand black: icons, exhibition room, footer colophon |
+| `--bg`           | `#EFEBE1`      | default warm-paper surface                               |
+| `--bg-lift`      | `#F6F2E9`      | raised paper: plate mats, footer, hover fills            |
+| `--bg-deep`      | `var(--black)` | the dark "exhibition room" band                          |
+| `--bg-deep-lift` | `#171512`      | raised surface inside the dark room                      |
 
 ### Ink and accents
 
-| Token           | Value                   | Use                                                          |
-| --------------- | ----------------------- | ------------------------------------------------------------ |
-| `--fg`          | `#141210`               | ink type on paper                                            |
-| `--fg-soft`     | `#57524A`               | secondary prose, captions, metadata — **6.5:1 on `--bg`**    |
-| `--fg-dim`      | `#8A8378`               | decorative/disabled only — 3.2:1, never body text            |
-| `--paper`       | `#F1EDE4`               | type on dark surfaces — **16:1 on `--bg-deep`**              |
-| `--paper-soft`  | `rgba(241,237,228,.78)` | secondary type on dark — ≥9:1                                |
-| `--paper-faint` | `rgba(241,237,228,.56)` | decorative type on dark                                      |
-| `--accent`      | `#D94C1B`               | signal marker: 1 px rules, ticks, dots, active filter marker |
-| `--accent-ink`  | `#A83A12`               | accent as **small text on paper** — **5.4:1**                |
-| `--accent-lift` | `#E45A24`               | accent as **small text on ink** — **5.2:1**                  |
+| Token           | Value                   | Use                                                                          |
+| --------------- | ----------------------- | ---------------------------------------------------------------------------- |
+| `--fg`          | `#141210`               | ink type on paper                                                            |
+| `--fg-soft`     | `#57524A`               | secondary prose, captions, metadata — **6.5:1 on `--bg`**                    |
+| `--fg-dim`      | `#8A8378`               | decorative/disabled only — 3.2:1, never body text                            |
+| `--paper`       | `#F1EDE4`               | type on dark surfaces — **16:1 on `--bg-deep`**                              |
+| `--paper-soft`  | `rgba(241,237,228,.78)` | secondary type on dark — ≥9:1                                                |
+| `--paper-faint` | `rgba(241,237,228,.56)` | decorative type on dark                                                      |
+| `--accent`      | `#E30613`               | brand red marker: 1 px rules, ticks, dots, active filter marker, «ПЛЮС» coda |
+| `--accent-ink`  | `#A80910`               | red as **small text on paper** — **6.5:1**                                   |
+| `--accent-lift` | `#FF4B45`               | red as **small text / marks on black** — **6.0:1**                           |
 
-Two extra accent values exist for one reason: `#D94C1B` is 3.5:1 on paper and
-4.5:1 on ink — it may be used for large display type, rules and markers, but not
-for 11 px labels. `--index` text uses `--accent-ink` on paper and the token is
-remapped to `--accent-lift` inside `.dark-room`.
+Two extra accent values exist for one reason: `#E30613` is 4.1:1 on paper — it
+may be used for large display type, rules, the wordmark coda and markers, but
+not for 11 px labels. `--index` text uses `--accent-ink` on paper and the token
+is remapped to `--accent-lift` inside `.dark-room` / `.on-dark` (where
+`--accent` itself also lifts to the brighter red).
 
 ### Lines and frames
 
@@ -71,8 +73,8 @@ plate frame (1 px ink line with a 12–24 px paper mat).
 Sections alternate **paper** and **one dark room**. Never two dark bands in a
 row: the dark room is a deliberate exhibit, roughly one per page (services on
 the home page, the production base on about, the contact band, the careers
-numbers). The footer is raised paper, never ink, so the rule holds on every
-route.
+numbers). The footer is raised paper closed by the black colophon bar, so the
+rule holds on every route.
 
 Inside `.dark-room` (full-bleed band) and `.on-dark` (local block) the semantic
 tokens are remapped; every primitive and component written against tokens works
@@ -87,7 +89,8 @@ unchanged on paper and on ink:
 | `--bg-lift`        | `#F6F2E9`     | `--bg-deep-lift`             |
 | `--line`           | ink 16 %      | paper 18 %                   |
 | `--line-strong`    | ink 40 %      | paper 42 %                   |
-| `--accent-ink`     | `#A83A12`     | `--accent-lift`              |
+| `--accent`         | `#E30613`     | `--accent-lift`              |
+| `--accent-ink`     | `#A80910`     | `--accent-lift`              |
 | `--plate-frame-bg` | `--bg-lift`   | transparent (hairline frame) |
 
 A dark-room plate keeps its mat _space_ but not its paper fill: the photo floats
@@ -160,23 +163,25 @@ Rules:
 
 ## 5. Components
 
-| Component        | Where    | Notes                                                                 |
-| ---------------- | -------- | --------------------------------------------------------------------- |
-| `Wordmark`       | `brand/` | type lockup «ТАВКОР» + tracked «ПЛЮС»; steps `sm / md / lg / hero`    |
-| `Mark`           | `brand/` | SVG plumb-line crosshair, `currentColor` + one accent centre          |
-| `Crosshair`      | `brand/` | hairline `+`, decorative, inherits surface line colour                |
-| `Reveal`         | `ui/`    | client; no-JS visible, arms only below the fold, reduced-motion aware |
-| `SectionHeading` | `ui/`    | kicker/index + display title + lead + aside in an 8/3 grid            |
-| `Plate`          | `ui/`    | framed plate + caption + responsive srcSet                            |
-| `ArrowLink`      | `ui/`    | mono label + drawn arrow; external variant opens `rel="noreferrer"`   |
-| `Stat`           | `ui/`    | big Didone figure over a hairline rule + mono label                   |
-| `PageHero`       | `ui/`    | inner-page opener: one `h1`, lead/aside, registration marks, rule     |
-| `Rule` / `Index` | `ui/`    | the 1 px rule and the accent catalogue number                         |
+| Component        | Where    | Notes                                                                  |
+| ---------------- | -------- | ---------------------------------------------------------------------- |
+| `Wordmark`       | `brand/` | type lockup «ТАВКОР» + tracked red «ПЛЮС»; steps `sm / md / lg / hero` |
+| `Logo`           | `brand/` | mark + wordmark lockup used by header, drawer and footer               |
+| `Mark`           | `brand/` | stylized skyline monogram: three slabs, two red slots, hairline ground |
+| `Crosshair`      | `brand/` | hairline `+`, decorative, inherits surface line colour                 |
+| `Reveal`         | `ui/`    | client; no-JS visible, arms only below the fold, reduced-motion aware  |
+| `SectionHeading` | `ui/`    | kicker/index + display title + lead + aside in an 8/3 grid             |
+| `Plate`          | `ui/`    | framed plate + caption + responsive srcSet                             |
+| `ArrowLink`      | `ui/`    | mono label + drawn arrow; external variant opens `rel="noreferrer"`    |
+| `Stat`           | `ui/`    | big Didone figure over a hairline rule + mono label                    |
+| `PageHero`       | `ui/`    | inner-page opener: one `h1`, lead/aside, registration marks, rule      |
+| `Rule` / `Index` | `ui/`    | the 1 px rule and the accent catalogue number                          |
 
 Global primitives (use directly in section modules): `.display`, `.kicker`,
 `.label`, `.mono`, `.lead`, `.index`, `.rule`, `.rule--accent`, `.btn`,
 `.btn--primary`, `.btn--outline`, `.btn--text`, `.btn--circle`, `.btn--sm`,
 `.arrow-link`, `.link-underline`, `.plate-link`, `.tag`, `.filter-chip`,
+`.rule--brand` (black hairline + red segment),
 `.plate` family, `.dark-room`, `.on-dark`, `.media-backdrop`.
 
 ### Buttons and links
@@ -274,9 +279,9 @@ Target WCAG 2.1 AA (full acceptance criteria in
 | Use `.dark-room` for one exhibit band per page               | Put two dark bands in a row, or make the footer ink          |
 | Frame plates with a paper mat and a 1 px line                | Round corners, add drop shadows or borders on photos         |
 | Set metadata in tracked mono caps                            | Set body copy in mono, or captions in the body sans          |
-| Use `--accent-ink` for orange text                           | Use `#D94C1B` for 11 px labels (fails AA)                    |
+| Use `--accent-ink` for red text                              | Use `#E30613` for 11 px labels (fails AA)                    |
 | Alternate plate widths (4–8 cols, 1–3 col offsets)           | Build a symmetric grid of equal cards                        |
-| Keep one primary action per view                             | Use orange as a fill for multiple buttons                    |
+| Keep one primary action per view                             | Use red as a fill for multiple buttons                       |
 | Compose sections from `src/styles/components.css` primitives | Invent a new button, label, caption or filter style per page |
 | Put copy in `messages/*.json`                                | Hardcode user-facing copy in components                      |
 | Respect `prefers-reduced-motion` everywhere                  | Add parallax, scroll-jacking or entrance libraries           |

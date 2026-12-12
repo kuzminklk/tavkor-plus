@@ -11,11 +11,14 @@
 
 :root {
 	/* ── Surfaces ─────────────────────────────────────────────────────────── */
-	/* Warm paper architecture: one accent hue, no gradients, no shadows. */
+	/* Warm paper architecture: black, paper and brand red only — no gradients,
+	 * no shadows. The black room is the deepest surface; `--black` aliases it so
+	 * brand devices (favicon, stamps, the colophon) can say what they mean. */
+	--black: #0b0a09; /* the brand black */
 	--bg: #efebe1; /* default paper surface */
 	--bg-lift: #f6f2e9; /* raised paper: panels, plate mats, hover fills */
-	--bg-deep: #121110; /* the dark "exhibition room" section */
-	--bg-deep-lift: #1d1a17; /* raised surface inside a dark room */
+	--bg-deep: var(--black); /* the dark "exhibition room" section */
+	--bg-deep-lift: #171512; /* raised surface inside a dark room */
 
 	/* ── Type colour ──────────────────────────────────────────────────────── */
 	--fg: #141210; /* ink type on paper */
@@ -31,15 +34,17 @@
 	--line-dark: rgba(241, 237, 228, 0.18);
 	--line-dark-strong: rgba(241, 237, 228, 0.42);
 
-	/* ── Signal accent — safety-vest / oxide orange ───────────────────────── */
-	/* One hue family, three values, each with a job:
-	 * --accent      decorative markers, rules, indices on paper (3.5:1, large only)
-	 * --accent-ink  accent as small text on paper (5.4:1, AA)
-	 * --accent-lift accent as small text on --bg-deep (5.2:1, AA)
+	/* ── Brand spice — the company's red ──────────────────────────────────── */
+	/* The mark of the company is a skyline of black slabs with red slots; that
+	 * red returns here as one restrained spice, never as a second palette.
+	 * Three values, each with a job:
+	 * --accent      decorative markers, rules, indices on paper (4.1:1, large/decorative only)
+	 * --accent-ink  accent as small text on paper (6.5:1, AA)
+	 * --accent-lift accent as small text and marks on the black room (6.0:1, AA)
 	 */
-	--accent: #d94c1b;
-	--accent-ink: #a83a12;
-	--accent-lift: #e45a24;
+	--accent: #e30613;
+	--accent-ink: #a80910;
+	--accent-lift: #ff4b45;
 
 	/* ── Imagery ──────────────────────────────────────────────────────────── */
 	/* Flat ink wash for type over photography. Never a gradient. */
@@ -114,8 +119,8 @@
 	/* ── Component tokens (remapped by .dark-room / .on-dark) ─────────────── */
 	--btn-solid-hover-bg: var(--accent-ink);
 	--btn-solid-hover-fg: var(--paper);
-	--selection-bg: var(--fg);
-	--selection-fg: var(--bg);
+	--selection-bg: var(--accent);
+	--selection-fg: var(--paper);
 
 	/* ── Layers ───────────────────────────────────────────────────────────── */
 	--z-header: 50;

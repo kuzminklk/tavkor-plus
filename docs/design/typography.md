@@ -91,9 +91,11 @@ line-height); prose is constrained to `--measure: 64ch`.
 | `hero` | home hero (`--text-wordmark`) | `4.25–15rem` clamp    | `clamp(0.75rem, 1.6vw, 1.5rem)` |
 
 The lockup is always type: `ТАВКОР` in Playfair 500, `ПЛЮС` as a mono coda
-right-aligned underneath. It scales from 390 px to 1600 px without clipping
-(`white-space: nowrap` on both lines; `hero` sizes are tuned to fit the word
-`ТАВКОР` at 390 px).
+right-aligned underneath and set in the brand red (`--accent-ink` on paper,
+`--accent-lift` on the black room) — the one spicy note carried over from the
+company's original red wordmark. It scales from 390 px to 1600 px without
+clipping (`white-space: nowrap` on both lines; `hero` sizes are tuned to fit the
+word `ТАВКОР` at 390 px).
 
 ## 4. Specimens
 
@@ -102,7 +104,7 @@ Monumental wordmark (home hero, over `.media-backdrop`):
 ```tsx
 <Wordmark size="hero" />
 // ТАВКОР
-//        ПЛЮС
+//        ПЛЮС   (red coda)
 ```
 
 Section heading (kicker + display title + lead + aside):
@@ -154,7 +156,8 @@ Title in Playfair, the meta line in tracked mono caps — the two never swap.
   wrap Latin fragments in a different family.
 - Belarusian `І/і`, `Ў/ў` and `№` are present in the vendored subsets; do not
   re-encode the fonts per locale.
-- One accent per view; italic Playfair 400 is reserved for editorial asides
+- One red spice per view (the coda, an index, a rule segment — never all three
+  in the same block at full strength); italic Playfair 400 is reserved for editorial asides
   (footer tagline, pull quotes) — it is vendored, so never let the browser fake
   italics.
 

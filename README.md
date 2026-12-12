@@ -18,11 +18,14 @@ analytics, no customer data storage.
 
 The visual language — **«Каталог построенного» / The Built Catalogue** — is an
 editorial, museum-catalogue adaptation of the CANTO art-portfolio reference:
-warm paper (`#EFEBE1`), ink (`#141210`), one near-black exhibition room, one
-signal-orange accent (`#D94C1B`), monumental Playfair Display type with a
-Cyrillic wordmark, registration crosshairs, catalogue indices `01`–`22`,
-plate-and-caption photography, and the company's own documentary project
-photography, consistently graded.
+warm paper (`#EFEBE1`), ink (`#141210`), the brand black (`#0B0A09`) for the
+exhibition room and the footer colophon, and the company's own red (`#E30613`)
+used as a restrained spice on catalogue indices, the «ПЛЮС» coda and the
+black-and-red brand rule. The mark is a stylized reading of the company's
+original skyline monogram — three ink slabs with two red slots — locked up with
+a monumental Playfair Display wordmark; registration crosshairs, catalogue
+indices `01`–`22`, plate-and-caption photography and the company's own
+documentary project photography, consistently graded.
 
 ![Tavkor Plus landing page](docs/qa/screenshots/desktop-home.jpg)
 
@@ -61,7 +64,7 @@ designer, media engineer, two translators, three frontend builders, QA).
 2. Defined the catalogue structure: 22 projects in 4 categories, 6 service
    directions, documents, careers, two offices
 3. Built the «Каталог построенного» design system: paper/ink palette,
-   Playfair Display wordmark, signal-orange markers, plate-and-caption grammar
+   Playfair Display wordmark, brand-red spice and black colophon, plate-and-caption grammar
 4. Selected and graded the company's documentary photography (694 source photos
    → 22 covers + galleries + editorial plates), self-hosted fonts, generated
    brand and Open Graph assets
@@ -77,6 +80,11 @@ designer, media engineer, two translators, three frontend builders, QA).
 9. Published the repository on GitHub and launched production on Vercel on
    2026-12-11 with automatic deploys from `main` (verified deployment
    `dpl_Fav4p7v7wwHXKteKicXwH6T73XJy`, commit `612d42c`)
+10. **Brand iteration (2026-12-12):** replaced the plumb-line crosshair with a
+    stylized version of the company's original skyline monogram, returned the
+    «ПЛЮС» coda to the company's red, retired the orange accent in favour of
+    that red plus the brand black, and added the black colophon bar and the
+    black-and-red brand rule; brand assets and OG cards regenerated
 
 ### Pages
 
@@ -180,7 +188,7 @@ scripts/             i18n check, font/image/brand generators, QA browser audit
 src/app/[locale]/    locale layout; home, projects, services, about, documents,
                      careers, contacts, privacy and 404 routes
 src/components/
-  brand/             wordmark, plumb mark, crosshair
+  brand/             logo lockup, skyline mark, wordmark, crosshair
   layout/            header, footer, page hero
   sections/          home, projects, services, about, documents, careers, contacts
   ui/                plate, section heading, stat, arrow link, reveal
@@ -209,7 +217,8 @@ stay in their official Russian form in all three locales. See
 Design direction inspired by the [CANTO — Art Portfolio & E-commerce
 Website](https://www.behance.net/gallery/258242081/CANTO-Art-Portfolio-E-commerce-Website)
 concept (BY.SHIVA STUDIO) and adapted to a construction catalogue; no assets,
-layouts or copy are reused. Photography: the company's own published project
+layouts or copy are reused. The brand mark is an original stylized reading of
+the company's own published skyline monogram, re-drawn for this site. Photography: the company's own published project
 photos from <https://tavkor.by>, re-graded and documented in
 [docs/design/image-credits.md](docs/design/image-credits.md). Typefaces:
 Playfair Display, Golos Text and JetBrains Mono, SIL Open Font License.
