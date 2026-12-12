@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T21:37:03.715Z",
-	"base": "https://tavkor-plus.vercel.app",
+	"generatedAt": "2026-12-12T12:32:42.927Z",
+	"base": "http://127.0.0.1:3456",
 	"site": "https://tavkor-plus.vercel.app",
 	"routes": 14,
 	"locales": ["ru", "be", "en"],
@@ -8,7 +8,7 @@
 	"results": [
 		{
 			"route": "/ru",
-			"url": "https://tavkor-plus.vercel.app/ru",
+			"url": "http://127.0.0.1:3456/ru",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Тавкор Плюс — генеральный подрядчик полного цикла, Волковыск",
@@ -47,7 +47,7 @@
 		},
 		{
 			"route": "/ru/projects",
-			"url": "https://tavkor-plus.vercel.app/ru/projects",
+			"url": "http://127.0.0.1:3456/ru/projects",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Проекты — каталог построенных объектов — Тавкор Плюс",
@@ -86,7 +86,7 @@
 		},
 		{
 			"route": "/ru/services",
-			"url": "https://tavkor-plus.vercel.app/ru/services",
+			"url": "http://127.0.0.1:3456/ru/services",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Услуги — полный цикл строительства — Тавкор Плюс",
@@ -125,7 +125,7 @@
 		},
 		{
 			"route": "/ru/about",
-			"url": "https://tavkor-plus.vercel.app/ru/about",
+			"url": "http://127.0.0.1:3456/ru/about",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Компания — Тавкор Плюс",
@@ -164,7 +164,7 @@
 		},
 		{
 			"route": "/ru/documents",
-			"url": "https://tavkor-plus.vercel.app/ru/documents",
+			"url": "http://127.0.0.1:3456/ru/documents",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Документы и сертификаты — Тавкор Плюс",
@@ -203,7 +203,7 @@
 		},
 		{
 			"route": "/ru/careers",
-			"url": "https://tavkor-plus.vercel.app/ru/careers",
+			"url": "http://127.0.0.1:3456/ru/careers",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Карьера и вакансии — Тавкор Плюс",
@@ -242,7 +242,7 @@
 		},
 		{
 			"route": "/ru/contacts",
-			"url": "https://tavkor-plus.vercel.app/ru/contacts",
+			"url": "http://127.0.0.1:3456/ru/contacts",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Контакты — Тавкор Плюс",
@@ -281,7 +281,7 @@
 		},
 		{
 			"route": "/ru/privacy",
-			"url": "https://tavkor-plus.vercel.app/ru/privacy",
+			"url": "http://127.0.0.1:3456/ru/privacy",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Политика конфиденциальности — Тавкор Плюс",
@@ -320,7 +320,7 @@
 		},
 		{
 			"route": "/ru/projects/azs-32-slonim",
-			"url": "https://tavkor-plus.vercel.app/ru/projects/azs-32-slonim",
+			"url": "http://127.0.0.1:3456/ru/projects/azs-32-slonim",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Реконструкция АЗС № 32, Слоним — Тавкор Плюс",
@@ -359,7 +359,7 @@
 		},
 		{
 			"route": "/ru/projects/grain-complex-penchitsy",
-			"url": "https://tavkor-plus.vercel.app/ru/projects/grain-complex-penchitsy",
+			"url": "http://127.0.0.1:3456/ru/projects/grain-complex-penchitsy",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Зерновой комплекс 60 т/час возле Пенчиц — Тавкор Плюс",
@@ -398,7 +398,7 @@
 		},
 		{
 			"route": "/ru/projects/azs-77-senitsy",
-			"url": "https://tavkor-plus.vercel.app/ru/projects/azs-77-senitsy",
+			"url": "http://127.0.0.1:3456/ru/projects/azs-77-senitsy",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Реконструкция АЗС № 77, Сеницкий сельсовет — Тавкор Плюс",
@@ -437,7 +437,7 @@
 		},
 		{
 			"route": "/ru/services/azs",
-			"url": "https://tavkor-plus.vercel.app/ru/services/azs",
+			"url": "http://127.0.0.1:3456/ru/services/azs",
 			"lang": "ru",
 			"h1": 1,
 			"title": "АЗС и топливная инфраструктура — Тавкор Плюс",
@@ -476,7 +476,7 @@
 		},
 		{
 			"route": "/ru/services/genpodryad",
-			"url": "https://tavkor-plus.vercel.app/ru/services/genpodryad",
+			"url": "http://127.0.0.1:3456/ru/services/genpodryad",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Генеральный подряд полного цикла — Тавкор Плюс",
@@ -515,7 +515,7 @@
 		},
 		{
 			"route": "/ru/services/energy",
-			"url": "https://tavkor-plus.vercel.app/ru/services/energy",
+			"url": "http://127.0.0.1:3456/ru/services/energy",
 			"lang": "ru",
 			"h1": 1,
 			"title": "Электрозарядная инфраструктура — Тавкор Плюс",
@@ -554,7 +554,7 @@
 		},
 		{
 			"route": "/be",
-			"url": "https://tavkor-plus.vercel.app/be",
+			"url": "http://127.0.0.1:3456/be",
 			"lang": "be",
 			"h1": 1,
 			"title": "Таўкар Плюс — генеральны падрадчык поўнага цыкла, Ваўкавыск",
@@ -593,7 +593,7 @@
 		},
 		{
 			"route": "/be/projects",
-			"url": "https://tavkor-plus.vercel.app/be/projects",
+			"url": "http://127.0.0.1:3456/be/projects",
 			"lang": "be",
 			"h1": 1,
 			"title": "Праекты — каталог пабудаваных абʼектаў — Таўкар Плюс",
@@ -632,7 +632,7 @@
 		},
 		{
 			"route": "/be/services",
-			"url": "https://tavkor-plus.vercel.app/be/services",
+			"url": "http://127.0.0.1:3456/be/services",
 			"lang": "be",
 			"h1": 1,
 			"title": "Паслугі — поўны цыкл будаўніцтва — Таўкар Плюс",
@@ -671,7 +671,7 @@
 		},
 		{
 			"route": "/be/about",
-			"url": "https://tavkor-plus.vercel.app/be/about",
+			"url": "http://127.0.0.1:3456/be/about",
 			"lang": "be",
 			"h1": 1,
 			"title": "Кампанія — Таўкар Плюс",
@@ -710,7 +710,7 @@
 		},
 		{
 			"route": "/be/documents",
-			"url": "https://tavkor-plus.vercel.app/be/documents",
+			"url": "http://127.0.0.1:3456/be/documents",
 			"lang": "be",
 			"h1": 1,
 			"title": "Дакументы і сертыфікаты — Таўкар Плюс",
@@ -749,7 +749,7 @@
 		},
 		{
 			"route": "/be/careers",
-			"url": "https://tavkor-plus.vercel.app/be/careers",
+			"url": "http://127.0.0.1:3456/be/careers",
 			"lang": "be",
 			"h1": 1,
 			"title": "Карʼера і вакансіі — Таўкар Плюс",
@@ -788,7 +788,7 @@
 		},
 		{
 			"route": "/be/contacts",
-			"url": "https://tavkor-plus.vercel.app/be/contacts",
+			"url": "http://127.0.0.1:3456/be/contacts",
 			"lang": "be",
 			"h1": 1,
 			"title": "Кантакты — Таўкар Плюс",
@@ -827,7 +827,7 @@
 		},
 		{
 			"route": "/be/privacy",
-			"url": "https://tavkor-plus.vercel.app/be/privacy",
+			"url": "http://127.0.0.1:3456/be/privacy",
 			"lang": "be",
 			"h1": 1,
 			"title": "Палітыка канфідэнцыйнасці — Таўкар Плюс",
@@ -866,7 +866,7 @@
 		},
 		{
 			"route": "/be/projects/azs-32-slonim",
-			"url": "https://tavkor-plus.vercel.app/be/projects/azs-32-slonim",
+			"url": "http://127.0.0.1:3456/be/projects/azs-32-slonim",
 			"lang": "be",
 			"h1": 1,
 			"title": "Рэканструкцыя АЗС № 32, Слонім — Таўкар Плюс",
@@ -905,7 +905,7 @@
 		},
 		{
 			"route": "/be/projects/grain-complex-penchitsy",
-			"url": "https://tavkor-plus.vercel.app/be/projects/grain-complex-penchitsy",
+			"url": "http://127.0.0.1:3456/be/projects/grain-complex-penchitsy",
 			"lang": "be",
 			"h1": 1,
 			"title": "Збожжавы комплекс 60 т/гадзіну каля Пенчыцаў — Таўкар Плюс",
@@ -944,7 +944,7 @@
 		},
 		{
 			"route": "/be/projects/azs-77-senitsy",
-			"url": "https://tavkor-plus.vercel.app/be/projects/azs-77-senitsy",
+			"url": "http://127.0.0.1:3456/be/projects/azs-77-senitsy",
 			"lang": "be",
 			"h1": 1,
 			"title": "Рэканструкцыя АЗС № 77, Сяніцкі сельсавет — Таўкар Плюс",
@@ -983,7 +983,7 @@
 		},
 		{
 			"route": "/be/services/azs",
-			"url": "https://tavkor-plus.vercel.app/be/services/azs",
+			"url": "http://127.0.0.1:3456/be/services/azs",
 			"lang": "be",
 			"h1": 1,
 			"title": "АЗС і паліўная інфраструктура — Таўкар Плюс",
@@ -1022,7 +1022,7 @@
 		},
 		{
 			"route": "/be/services/genpodryad",
-			"url": "https://tavkor-plus.vercel.app/be/services/genpodryad",
+			"url": "http://127.0.0.1:3456/be/services/genpodryad",
 			"lang": "be",
 			"h1": 1,
 			"title": "Генеральны падрад поўнага цыкла — Таўкар Плюс",
@@ -1061,7 +1061,7 @@
 		},
 		{
 			"route": "/be/services/energy",
-			"url": "https://tavkor-plus.vercel.app/be/services/energy",
+			"url": "http://127.0.0.1:3456/be/services/energy",
 			"lang": "be",
 			"h1": 1,
 			"title": "Электразарадная інфраструктура — Таўкар Плюс",
@@ -1100,7 +1100,7 @@
 		},
 		{
 			"route": "/en",
-			"url": "https://tavkor-plus.vercel.app/en",
+			"url": "http://127.0.0.1:3456/en",
 			"lang": "en",
 			"h1": 1,
 			"title": "Tavkor Plus — full-cycle general contractor, Volkovysk",
@@ -1139,7 +1139,7 @@
 		},
 		{
 			"route": "/en/projects",
-			"url": "https://tavkor-plus.vercel.app/en/projects",
+			"url": "http://127.0.0.1:3456/en/projects",
 			"lang": "en",
 			"h1": 1,
 			"title": "Projects — a catalogue of completed work — Tavkor Plus",
@@ -1178,7 +1178,7 @@
 		},
 		{
 			"route": "/en/services",
-			"url": "https://tavkor-plus.vercel.app/en/services",
+			"url": "http://127.0.0.1:3456/en/services",
 			"lang": "en",
 			"h1": 1,
 			"title": "Services — the full construction cycle — Tavkor Plus",
@@ -1217,7 +1217,7 @@
 		},
 		{
 			"route": "/en/about",
-			"url": "https://tavkor-plus.vercel.app/en/about",
+			"url": "http://127.0.0.1:3456/en/about",
 			"lang": "en",
 			"h1": 1,
 			"title": "About the company — Tavkor Plus",
@@ -1256,7 +1256,7 @@
 		},
 		{
 			"route": "/en/documents",
-			"url": "https://tavkor-plus.vercel.app/en/documents",
+			"url": "http://127.0.0.1:3456/en/documents",
 			"lang": "en",
 			"h1": 1,
 			"title": "Documents and certificates — Tavkor Plus",
@@ -1295,7 +1295,7 @@
 		},
 		{
 			"route": "/en/careers",
-			"url": "https://tavkor-plus.vercel.app/en/careers",
+			"url": "http://127.0.0.1:3456/en/careers",
 			"lang": "en",
 			"h1": 1,
 			"title": "Careers and vacancies — Tavkor Plus",
@@ -1334,7 +1334,7 @@
 		},
 		{
 			"route": "/en/contacts",
-			"url": "https://tavkor-plus.vercel.app/en/contacts",
+			"url": "http://127.0.0.1:3456/en/contacts",
 			"lang": "en",
 			"h1": 1,
 			"title": "Contacts — Tavkor Plus",
@@ -1373,7 +1373,7 @@
 		},
 		{
 			"route": "/en/privacy",
-			"url": "https://tavkor-plus.vercel.app/en/privacy",
+			"url": "http://127.0.0.1:3456/en/privacy",
 			"lang": "en",
 			"h1": 1,
 			"title": "Privacy policy — Tavkor Plus",
@@ -1412,7 +1412,7 @@
 		},
 		{
 			"route": "/en/projects/azs-32-slonim",
-			"url": "https://tavkor-plus.vercel.app/en/projects/azs-32-slonim",
+			"url": "http://127.0.0.1:3456/en/projects/azs-32-slonim",
 			"lang": "en",
 			"h1": 1,
 			"title": "Reconstruction of AZS No. 32, Slonim — Tavkor Plus",
@@ -1451,7 +1451,7 @@
 		},
 		{
 			"route": "/en/projects/grain-complex-penchitsy",
-			"url": "https://tavkor-plus.vercel.app/en/projects/grain-complex-penchitsy",
+			"url": "http://127.0.0.1:3456/en/projects/grain-complex-penchitsy",
 			"lang": "en",
 			"h1": 1,
 			"title": "Grain complex of 60 t/h near Penchitsy — Tavkor Plus",
@@ -1490,7 +1490,7 @@
 		},
 		{
 			"route": "/en/projects/azs-77-senitsy",
-			"url": "https://tavkor-plus.vercel.app/en/projects/azs-77-senitsy",
+			"url": "http://127.0.0.1:3456/en/projects/azs-77-senitsy",
 			"lang": "en",
 			"h1": 1,
 			"title": "Reconstruction of AZS No. 77, Senitsy rural council — Tavkor Plus",
@@ -1529,7 +1529,7 @@
 		},
 		{
 			"route": "/en/services/azs",
-			"url": "https://tavkor-plus.vercel.app/en/services/azs",
+			"url": "http://127.0.0.1:3456/en/services/azs",
 			"lang": "en",
 			"h1": 1,
 			"title": "Fuel stations and fuel infrastructure — Tavkor Plus",
@@ -1568,7 +1568,7 @@
 		},
 		{
 			"route": "/en/services/genpodryad",
-			"url": "https://tavkor-plus.vercel.app/en/services/genpodryad",
+			"url": "http://127.0.0.1:3456/en/services/genpodryad",
 			"lang": "en",
 			"h1": 1,
 			"title": "Full-cycle general contracting — Tavkor Plus",
@@ -1607,7 +1607,7 @@
 		},
 		{
 			"route": "/en/services/energy",
-			"url": "https://tavkor-plus.vercel.app/en/services/energy",
+			"url": "http://127.0.0.1:3456/en/services/energy",
 			"lang": "en",
 			"h1": 1,
 			"title": "EV charging infrastructure — Tavkor Plus",

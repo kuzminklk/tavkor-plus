@@ -61,6 +61,18 @@ Measured against the production domain, Europe/Minsk:
 Full browser-level QA evidence (screenshots, keyboard, overflow, accessibility
 checks) lives in [docs/qa/2026-12-11-launch.md](../qa/2026-12-11-launch.md).
 
+## Post-launch deployments
+
+| Date       | Change                                                                                    | Deployment                         | Status  |
+| ---------- | ----------------------------------------------------------------------------------------- | ---------------------------------- | ------- |
+| 2026-12-12 | Brand iteration: stylized original monogram, red spice, black colophon (commit `5d58e52`) | `dpl_2VrgqYoxWQMa41bZnpjds2uoyQ7K` | `READY` |
+
+Both the launch deployment and the brand iteration are production deployments of
+this project; the Git integration redeploys on every push to `main`. The brand
+iteration changed visuals and generated assets only — no content, routes or
+infrastructure — and was re-verified with the full check suite and the browser
+audit (see the post-launch section of the [QA report](../qa/2026-12-11-launch.md)).
+
 ## Project settings
 
 | Setting               | Value                                                                    |
